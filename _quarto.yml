@@ -1,0 +1,60 @@
+project:
+  type: book
+  output-dir: _site
+  render:
+    - index.md
+    - 00-redaktionel-prioriteringsliste.md
+    - 01-referencer-og-links.md
+    - 02-opbygning-fagstruktur.md
+    - 03-indhold-i-undervisningen-generelt.md
+    - 04-evaluering-og-bedoemmelse-generelt.md
+    - 05-laeringsmaal-og-bedoemmelse.md
+  resources:
+    - redaktion/**
+
+lang: da
+
+book:
+  title: "Lokal undervisningsplan"
+  subtitle: "Data- og kommunikationsuddannelsen"
+  author: "AARHUS TECH · Skolen for it og teknologi"
+  date: last-modified
+  date-format: "D. MMMM YYYY"
+  output-file: "lup-hf-data-prototype"
+  search: true
+  page-navigation: true
+  reader-mode: true
+  repo-actions: []
+  chapters:
+    - index.md
+    - 00-redaktionel-prioriteringsliste.md
+    - 01-referencer-og-links.md
+    - 02-opbygning-fagstruktur.md
+    - 03-indhold-i-undervisningen-generelt.md
+    - 04-evaluering-og-bedoemmelse-generelt.md
+    - 05-laeringsmaal-og-bedoemmelse.md
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    link-external-newwindow: true
+    smooth-scroll: true
+  typst:
+    toc: true
+    toc-depth: 3
+    papersize: a4
+    margin:
+      x: 23mm
+      y: 22mm
+  docx:
+    toc: true
+    toc-depth: 3
+    reference-doc: _resources/reference.docx
+
+execute:
+  freeze: auto

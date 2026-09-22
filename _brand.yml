@@ -1,0 +1,22 @@
+meta:
+  name: "AARHUS TECH LUP prototype"
+
+color:
+  palette:
+    ink: "#17222B"
+    slate: "#425563"
+    accent: "#B6403A"
+    sand: "#F4F1EC"
+    mist: "#E8EDF0"
+  foreground: ink
+  background: "#FFFFFF"
+  primary: accent
+  secondary: slate
+
+typography:
+  fonts:
+    - family: Arial
+      source: system
+  base: Arial
+  headings: Arial
+

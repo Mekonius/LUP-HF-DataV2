@@ -1,0 +1,9 @@
+/.quarto/
+/_site/
+/*.html
+/site_libs/
+/.tools/
+/.DS_Store
+
+
+**/*.quarto_ipynb
