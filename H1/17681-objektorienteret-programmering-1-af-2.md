@@ -5,12 +5,9 @@
 | Fagnummer | 17681 |
 | Hovedforløb | H1 |
 | Specialeretninger | DTP |
-| Afsluttende bedømmelse | standpunktskarakter |
+| Afsluttende bedømmelse | Delkarakter |
 
 #### Konkretisering af formål og indhold i undervisningen
-
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Formålet med undervisningen er, at lærlingen opnår et grundlæggende fundament for objektorienteret programmering og kan anvende det til at strukturere mindre programmer. Lærlingen arbejder med klasser, objekter, metoder og centrale objektorienterede principper samt med dokumentation, fejlfinding og samarbejde om kode.
 
@@ -25,17 +22,7 @@ Formålet med undervisningen er, at lærlingen opnår et grundlæggende fundamen
 
 Undervisningen veksler mellem faglige oplæg, kodeøvelser og et mindre projekt, hvor lærlingen udvikler og dokumenterer en objektorienteret løsning i samarbejde med andre.
 
-**AI INDHOLD – SLUT**
-:::
-
 #### Læringsmål og didaktisk opbygning
-
-<!-- REDAKTION: De officielle læringsmål og afgrænsningen af del 1 skal fortsat kontrolleres mod den gældende uddannelsesordning. -->
-
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
-
-**Formelle læringsmål afventer kildekontrol.**
 
 Forslagene nedenfor er lokale læringsmål til undervisningens planlægning og er ikke officielle mål i uddannelsesordningen.
 
@@ -43,9 +30,9 @@ Efter undervisningen forventes det, at lærlingen kan:
 
 - forklare forskellen mellem en klasse og et objekt
 - oprette klasser med egenskaber, konstruktører og metoder
-- oprette og anvende objekter i et mindre program
+- instantiere og anvende objekter i et mindre program
 - anvende adgangsmodifikatorer og grundlæggende indkapsling
-- forklare formålet med abstraktion, nedarvning og polymorfi
+- forklare formålet med de fire søjler i OOP: abstraktion, nedarvning, indkapsling og polymorfi
 - anvende mindst ét af de objektorienterede principper i en mindre løsning
 - opdele en problemstilling i klasser med tydeligt ansvar
 - anvende et enkelt klassediagram til at planlægge eller dokumentere en løsning
@@ -54,10 +41,9 @@ Efter undervisningen forventes det, at lærlingen kan:
 - teste og fejlrette en objektorienteret løsning systematisk
 - forklare centrale valg i programstruktur og kode
 
-Den didaktiske progression går fra klasser, objekter og metoder over indkapsling og de øvrige objektorienterede principper til modellering og et mindre fælles projekt. Forløbet afsluttes med test, fejlfinding, dokumentation og præsentation.
+Den didaktiske progression går fra klasser, objekter og metoder over de fire søjler i objektorienteret programmering (indkapsling, nedarvning, abstraktion og polymorfi) til et mindre fælles projekt. Forløbet afsluttes med test, fejlfinding, dokumentation og præsentation.
 
-**AI INDHOLD – SLUT**
-:::
+Underviser afdækker elevens forkundskaber inden for objektorienteret programmering med henblik på differentiering og evt. særlige behov med henblik på inkluderende undervisning. Hver dag begynder med en fælles gennemgang af de planlagte aktiviteter med henblik på at skabe en tydelig struktur for undervisningen. Undervisningsformerne inkluderer fælles gennemgang af teori og code-along, løsning af individuelle programmeringsopgaver og projektarbejde i mindre teams. Underviser er i løbende dialog med den enkelte elev og justerer opgaverne efter dennes niveau.
 
 #### Løbende evaluering og feedback i undervisningen
 

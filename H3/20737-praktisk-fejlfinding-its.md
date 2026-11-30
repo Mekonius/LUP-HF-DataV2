@@ -29,9 +29,9 @@ Endvidere trænes lærlingen i at dokumentere fejl, årsager, løsningsforslag o
 
 - Lærlingen kan anvende fejlfindingskommandoer op mod en kommandobaseret grænseflade (CMD,CLI).
 
-#### Løbende evaluering og feedback i undervisningen
+Forløbet begynder med kendte, afgrænsede fejl på klienter og netværksforbindelser. Derefter arbejder lærlingen med fejl, der går på tværs af VLAN, routing, servere og firewalls. Kompleksiteten øges gradvist, mens lærlingen overtager ansvaret for problemverificering, hypotesedannelse, test, fejlretning og dokumentation af hele processen.
 
-{{< var feedback-standard >}}
+#### Løbende evaluering og feedback i undervisningen
 
 Underviseren giver feedback på følgende:
 
@@ -49,15 +49,14 @@ Underviseren giver feedback på følgende:
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Følgende ligger som grundlag for den afsluttende karakter:
 
-- Individuel teoretiske test (25%)
-
-- Lærlingens udarbejdede dokumentation (25%)
-
-- Lærlingens udarbejdede fejlfindings dokumentation (25%)
-
-- Praktisk fremvisning af fejlfindings metodik (25%)
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Individuel teoretisk test | 25 % |
+| Lærlingens udarbejdede dokumentation | 25 % |
+| Lærlingens udarbejdede fejlfindingsdokumentation | 25 % |
+| Praktisk fremvisning af fejlfindingsmetodik | 25 % |
 
 ##### Bedømmelseskriterier
 
@@ -73,7 +72,7 @@ Følgende anvendes som bedømmelseskriterier
 
 ##### Væsentlige og uvæsentlige mangler
 
-{{< var karakter-12-standard >}}
+**Den fremragende præstation (12) – uvæsentlige mangler:**
 
 - Lærlingens praktiske færdigheder lever fuldt ud op til gældende kompetencemæssige standard. Enkeltstående uvæsentlige kompetencemæssige mangler accepteres, hvis eleven selv kan påpege fejlene
 
@@ -81,11 +80,10 @@ Følgende anvendes som bedømmelseskriterier
 
 - Lærlingen kan strukturere, planlægge, udføre og systematisk gennemføre praktisk fejlfinding på et entreprisemiljø
 
-{{< var karakter-02-standard >}}
+**Den tilstrækkelige præsentation (02) – væsentlige mangler:**
 
 - Lærlingens praktiske færdigheder lever minimalt op til gældende kompetencemæssige standard. Væsentlige minimale kompetencemæssige mangler accepteres.
 
 - Lærlingen kan demonstrere minimal forståelse for modulets dybde og bredde samt kommunikere på et fagligt minimalt niveau
 
 - Lærlingen kan med minimalt accepteret niveau planlægge, udføre og gennemføre praktisk fejlfinding på et entreprisemiljø
-

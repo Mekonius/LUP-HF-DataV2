@@ -9,21 +9,43 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+::: {.ai-indhold}
+**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
+
+Undervisningen har til formål at give lærlingen en praktisk forståelse af, hvordan data anvendes til at træne, teste og evaluere en maskinlæringsmodel. Der arbejdes med problemformulering, dataindsamling, datakvalitet, featurevalg, klassifikation, regression, trænings- og testdata, relevante målepunkter, frameworks og dokumentation af modellens begrænsninger.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+::: {.ai-indhold}
+**AI INDHOLD – INSPIRATION; FORMELLE LÆRINGSMÅL AFVENTER KILDEKONTROL**
+
+Lærlingen kan:
+
+- forklare grundlæggende principper for superviseret og ikke-superviseret læring,
+- omsætte en praksisnær problemstilling til en maskinlæringsopgave,
+- indsamle, undersøge og forberede data til træning og test,
+- håndtere manglende værdier og vælge relevante features,
+- vælge og anvende en relevant klassifikations- eller regressionsmodel,
+- træne, teste og sammenligne modeller ved hjælp af relevante målepunkter,
+- anvende et maskinlæringsframework til implementering og evaluering,
+- dokumentere datagrundlag, metode, resultater, fejlkilder og begrænsninger.
+
+Forløbet går fra problem og dataforståelse over forberedelse og baseline til modeltræning, test, forbedring og præsentation. Målene er lokale inspirationsforslag og ikke officielle mål.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Løbende evaluering og feedback i undervisningen
 
 {{< var feedback-standard >}}
 
-- Formativ Feedback
+- Formativ feedback
 
-- Anvendelse af Maskinlæring i Gruppearbejde: Lærlingene opfordres til at arbejde sammen om at anvende maskinlæring til at løse praktiske opgaver. De skal udveksle idéer og evaluere hinandens arbejde, med fokus på valg af maskinlæringsmetoder, dataforberedelse, samt træning og testning af modeller. Formålet er at styrke deres evne til at identificere forbedringsmuligheder og give konstruktiv feedback, som kan anvendes til at optimere deres egne modeller og metoder.
-
-- Dataforberedelse og Modellering: Lærlingene skal fokusere på indsamling og forberedelse af data, der er egnet til maskinlæring. De skal diskutere og evaluere forskellige tilgange til dataforberedelse, herunder håndtering af manglende værdier og valg af relevante features, for at sikre en høj kvalitet i de anvendte datasæt.
+  - Anvendelse af maskinlæring i gruppearbejdet: Lærlingene samarbejder om praktiske opgaver, udveksler idéer og evaluerer valg af metode, dataforberedelse samt træning og test af modeller.
+  - Dataforberedelse og modellering: Lærlingene diskuterer og evaluerer dataindsamling, manglende værdier, relevante features og datasættets kvalitet.
 
 #### Afsluttende bedømmelse (Delkarakter)
 
@@ -31,31 +53,44 @@
 
 <!-- REDAKTION: Kilden indeholder ikke et særskilt bedømmelsesgrundlag for denne fagplacering. Indsæt eller kontrollér grundlaget. -->
 
+::: {.ai-indhold}
+**AI INDHOLD – FORSLAG TIL FAGLIG GODKENDELSE**
+
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Problemformulering, dataindsamling og dataforberedelse | 25 % |
+| Valg og implementering af model | 35 % |
+| Træning, test og faglig evaluering | 25 % |
+| Dokumentation og præsentation | 15 % |
+
+**AI INDHOLD – SLUT**
+:::
+
 ##### Bedømmelseskriterier
 
-- Forståelse af Maskinlæring og Læringsprincipper:
+- Forståelse af maskinlæring og læringsprincipper
 
-- Lærlingen skal demonstrere en klar forståelse af, hvordan maskiner lærer, og kunne forklare de forskellige læringsmetoder og deres anvendelser.
+  - Lærlingen kan forklare, hvordan modeller lærer, samt beskrive relevante læringsmetoder og deres anvendelse.
 
-- Anvendelse af Maskinlæring til Praktiske Opgaver:
+- Anvendelse på praktiske opgaver
 
-- Lærlingen vurderes på deres evne til at anvende relevante maskinlæringsmodeller til at løse konkrete opgaver, med særlig vægt på korrekt anvendelse af klassificering og regression.
+  - Lærlingen kan anvende relevante modeller til konkrete opgaver, herunder klassifikation og regression.
 
-- Dataindsamling og Forberedelse:
+- Dataindsamling og forberedelse
 
-- Lærlingen skal vise deres evne til at indsamle og forberede data, som er egnet til maskinlæring, herunder forståelse for betydningen af datasætets kvalitet og relevans.
+  - Lærlingen kan indsamle og forberede egnede data og forklare betydningen af kvalitet og relevans.
 
-- Kendskab til Maskinlæringsmetoder:
+- Valg af metode
 
-- Lærlingen bedømmes på deres viden om forskellige maskinlæringsmetoder, og evnen til at vælge den mest hensigtsmæssige metode til den givne opgave.
+  - Lærlingen kan vælge og begrunde en hensigtsmæssig maskinlæringsmetode til opgaven.
 
-- Træning og Testning af Modeller:
+- Træning og test af modeller
 
-- Lærlingen skal demonstrere evnen til effektivt at træne og teste modeller, herunder brugen af relevante evalueringsmetoder og optimeringsstrategier.
+  - Lærlingen kan træne og teste modeller med relevante evalueringsmetoder og forbedringsstrategier.
 
-- Anvendelse af Maskinlæringsframeworks:
+- Anvendelse af frameworks
 
-- Lærlingen vurderes på deres praktiske færdigheder i at anvende maskinlæringsframeworks til at udvikle og evaluere modeller, med fokus på både forståelse og korrekt implementering.
+  - Lærlingen kan anvende et maskinlæringsframework korrekt til udvikling og evaluering.
 
 ##### Væsentlige og uvæsentlige mangler
 
@@ -66,4 +101,3 @@
 {{< var karakter-02-standard >}}
 
 - Lærlingen opfylder de grundlæggende krav, men deres arbejde har væsentlige mangler, især i forhold til modellernes præcision eller dataforberedelsen. De formår dog at gennemføre en løsning, der løser opgaven med tilstrækkelig kvalitet.
-

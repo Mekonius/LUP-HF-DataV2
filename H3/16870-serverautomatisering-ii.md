@@ -9,11 +9,39 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+::: {.ai-indhold}
+**AI INDHOLD – forslag til faglig godkendelse**
+
+Formålet med undervisningen er, at lærlingen kan udvikle genanvendelige automatiseringsløsninger i et scriptsprog, som kan anvendes på tværs af platforme. Der arbejdes med egne funktioner, dokumentation, indbygget hjælp, programstrukturer samt biblioteker og moduler.
+
+Forløbet bygger videre på Serverautomatisering I og gennemføres gennem stigende komplekse administrationsopgaver, som samles i et dokumenteret modul.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: Forslaget er baseret på IU's undervisningsvejledning for fag 16870. Den gældende uddannelsesordning skal fortsat kontrolleres. -->
+
+::: {.ai-indhold}
+**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
+
+**Formelle læringsmål afventer kildekontrol.** Forslagene er lokale inspirationsmål og er ikke officielle mål i uddannelsesordningen.
+
+Efter undervisningen forventes det, at lærlingen kan:
+
+- anvende et scriptsprog på tværs af relevante platforme
+- udvikle egne genanvendelige funktioner
+- dokumentere funktioner og deres parametre
+- implementere indbygget brugerhjælp
+- anvende relevante programstrukturer i scripts
+- samle og anvende funktioner i biblioteker eller moduler
+- teste og fejlrette automatiseringsløsningen systematisk
+
+Progressionen går fra repetition af scriptsprogets grundbegreber over programstrukturer og egne funktioner til avancerede funktioner, indbygget hjælp og moduler. Forløbet afsluttes med test, dokumentation og præsentation af en genanvendelig automatiseringsløsning.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -35,11 +63,11 @@ Underviseren giver feedback på følgende:
 
 Følgende ligger som grundlag for den afsluttende karakter
 
-- Evnen til at indgå i et hold, så andre også kan benytte fælles Serverautomatiserings-udvikling. (0.3)
-
-- Evnen til at skabe overblik over Serverautomatisering via diagrammer (0.2)
-
-- Udviser forståelse for brug af Serverautomatiserings-værktøj (0.5)
+| Bedømmelseselement | Vægt |
+|---|---:|
+| Samarbejde om en fælles serverautomatiseringsløsning | 30 % |
+| Diagrammer og dokumentation af automatiseringen | 20 % |
+| Forståelse og anvendelse af serverautomatiseringsværktøjer | 50 % |
 
 ##### Bedømmelseskriterier
 
@@ -70,4 +98,3 @@ Følgende anvendes som bedømmelseskriterier
 - Eleven kan demonstrere minimal forståelse for modulets dybde og bredde samt kommunikere på et fagligt minimalt niveau
 
 - Eleven kan med minimalt accepteret niveau planlægge, udføre og systematisk fejlrette i arbejdsprocessen
-

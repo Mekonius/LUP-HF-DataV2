@@ -9,11 +9,42 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+::: {.ai-indhold}
+**AI INDHOLD – forslag til faglig godkendelse**
+
+Formålet med undervisningen er, at lærlingen videreudvikler statiske websider til interaktive clientside-applikationer. Lærlingen arbejder med JavaScript, funktioner, objekter, DOM-manipulation, asynkron kommunikation med et backend-API, sikkerhed, performance, test og dokumentation.
+
+Forløbet tager udgangspunkt i en eksisterende webside, som trinvis udvides med validering, dynamiske data og kommunikation med en webservice.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: IU's undervisningsvejledning fordeler clientsideprogrammeringens målpind 10-19 til H2. Den gældende uddannelsesordning skal fortsat kontrolleres. -->
+
+::: {.ai-indhold}
+**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
+
+**Formelle læringsmål afventer kildekontrol.** Forslagene er lokale inspirationsmål og er ikke officielle mål i uddannelsesordningen.
+
+Efter undervisningen forventes det, at lærlingen kan:
+
+- anvende grundlæggende JavaScript-kommandoer og kontrolstrukturer
+- udvikle og anvende funktioner med parameteroverførsel
+- arbejde med JavaScript-objekter
+- forklare væsentlige forskelle mellem JavaScript og et objektorienteret sprog
+- anvende JavaScript til at tilføre funktionalitet til en webside
+- navigere i og manipulere DOM'en ved hjælp af relevante værktøjer eller biblioteker
+- kommunikere asynkront med et backend-API eller en webservice
+- anvende best practice for sikker og effektiv clientside-kode
+- identificere og håndtere almindelige clientside-risici, herunder cross-site scripting
+- teste og dokumentere funktionaliteten i en udviklet webapplikation
+
+Progressionen går fra grundlæggende JavaScript og funktioner over objekter, events og DOM-manipulation til asynkron datakommunikation. Forløbet afsluttes med sikkerhed, performance, test og dokumentation af en samlet clientside-applikation.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -31,35 +62,43 @@ Underviseren giver feedback på følgende:
 
 Følgende ligger som grundlag for den afsluttende karakter
 
-- Evnen til at indgå i et hold, så andre også kan benytte fælles scripting- og HTML- udvikling. 30%
+| Bedømmelseselement | Vægt |
+|---|---:|
+| Evnen til at indgå i et hold, så andre også kan benytte den fælles scripting- og HTML-udvikling | 30 % |
+| Evnen til at skrive og forstå læsbar kode | 20 % |
+| Forståelse for brug af scripting og HTML | 50 % |
 
-- Demonstrere evnen til at arbejde sammen med andre udviklere omkring JavaScript og HTML-projekter.
+Uddybning af bedømmelseselementerne:
 
-- Opnå forståelse for vigtigheden af klar og dokumenteret kode, der er let for andre at forstå og vedligeholde.
+- **Evnen til at indgå i et hold, så andre også kan benytte den fælles scripting- og HTML-udvikling**
 
-- Lære at implementere og følge fælles kodestandarder i udviklingsteam.
+  - Demonstrere evnen til at arbejde sammen med andre udviklere omkring JavaScript- og HTML-projekter.
 
-- Diskussion af bedste praksis for kodestruktur og kommentering.
+  - Opnå forståelse for vigtigheden af klar og dokumenteret kode, der er let for andre at forstå og vedligeholde.
 
-- Træning i brug af Git til versionsstyring og samarbejde om scripting og HTML-projekter.
+  - Lære at implementere og følge fælles kodestandarder i udviklingsteam.
 
-- Håndtering af merge konflikter og sammenfletning af ændringer i et teammiljø
+  - Diskussion af bedste praksis for kodestruktur og kommentering.
 
-- Evnen til at skrive og forstå læsbarkode 20%
+  - Træning i brug af Git til versionsstyring og samarbejde om scripting- og HTML-projekter.
 
-- Bedømmer viden om best practices inden for skrive- og læsbar kode. Dette kan omfatte kodeeksempler med kommentarer eller spørgsmål om kodeforståelse.
+  - Håndtering af merge-konflikter og sammenfletning af ændringer i et teammiljø.
 
-- Evaluering af evnen til at læse og rette fejl i eksisterende kode. Dette kan være gennem en praktisk test eller en skriftlig opgave.
+- **Evnen til at skrive og forstå læsbar kode**
 
-- Udviser forståelse for brug af scripting og HTML 50%
+  - Bedømmer viden om best practices inden for skrive- og læsbar kode. Dette kan omfatte kodeeksempler med kommentarer eller spørgsmål om kodeforståelse.
 
-- Anvende JavaScript og HTML effektivt i projekter eller opgaver.
+  - Evaluering af evnen til at læse og rette fejl i eksisterende kode. Dette kan være gennem en praktisk test eller en skriftlig opgave.
 
-- Anvende Frameworks så som Jquerry, Vue, React og Angular osv.
+- **Forståelse for brug af scripting og HTML**
 
-- Demonstrere grundlæggende viden om scripting og HTML, herunder DOM-manipulation og begivenhedshåndtering.
+  - Anvende JavaScript og HTML effektivt i projekter eller opgaver.
 
-- Anvende Css frameworks så som Tailwind, bootstrap.
+  - Anvende frameworks såsom jQuery, Vue, React og Angular.
+
+  - Demonstrere grundlæggende viden om scripting og HTML, herunder DOM-manipulation og begivenhedshåndtering.
+
+  - Anvende CSS-frameworks såsom Tailwind og Bootstrap.
 
 ##### Bedømmelseskriterier
 
@@ -101,3 +140,13 @@ Følgende anvendes som bedømmelseskriterier
 
 - Elevens praktiske færdigheder lever minimalt op til gældende kompetencemæssige standard.
 
+::: {.ai-indhold}
+**AI INDHOLD – forslag til fagspecifikke kendetegn for 02**
+
+- Lærlingen kan med væsentlige mangler udvikle en enkel clientside-løsning med JavaScript og HTML.
+- Lærlingen kan i minimalt acceptabel grad anvende funktioner, objekter, events og DOM-manipulation.
+- Lærlingen kan med støtte kommunikere med et backend-API og gennemføre en grundlæggende test af løsningen.
+- Dokumentation og anvendelse af faglige termer er tilstrækkelig, men kan være upræcis eller ufuldstændig.
+
+**AI INDHOLD – SLUT**
+:::

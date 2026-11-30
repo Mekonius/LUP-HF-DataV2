@@ -9,21 +9,44 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+::: {.ai-indhold}
+**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
+
+Undervisningen har til formål at give lærlingen kompetencer til at designe og implementere en dataflowbaseret løsning, der kan håndtere forskellige datatyper og filformater. Der arbejdes med dataindsamling, transport, pipelines, behandling, software- og cloudvalg, sikkerhed, anonymisering, governance, dataejerskab og dokumentation.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+::: {.ai-indhold}
+**AI INDHOLD – INSPIRATION; FORMELLE LÆRINGSMÅL AFVENTER KILDEKONTROL**
+
+Lærlingen kan:
+
+- analysere et databehov og designe en sammenhængende big data-løsning,
+- forklare betydningen af relevante datatyper, filformater og datakvalitet,
+- vælge protokoller og transportteknologier ud fra krav til data og løsning,
+- beskrive og implementere dataflows og datapipelines deklarativt,
+- koble pipelinekonfiguration og dokumentation til versionsstyring,
+- vælge relevant software, lagring og eventuelle cloudtjenester,
+- implementere passende sikkerhed, kryptering eller anonymisering ved dataoverførsel,
+- forklare data governance, dataejerskab og relevante håndteringsstrategier,
+- teste, dokumentere og præsentere den samlede løsning.
+
+Forløbet går fra datakilder, typer og formater over transport og pipelines til behandling, sikkerhed, governance, drift og samlet evaluering. Målene er lokale inspirationsforslag og ikke officielle mål.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Løbende evaluering og feedback i undervisningen
 
 {{< var feedback-standard >}}
 
-- Formativ Feedback
+- Formativ feedback
 
-- Design og Implementering af Big Data Løsninger i Gruppearbejde: Lærlingene opfordres til at designe og evaluere hinandens Big Data-løsninger. Dette inkluderer opsamling, behandling og præsentation af data fra forskellige kilder, samt implementering af sikkerhedsmæssige foranstaltninger. Målet er at styrke deres evne til at give og modtage konstruktiv feedback, så de kan identificere styrker og svagheder i hinandens arbejde, og anvende denne indsigt til at forbedre deres egne færdigheder og løsninger.
-
-- Sikkerhed og Anonymisering i Dataoverførsel: Lærlingene skal tage stilling til sikkerhed og anonymisering ved overførsel af data mellem systemer. De skal diskutere og evaluere forskellige metoder, såsom kryptering og data governance, for at sikre, at deres løsninger overholder relevante love og forskrifter, herunder GDPR og Databeskyttelsesloven.
+  - Design og implementering: Lærlingene designer og evaluerer hinandens big data-løsninger med fokus på opsamling, behandling, præsentation og sikkerhedsforanstaltninger.
+  - Sikkerhed og anonymisering: Lærlingene diskuterer og evaluerer kryptering, anonymisering og data governance i forbindelse med dataoverførsel og relevante regler.
 
 #### Afsluttende bedømmelse (standpunktskarakter)
 
@@ -31,35 +54,49 @@
 
 <!-- REDAKTION: Kilden indeholder ikke et særskilt bedømmelsesgrundlag for denne fagplacering. Indsæt eller kontrollér grundlaget. -->
 
+::: {.ai-indhold}
+**AI INDHOLD – FORSLAG TIL FAGLIG GODKENDELSE**
+
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Analyse og design af dataløsningen | 20 % |
+| Implementering af dataopsamling, transport og behandling | 30 % |
+| Dataflows, pipelines, formater og teknologivalg | 20 % |
+| Sikkerhed, anonymisering og governance | 15 % |
+| Test, dokumentation og præsentation | 15 % |
+
+**AI INDHOLD – SLUT**
+:::
+
 ##### Bedømmelseskriterier
 
-- Design og Opbygning af Big Data Løsning:
+- Design og opbygning
 
-- Lærlingen vurderes på deres evne til at designe og implementere en funktionel Big Data løsning, som kan håndtere forskellige datatyper og formattyper, samt integrere sikkerhedsmæssige overvejelser i løsningen.
+  - Lærlingen kan designe og implementere en funktionel big data-løsning, som håndterer forskellige datatyper og filformater og inddrager sikkerhed.
 
-- Forståelse af Data Typer og Filformater:
+- Datatyper og filformater
 
-- Lærlingen skal vise en dyb forståelse af, hvordan forskellige data typer og filformater påvirker opsamling, behandling og præsentation af data i en Big Data løsning.
+  - Lærlingen kan forklare, hvordan datatyper og filformater påvirker opsamling, behandling og præsentation.
 
-- Kendskab til Data Protokoller og Transportteknologier:
+- Protokoller og transportteknologier
 
-- Lærlingen bedømmes på deres kendskab til relevante protokoller og teknologier for data transport, og deres evne til at vælge den rette teknologi baseret på opgavekravene.
+  - Lærlingen kan vælge en relevant teknologi ud fra opgavens krav.
 
-- Deklarativ Beskrivelse af Data Pipelines:
+- Deklarativ beskrivelse af datapipelines
 
-- Lærlingen skal kunne redegøre for og anvende deklarative metoder til at beskrive og styre data pipelines, herunder hvordan disse kan integreres med versionskontrolsystemer.
+  - Lærlingen kan beskrive og styre datapipelines deklarativt og integrere konfigurationen med versionsstyring.
 
-- Sikkerhed og Anonymisering i Datahåndtering:
+- Sikkerhed og anonymisering
 
-- Lærlingen skal demonstrere forståelse for sikkerheds- og anonymiseringskrav i forbindelse med dataoverførsel, og kunne implementere løsninger, der overholder gældende lovgivning.
+  - Lærlingen forstår krav ved dataoverførsel og kan implementere relevante sikkerheds- og anonymiseringstiltag.
 
-- Software og Cloudløsninger i Big Data:
+- Software og cloudløsninger
 
-- Lærlingen bedømmes på deres evne til at vælge og anvende passende software og cloudløsninger til Big Data processer, baseret på opgavekrav og datatyper.
+  - Lærlingen kan vælge og anvende passende software og cloudløsninger ud fra opgavekrav og datatyper.
 
-- Data Governance og Håndteringsstrategier:
+- Data governance og håndteringsstrategier
 
-- Lærlingen skal vise evne til at beskrive og implementere datahåndteringsstrategier, med fokus på data governance og håndtering af dataejerforhold.
+  - Lærlingen kan beskrive og implementere data governance og håndtere dataejerforhold.
 
 ##### Væsentlige og uvæsentlige mangler
 
@@ -70,4 +107,3 @@
 {{< var karakter-02-standard >}}
 
 - Lærlingen opfylder minimalt kravene, men deres løsning har væsentlige mangler i enten design, sikkerhed eller funktionalitet. De formår dog at levere en løsning, som kan udføre de grundlæggende opgaver med tilstrækkelig kvalitet.
-

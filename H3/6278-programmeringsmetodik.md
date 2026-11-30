@@ -9,11 +9,36 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+::: {.ai-indhold}
+**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
+
+Undervisningen har til formål at udvikle lærlingens evne til at indgå professionelt i et programmeringsteam. Der arbejdes med agile principper, Scrum, planlægning og estimering, visuel opgavestyring samt faglig feedback på kode og løsningsdesign.
+
+Lærlingen træner at omsætte krav til prioriterede arbejdsopgaver, følge fremdrift og justere arbejdsprocessen på baggrund af feedback og erfaringer. Design patterns inddrages som fælles fagligt sprog, når alternative løsninger analyseres og vurderes.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+::: {.ai-indhold}
+**AI INDHOLD – INSPIRATION; FORMELLE LÆRINGSMÅL AFVENTER KILDEKONTROL**
+
+Lærlingen kan:
+
+- redegøre for centrale agile værdier, principper og faglige begreber,
+- planlægge og følge et mindre udviklingsforløb med roller og aktiviteter fra Scrum,
+- oprette og anvende backlog, sprint, Kanban-board og burndown til opgavestyring,
+- nedbryde og tidsestimere programmeringsopgaver på et realistisk grundlag,
+- indgå konstruktivt i et programmeringsteam og tage ansvar for fælles fremdrift,
+- give, modtage og omsætte konkret faglig feedback,
+- sammenligne løsningsmuligheder og vurdere relevante design patterns,
+- evaluere og justere teamets agile arbejdsproces.
+
+Forløbet går fra fælles begreber og korte øvelser i estimering og feedback til et teambaseret udviklingsforløb med planlægning, sprintarbejde og retrospektiv evaluering. Målene er lokale inspirationsforslag og skal kontrolleres mod den gældende uddannelsesordning.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -29,41 +54,19 @@ Underviseren giver feedback på følgende:
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Følgende ligger som grundlag for den afsluttende karakter:
 
-- Observation af lærlingens evne til at indgå i et programmeringsteam. 30%
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Observation af lærlingens evne til at indgå i et programmeringsteam | 30 % |
+| Praktisk vurdering af evnen til at tidsestimere arbejdsopgaver | 20 % |
+| Observation af lærlingens anvendelse af det agile manifest og agile arbejdsformer | 50 % |
 
-- Lærlingen skal kunne aktivt give og modtage feedback, åbenhed over for konstruktiv kritik er vigtig.
+Ved vurderingen af teamarbejdet lægges der vægt på, at lærlingen aktivt kan give og modtage specifik og hjælpsom feedback, identificere styrker og forbedringsområder samt vurdere design patterns og forskellige tilgange til problemer.
 
-- Lærlingen skal kunne give specifik og hjælpsom feedback.
+Ved vurderingen af estimering lægges der vægt på, at lærlingen kan analysere opgaven og dens kompleksitet og på den baggrund afgive et realistisk tidsestimat.
 
-- Lærlingen skal kunne identificere styrker og områder til forbedring
-
-- Lærlingen skal kunne vurdere designmonstre og sammenligne tilgange til problemer
-
-- Lærlingen skal være i stand til at give fagligt og konstruktivt feedback negativt/positivt.
-
-- Lærlingen skal være åben og lærer af fagligt og konstruktivt feedback.
-
-- Praktisk vurdering i at kunne tidsestimere arbejdsopgaver 20%
-
-- Lærlingen skal analysere opgaven og vurdere dens kompleksitet.
-
-- Lærlingen skal give et realistisk estimat for, hvor lang tid opgaven vil tage.
-
-- Lærlingen skal tdsestimaterne skal være nøjagtige og realistiske.
-
-- Observation af lærlingens evne til brug af, for det agile manifest 50%
-
-- Lærlingen skal vise forståelse og anvende principperne i det det agile manifest.
-
-- Lærlingen skal demonstrere evnen til at arbejde i et agilt team.
-
-- Lærlingen skal inkorporere feedback og fortage nødvendige justeringer.
-
-- Lærlingen skal demonstrere forståelse for og anvendelse af agile værktøjer og teknikker.
-
-- Lærlingen skal vise evnen til at prioritere arbejde baseret på deres backlog/sprint/grooming.
+Ved vurderingen af agile arbejdsformer lægges der vægt på, at lærlingen kan anvende agile principper, indgå i et agilt team, omsætte feedback til justeringer og prioritere arbejdet med backlog, sprint og grooming.
 
 ##### Bedømmelseskriterier
 
@@ -95,9 +98,26 @@ Følgende anvendes som bedømmelseskriterier
 
 {{< var karakter-12-standard >}}
 
-- Elevens/lærlingens praktiske færdigheder lever fuldt ud op til gældende kompetencemæssige standard. Enkeltstående uvæsentlige kompetencemæssige mangler ac
+<!-- REDAKTION: Den oprindelige sætning sluttede ufuldstændigt med "ac". Forslaget nedenfor skal fagligt godkendes. -->
+
+::: {.ai-indhold}
+**AI INDHOLD – FORSLAG TIL KENDETEGN FOR KARAKTEREN 12**
+
+- Lærlingens praktiske færdigheder lever fuldt ud op til det forventede niveau. Enkelte uvæsentlige mangler accepteres, når lærlingen selv kan identificere og korrigere dem.
+- Lærlingen anvender agile begreber og værktøjer sikkert og kan begrunde valg i planlægning, estimering og prioritering.
+- Lærlingen bidrager aktivt og konstruktivt til teamets arbejde og omsætter faglig feedback til relevante forbedringer.
+
+**AI INDHOLD – SLUT**
+:::
 
 {{< var karakter-02-standard >}}
 
-<!-- REDAKTION: Indsæt eller kontrollér de fagspecifikke kendetegn for karakteren 02. -->
+::: {.ai-indhold}
+**AI INDHOLD – FORSLAG TIL KENDETEGN FOR KARAKTEREN 02**
 
+- Lærlingen demonstrerer den minimalt acceptable forståelse af agile begreber og kan med støtte anvende centrale værktøjer til planlægning og opfølgning.
+- Lærlingen kan afgive et enkelt, overordnet estimat og deltage i teamets arbejdsproces, men præcision, begrundelser eller opfølgning har væsentlige mangler.
+- Lærlingen kan give eller modtage enkel faglig feedback og gennemføre de mest nødvendige justeringer.
+
+**AI INDHOLD – SLUT**
+:::

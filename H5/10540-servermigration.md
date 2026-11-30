@@ -9,11 +9,28 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+
+Undervisningen har til formål at gøre lærlingen i stand til at kortlægge en eksisterende infrastruktur og planlægge og gennemføre en kontrolleret migration til en ny løsning. Der arbejdes med inventar, afhængigheder, forretningskritiske tjenester, risici, nyt design, datamigrering, test, tilbagerulning, uforudsete hændelser og dokumentation.
+
+
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+
+Lærlingen kan:
+
+- kortlægge en ukendt infrastruktur, herunder topologi, udstyr, services, data og afhængigheder,
+- identificere forretningskritiske elementer og krav til oppetid og dataintegritet,
+- udarbejde et nyt infrastrukturelt design på baggrund af behov og risici,
+- planlægge rækkefølge, ressourcer, kommunikation, test og tilbagerulning,
+- migrere relevante data og tjenester til den nye løsning,
+- håndtere og dokumentere uforudsete hændelser under migrationen,
+- verificere funktionalitet, tilgængelighed og datakvalitet efter flytningen,
+- udarbejde opdateret drifts- og infrastrukturdokumentation.
+
+Forløbet går fra discovery og afhængighedsanalyse over måldesign og migrationsplan til gennemførelse, verifikation, fejlretning og overdragelse. Målene er lokale inspirationsforslag og ikke officielle mål.
+
+
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -37,15 +54,14 @@ Underviseren giver feedback på følgende:
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Følgende ligger som grundlag for den afsluttende karakter:
 
-- Identifikation af eksisterende infrastruktur (30%)
-
-- Design af ny infrastruktur løsning (30%)
-
-- Det daglige arbejde (logisk/analytisk tilgang til opgaven) (30%)
-
-- Implementeringsplan til flytning af data/tjenester (10%)
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Identifikation af eksisterende infrastruktur | 30 % |
+| Design af ny infrastrukturløsning | 30 % |
+| Det daglige arbejde og den logiske/analytiske tilgang | 30 % |
+| Implementeringsplan for flytning af data og tjenester | 10 % |
 
 ##### Bedømmelseskriterier
 
@@ -90,4 +106,3 @@ Følgende anvendes som bedømmelseskriterier
 - Lærlingen kan i minimal grad designe infrastruktur
 
 - Lærlingen kan i minimal grad implementere infrastruktur
-

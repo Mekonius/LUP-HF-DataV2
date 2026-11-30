@@ -9,11 +9,31 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+
+
+Undervisningen har til formål at udvikle lærlingens evne til at designe, etablere og administrere en clusterløsning, der understøtter høj tilgængelighed og belastningsfordeling. Der arbejdes praksisnært med kravspecifikation, teknologivalg, installation, konfiguration, ressourcer, vedligeholdelse, fejlfinding og dokumentation på Windows- og/eller Linux-platforme.
+
+
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: Forslaget er baseret på IU's undervisningsvejledning for fag 16868. Gældende uddannelsesordning skal fortsat kontrolleres. -->
+
+
+
+Lærlingen kan:
+
+- analysere en kravspecifikation og vælge en passende clusterteknologi,
+- designe, planlægge, installere, konfigurere og dokumentere en samlet clusterløsning,
+- etablere og vedligeholde clusters til relevante serverfunktioner,
+- konfigurere clusterressourcer på Windows- og/eller Linux-platforme,
+- etablere en webapplikationscluster eller tilsvarende praksisnær service,
+- installere og afprøve Network Load Balancing eller en tilsvarende løsning,
+- gennemføre systematisk fejlfinding på clusterets ressourcer og services.
+
+Forløbet går fra krav, tilgængelighed og design over installation og konfiguration til drift, belastningstest, fejlfinding og dokumentation. Målene er lokale inspirationsforslag og ikke officielle mål.
+
+
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -25,7 +45,7 @@ Underviseren giver feedback på følgende:
 
 - Design af Clusterløsning
 
-- Arbejdsopgaver i ItsLearning
+- Arbejdsopgaver i Studie+
 
 - Formativ dialog omkring hvad eleven skal arbejde med for at nå undervisningsmålet
 
@@ -33,13 +53,13 @@ Underviseren giver feedback på følgende:
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Følgende ligger som grundlag for den afsluttende karakter:
 
-- Gruppe praktisk opgave (CASE) (50%)
-
-- Gruppe fremlæggelse af design (CASE) (10%)
-
-- Det daglige arbejde med teori og praksis (40%)
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Praktisk gruppeopgave (case) | 50 % |
+| Gruppefremlæggelse af design (case) | 10 % |
+| Det daglige arbejde med teori og praksis | 40 % |
 
 ##### Bedømmelseskriterier
 
@@ -80,4 +100,3 @@ Følgende anvendes som bedømmelseskriterier
 - Lærlingen kan i minimal grad designe og opbygge et Clusterløsning
 
 - Lærlingen kan i minimal grad dokumentere det designede Clusterløsning
-

@@ -9,19 +9,43 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+
+
+
+Formålet med undervisningen er, at lærlingen kan anvende PowerShell til sikker automatisering og fjernadministration af servere og klienter. Lærlingen arbejder med cmdlets, hjælpefunktioner, pipeline, variable, aliases, systemkald og datahåndtering mod blandt andet Active Directory eller en databasestruktur.
+
+Undervisningen er praksisorienteret og opbygges omkring mindre scripts, som gradvist samles i en løsning til en konkret administrationsopgave.
+
+
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: Målpindene er bearbejdet fra IU's undervisningsvejledning. Den gældende uddannelsesordning skal fortsat kontrolleres. -->
+
+
+
+Efter undervisningen forventes det, at lærlingen kan:
+
+- anvende PowerShell til automatisering og fjernadministration af servere og klienter
+- anvende relevante sikkerhedsindstillinger og rettigheder ved afvikling af scripts
+- finde og anvende cmdlets ved hjælp af de indbyggede hjælpefunktioner
+- anvende pipeline til at behandle og overføre objekter mellem cmdlets
+- anvende grundlæggende WBEM-funktionalitet, eksempelvis WMI eller CIM
+- anvende `-WhatIf`, `-Confirm` og transcript til kontrolleret og dokumenteret afvikling
+- anvende og forklare aliases
+- oprette og anvende variable i scripts
+- behandle data mod en relevant struktur, eksempelvis Active Directory eller SQL
+
+Progressionen går fra PowerShells opbygning og hjælpefunktioner over objekter, variable og pipeline til fjernadministration og automatisering. Forløbet afsluttes med sikkerhed, kontrolleret afvikling, datahåndtering og dokumentation af en samlet administrationsopgave.
+
 
 #### Løbende evaluering og feedback i undervisningen
 
-{{< var feedback-standard >}}
+
 
 Underviseren giver feedback på følgende:
 
-- Arbejdsopgaver i itslearning (udvalgte opgaver)
+- Arbejdsopgaver (udvalgte opgaver)
 
 - Praktisk arbejde i form af konfiguration på Microsoft Server
 
@@ -35,11 +59,11 @@ Underviseren giver feedback på følgende:
 
 Følgende ligger som grundlag for den afsluttende karakter
 
-- Muntlig fremlæggelse af praktisk arbejde (40%)
-
-- Aflevering af dokumentation/arbejdsopgaver (40%)
-
-- Løbende observationer (20%)
+| Bedømmelseselement | Vægt |
+|---|---:|
+| Multiple-choice test med fagets termer og begreber | 40 % |
+| Aflevering af dokumentation og arbejdsopgaver | 40 % |
+| Løbende observationer | 20 % |
 
 ##### Bedømmelseskriterier
 
@@ -57,7 +81,7 @@ Følgende anvendes som bedømmelseskriterier
 
 ##### Væsentlige og uvæsentlige mangler
 
-{{< var karakter-12-standard >}}
+**Den fremragende præstation (12) – uvæsentlige mangler:**
 
 - Lærlingen kan anvende korrekte faglige termer til dokumentation og kommunikation. Enkelte forkerte eller upræcise termer accepteres
 
@@ -65,9 +89,8 @@ Følgende anvendes som bedømmelseskriterier
 
 - Lærlingen skal kunne anvende MS Powershell til opgaveløsning med uvæsentlige mangler
 
-{{< var karakter-02-standard >}}
+**Den tilstrækkelige præsentation (02) – væsentlige mangler:**
 
 - Lærlingen kan i minimalt acceptable grad anvende faglige termer til dokumentation og kommunikation.
 
 - Lærlingen skal kunne anvende MS Powershell til opgaveløsning i minimalt acceptable grad
-

@@ -9,9 +9,6 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
-
 Formålet med undervisningen er, at lærlingen opnår et grundlæggende fundament for udvikling af relationelle databaser. Lærlingen arbejder med analyse, modellering, oprettelse og anvendelse af databaser samt med kode, der kommunikerer med en database.
 
 - **Databasedesign og modellering**
@@ -25,38 +22,28 @@ Formålet med undervisningen er, at lærlingen opnår et grundlæggende fundamen
 
 Undervisningen gennemføres med korte faglige oplæg, modelleringsøvelser og praksisnære udviklingsopgaver, hvor lærlingen dokumenterer både databasedesign og den tilhørende kode.
 
-**AI INDHOLD – SLUT**
-:::
-
 #### Læringsmål og didaktisk opbygning
-
-<!-- REDAKTION: De officielle læringsmål og afgrænsningen af del 1 skal fortsat kontrolleres mod den gældende uddannelsesordning. -->
-
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
-
-**Formelle læringsmål afventer kildekontrol.**
 
 Forslagene nedenfor er lokale læringsmål til undervisningens planlægning og er ikke officielle mål i uddannelsesordningen.
 
 Efter undervisningen forventes det, at lærlingen kan:
 
-- forklare centrale begreber i en relationel database
+- forklare centrale begreber som tabel, attribut, nøgle, relation og kardinalitet i en relationel database
+- anvende SQL-kommandoer til forespørgsler rettet mod en enkelt eller flere tabeller
 - identificere entiteter, attributter, nøgler og relationer i en enkel problemstilling
-- udarbejde et ER-diagram med relevante kardinaliteter
-- omsætte et databasedesign til tabeller og relationer
-- anvende grundlæggende normalisering til at reducere uhensigtsmæssig gentagelse af data
+- udarbejde et ER-diagram med tabeller, relationer og kardinaliteter
+- omsætte et ER-diagram til en fungerende database
+<!-- - anvende grundlæggende normalisering til at reducere uhensigtsmæssig gentagelse af data -->
 - oprette og populere en mindre database
 - anvende en code-first-tilgang og gennemføre en grundlæggende migration
 - forklare sammenhængen mellem objekter i programkode og tabeller i databasen
 - anvende fælles kodestandarder og dokumentere databasedesignet
-- beskrive grundlæggende risici og sikkerhedsforanstaltninger ved databaseadgang
-- forklare formålet med backup og gendannelse af data
+<!-- - beskrive grundlæggende risici og sikkerhedsforanstaltninger ved databaseadgang -->
+<!-- - forklare formålet med backup og gendannelse af data -->
 
 Den didaktiske progression går fra begreber og datamodellering over ER-diagrammer og normalisering til oprettelse af en database og adgang fra kode. Forløbet afsluttes med dokumentation, sikkerhedsovervejelser og præsentation af en mindre samlet løsning.
 
-**AI INDHOLD – SLUT**
-:::
+Underviser afdækker elevens forkundskaber inden for databaseprogrammering med henblik på differentiering og evt. særlige behov med henblik på inkluderende undervisning. Hver dag begynder med en fælles gennemgang af de planlagte aktiviteter med henblik på at skabe en tydelig struktur for undervisningen. Undervisningsformerne inkluderer fælles gennemgang af teori og code-along, løsning af individuelle opgaver og projektarbejde i mindre teams. Underviser er i løbende dialog med den enkelte elev og justerer opgaverne efter dennes niveau.
 
 #### Løbende evaluering og feedback i undervisningen
 

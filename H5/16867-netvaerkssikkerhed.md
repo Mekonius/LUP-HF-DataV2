@@ -9,11 +9,32 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+
+
+Undervisningen har til formål at udvikle lærlingens evne til at identificere og reducere sårbarheder i et virksomhedsnetværk. Der arbejdes med sikring af lag 2- og lag 3-enheder, logging og tidskilder, firewall, intrusion prevention, VPN, AAA, relevante standarder, praktisk implementering, standarder og regelsæt samt dokumentation.
+
+
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: Forslaget er baseret på IU's undervisningsvejledning for fag 16867. Gældende uddannelsesordning skal fortsat kontrolleres. -->
+
+
+Lærlingen kan:
+
+- forklare typiske sårbarheder i netværksinfrastruktur,
+- konfigurere relevante sikkerhedsfunktioner på lag 2- og lag 3-enheder,
+- konfigurere sikker logging, SNMP og NTP,
+- etablere og anvende en central syslog-løsning,
+- konfigurere en firewall til grundlæggende sikkerhedsoperationer,
+- implementere og afprøve et netværksbaseret intrusion prevention-system,
+- etablere IPsec VPN som site-to-site- og klientbaseret løsning,
+- implementere Authentication, Authorization and Accounting,
+- inddrage relevante standarder og regler, eksempelvis ISO 27001,
+- dokumentere og systematisk fejlfinde den samlede sikkerhedsløsning.
+
+Forløbet går fra trussels- og sårbarhedsforståelse over hardening, logging og adgangskontrol til firewall, IPS, VPN, samlet test og dokumentation. 
+
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -31,15 +52,14 @@ Underviseren giver feedback på følgende:
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Følgende ligger som grundlag for den afsluttende karakter:
 
-- Individuel teoretisk test (10%)
-
-- Individuel praktisk prøve (20%)
-
-- Laboratoriejournal fra LAB øvelser (20%)
-
-- Det daglige arbejde med teori og praksis (50%)
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Individuel teoretisk test | 10 % |
+| Individuel praktisk prøve | 20 % |
+| Laboratoriejournal fra labøvelser | 20 % |
+| Det daglige arbejde med teori og praksis | 50 % |
 
 ##### Bedømmelseskriterier
 
@@ -82,4 +102,3 @@ Følgende anvendes som bedømmelseskriterier
 - Lærlingen kan i minimal grad implementere og konfigurere sikkerhed på Netværk
 
 - Lærlingen kan i minimal grad konfigurere sikkerhedsprotokoller og produkter
-

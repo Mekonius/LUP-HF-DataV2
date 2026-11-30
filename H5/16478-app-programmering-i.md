@@ -9,11 +9,38 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+::: {.ai-indhold}
+**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
+
+Undervisningen har til formål at give lærlingen et grundlag for at udvikle en enkel app til en mobil platform. Der arbejdes med projektstruktur, appens livscyklus, brugerflader, events, navigation mellem visninger, dialoger, dokumentation og brugertest.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: Forslaget er baseret på IU's undervisningsvejledning for fag 16478. Gældende uddannelsesordning skal fortsat kontrolleres. -->
+
+::: {.ai-indhold}
+**AI INDHOLD – INSPIRATION; FORMELLE LÆRINGSMÅL AFVENTER KILDEKONTROL**
+
+Lærlingen kan:
+
+- udvikle en enkel app til en mobil enhed,
+- forklare projektets filstruktur og appens grundlæggende livscyklus,
+- programmere og designe en enkel brugerflade med almindelige elementer,
+- anvende relevante eventhandlers,
+- starte en anden app eller proces fra programkode,
+- anvende dialoger og håndtere input fra brugeren,
+- oprette flere visninger og overføre data mellem dem,
+- beskrive centrale forskelle mellem mobile udviklingsmiljøer,
+- kommentere og dokumentere kode,
+- gennemføre en enkel brugertest af funktionalitet og brugeroplevelse.
+
+Forløbet går fra projektstruktur og livscyklus over brugerflade og events til navigation, dataoverførsel, dokumentation og brugertest. Faget kan indgå som første del af et fortløbende App I–III-projekt. Målene er lokale inspirationsforslag og ikke officielle mål.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -33,13 +60,13 @@ Underviseren giver feedback på følgende:
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Følgende ligger som grundlag for den afsluttende karakter:
 
-- Evnen til at indgå i et hold, så andre også kan benytte fælles App-programmerings-udvikling. (0.3)
-
-- Evnen til at skabe overblik over App-programmerings-udvikling via diagrammer (0.2)
-
-- Udviser forståelse for brug af App-programmerings-programmering (0.5)
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Samarbejde om fælles appudvikling | 30 % |
+| Overblik gennem diagrammer og dokumentation | 20 % |
+| Forståelse og anvendelse af app-programmering | 50 % |
 
 ##### Bedømmelseskriterier
 
@@ -70,4 +97,3 @@ Følgende anvendes som bedømmelseskriterier
 - Eleven kan demonstrere minimal forståelse for modulets dybde og bredde samt kommunikere på et fagligt minimalt niveau
 
 - Eleven kan med minimalt accepteret niveau planlægge, udføre og systematisk fejlrette i arbejdsprocessen
-

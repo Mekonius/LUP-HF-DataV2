@@ -9,19 +9,48 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+::: {.ai-indhold}
+**AI INDHOLD – forslag til faglig godkendelse**
+
+Formålet med undervisningen er, at lærlingen kan koble en domænemodel til en database gennem ORM og vurdere, hvornår en relationel database, ORM eller en dokumentdatabase er mest hensigtsmæssig. Der arbejdes med modeldesign, mapping, generering af database og forespørgsler samt sammenligning af databasetyper og performance.
+
+Forløbet gennemføres som en større case, hvor lærlingen udvikler en domænemodel, implementerer dataadgang og dokumenterer tekniske valg og begrænsninger.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: IU's undervisningsvejledning fordeler databaseprogrammeringens målpind 18-22 til H3. Målpind 23-24 afventer placering og kildekontrol. -->
+
+::: {.ai-indhold}
+**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
+
+**Formelle læringsmål afventer kildekontrol.** Forslagene er lokale inspirationsmål og er ikke officielle mål i uddannelsesordningen.
+
+Efter undervisningen forventes det, at lærlingen kan:
+
+- forklare grundprincipperne i Object-Relational Mapping
+- udvikle en domænemodel og lade et ORM-værktøj generere database og forespørgsler
+- anvende en eksisterende database som grundlag for generering af en domænemodel
+- forklare grundprincipperne i dokumentdatabaser
+- sammenligne relationel database, ORM og dokumentdatabase ud fra funktionelle krav og performancebehov
+- dokumentere mapping, forespørgsler, constraints og centrale designvalg
+- gennemføre relevante performance-målinger og anvende resultaterne i vurderingen
+
+Progressionen går fra domænemodellering og grundlæggende mapping over generering og forespørgsler til arbejde med en dokumentdatabase. Forløbet afsluttes med performance-målinger, sammenligning af databasetyper og dokumentation af den samlede løsning.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Løbende evaluering og feedback i undervisningen
 
 {{< var feedback-standard >}}
 
-- Formativ Feedback:
+- Formativ feedback
 
-- Design Patterns i Gruppearbejde: Eleverne opmuntres til at sammenligne og evaluere hinandens anvendelse af design patterns. Målet er at styrke deres evne til at give og modtage konstruktiv feedback, så de kan identificere styrker og svagheder i deres kollegers kodning og bruge denne indsigt til at forbedre eget arbejde og udvikle deres færdigheder inden for programmering som en samlet gruppe. Sikkerhed by Design i Gruppearbejde: Eleverne skal overveje og implementere sikkerhedsaspekter i deres design fra starten. De skal sammenligne og evaluere hinandens brug af sikkerhedsprincipper, såsom adgangskontrol, datakryptering, og sikring mod SQL-injektion. Målet er at styrke deres evne til at identificere sikkerhedstrusler og foreslå forbedringer.
+  - Design patterns i gruppearbejdet: Lærlingene opmuntres til at sammenligne og evaluere hinandens anvendelse af design patterns. Målet er at styrke deres evne til at give og modtage konstruktiv feedback, identificere styrker og svagheder i kode og bruge denne indsigt til at forbedre eget og gruppens arbejde.
+  - Security by Design i gruppearbejdet: Lærlingene skal overveje og implementere sikkerhedsaspekter fra begyndelsen. De sammenligner og evaluerer hinandens brug af blandt andet adgangskontrol, datakryptering og sikring mod SQL-injektion med henblik på at identificere trusler og foreslå forbedringer.
 
 #### Afsluttende bedømmelse (Delkarakter)
 
@@ -29,11 +58,42 @@
 
 <!-- REDAKTION: Kilden indeholder ikke et særskilt bedømmelsesgrundlag for denne fagplacering. Indsæt eller kontrollér grundlaget. -->
 
+::: {.ai-indhold}
+**AI INDHOLD – forslag til faglig godkendelse**
+
+| Bedømmelseselement | Vægt |
+|---|---:|
+| Domænemodel, diagrammer og databasedesign | 20 % |
+| Implementering af ORM og dataadgang | 40 % |
+| Dokumentdatabase, sammenligning og performance | 25 % |
+| Samarbejde, dokumentation og faglig præsentation | 15 % |
+
+**AI INDHOLD – SLUT**
+:::
+
 ##### Bedømmelseskriterier
 
 Følgende kriterier anvendes ved bedømmelsen:
 
-- 1. Samarbejdsevner og Teamarbejde: Lærlingen vurderes ud fra deres evne til at samarbejde og arbejde effektivt i et team, især med fokus på brugen af relevante design patterns inden for databaseprogrammering. Der lægges vægt på lærlingens evne til at arbejde med fælles kodestandarder og producere kode, der er let at forstå og vedligeholde for andre i gruppen. 2. Databaseplanlægning og Diagrammer: Lærlingen skal demonstrere deres evne til at skabe struktur og overblik over en database ved hjælp af ER-diagrammer. Der lægges vægt på lærlingens evne til at planlægge og designe en database, der er logisk og velstruktureret. 3. Forståelse af Databasetermer: Lærlingen bedømmes ud fra deres viden om og evne til at anvende databasetermer. Dette inkluderer oprettelse af et ORM (Object- Relational Mapping), hvor lærlingen demonstrerer forståelse for, hvordan man mapper objekter til databasetabeller og omvendt, samt bruger relevante databasetermer korrekt. 4. Database sikkerhed: Lærlingen har en bred viden om potentielle sikkerhedsrisici i forbindelse med databaser og kan implementere relevante sikkerhedsforanstaltninger, såsom kryptering af data og sikker adgangskontrol, for at beskytte databasen mod uautoriseret adgang og potentielle angreb, herunder SQL-injektion.
+- Samarbejdsevner og teamarbejde
+
+  - Lærlingen kan samarbejde effektivt i et team, herunder anvende relevante design patterns inden for databaseprogrammering.
+  - Lærlingen kan arbejde med fælles kodestandarder og skrive kode, der er forståelig og vedligeholdelig for andre i gruppen.
+
+- Databaseplanlægning og diagrammer
+
+  - Lærlingen kan skabe struktur og overblik over en database ved hjælp af ER-diagrammer.
+  - Lærlingen kan planlægge og designe en logisk og velstruktureret database.
+
+- Forståelse af databasetermer
+
+  - Lærlingen kan anvende relevante databasetermer korrekt.
+  - Lærlingen kan oprette og anvende ORM og forklare, hvordan objekter knyttes til databasetabeller og omvendt.
+
+- Databasesikkerhed
+
+  - Lærlingen har viden om potentielle sikkerhedsrisici i forbindelse med databaser.
+  - Lærlingen kan implementere relevante foranstaltninger, eksempelvis kryptering, adgangskontrol og sikring mod SQL-injektion.
 
 ##### Væsentlige og uvæsentlige mangler
 
@@ -41,7 +101,26 @@ Følgende kriterier anvendes ved bedømmelsen:
 
 <!-- REDAKTION: Indsæt eller kontrollér de fagspecifikke kendetegn for karakteren 12. -->
 
+::: {.ai-indhold}
+**AI INDHOLD – forslag til fagspecifikke kendetegn for 12**
+
+- Lærlingen udvikler en sammenhængende domænemodel og implementerer ORM-løsningen selvstændigt og sikkert.
+- Lærlingen sammenligner databasetyper og performance på et veldokumenteret fagligt grundlag.
+- Løsningen og dokumentationen opfylder målene med ingen eller få uvæsentlige mangler.
+
+**AI INDHOLD – SLUT**
+:::
+
 {{< var karakter-02-standard >}}
 
 <!-- REDAKTION: Indsæt eller kontrollér de fagspecifikke kendetegn for karakteren 02. -->
 
+::: {.ai-indhold}
+**AI INDHOLD – forslag til fagspecifikke kendetegn for 02**
+
+- Lærlingen kan med støtte opbygge en enkel domænemodel og etablere grundlæggende ORM-baseret dataadgang.
+- Lærlingen kan i minimalt acceptabel grad forklare forskelle mellem relationel database, ORM og dokumentdatabase.
+- Løsningen og dokumentationen er tilstrækkelig, men indeholder væsentlige mangler.
+
+**AI INDHOLD – SLUT**
+:::

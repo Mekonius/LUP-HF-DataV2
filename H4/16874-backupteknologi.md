@@ -9,11 +9,32 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+
+
+Undervisningen har til formål at udvikle lærlingens evne til at planlægge, etablere og drifte en automatiseret backupløsning i et klient/servermiljø. Der arbejdes med backupstrategier, genindlæsning, systemgenoprettelse, storage, cloudbackup, fejlfinding, kapacitet, tilgængelighed, TCO og dokumentation.
+
+
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: Forslaget er baseret på IU's undervisningsvejledning for fag 16874. Gældende uddannelsesordning skal fortsat kontrolleres. -->
+
+:
+
+Lærlingen kan:
+
+- planlægge, installere og konfigurere en automatiseret backupløsning i et klient/servermiljø,
+- genindlæse data fra backupmedier og gennemføre systemgenoprettelse,
+- anvende en struktureret metode til fejlsøgning og fejludbedring,
+- forklare og inddrage relevante storageløsninger som DAS, NAS, SAN og cloud,
+- redegøre for iSCSI, Fibre Channel og storagevirtualisering,
+- udarbejde en backupstrategi med hensyn til hyppighed, kapacitet, performance, transportabilitet og tilgængelighed,
+- vurdere fordele, ulemper og TCO ved lokale og cloudbaserede løsninger,
+- dokumentere konfiguration, kontrol, restoretest og beredskab.
+
+Forløbet går fra behovsanalyse og backupstrategi over installation og automatisering til restoretest, systemgenoprettelse, fejlfinding og evaluering af løsningen. 
+
+
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -25,7 +46,7 @@ Underviseren giver feedback på følgende:
 
 - Design af Backupløsning
 
-- Arbejdsopgaver i ItsLearning
+- Arbejdsopgaver i Studie+
 
 - Formativ dialog omkring hvad eleven skal arbejde med for at nå undervisningsmålet
 
@@ -33,13 +54,13 @@ Underviseren giver feedback på følgende:
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Følgende ligger som grundlag for den afsluttende karakter:
 
-- Gruppe praktisk opgave (CASE) (50%)
-
-- Gruppe fremlæggelse af design (CASE) (10%)
-
-- Det daglige arbejde med teori og praksis (40%)
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Praktisk gruppeopgave (case) | 50 % |
+| Gruppefremlæggelse af design (case) | 10 % |
+| Det daglige arbejde med teori og praksis | 40 % |
 
 ##### Bedømmelseskriterier
 
@@ -80,4 +101,3 @@ Følgende anvendes som bedømmelseskriterier
 - Lærlingen kan i minimal grad designe og opbygge et Backupløsning
 
 - Lærlingen kan i minimal grad dokumentere det designede miljø
-

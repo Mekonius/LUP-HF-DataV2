@@ -9,11 +9,31 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+
+Undervisningen har til formål at udvikle lærlingens kompetencer i design, opbygning, sikring og fejlfinding af større switched campusnetværk. Der arbejdes med VLAN, trunks, port channels, Spanning Tree, inter-VLAN-routing, DHCP, first-hop redundancy, management, fysisk redundans, tilgængelighed og switchsikkerhed.
+
+
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: Forslaget er inspireret af IU's undervisningsvejledning for Netværksteknologi II. Fagnummer og gældende mål skal kontrolleres mod uddannelsesordningen. -->
+
+
+
+Lærlingen kan:
+
+- forklare grundlæggende switchingbegreber og roller i et campusdesign,
+- konfigurere VLAN, trunks og port channels,
+- konfigurere og fejlfinde Spanning Tree,
+- implementere inter-VLAN-routing og DHCP i et multilayer-netværk,
+- implementere relevante first-hop redundancy-protokoller,
+- anvende management- og sikkerhedsteknologier som AAA, NTP, 802.1X og SNMP,
+- forbedre netværkets modstandsdygtighed med logisk og fysisk redundans,
+- implementere og dokumentere relevante sikkerhedsfunktioner.
+
+Forløbet går fra campusarkitektur og switching over redundans og routing til management, sikkerhed, samlet case og systematisk fejlfinding. 
+
+
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -33,15 +53,14 @@ Underviseren giver feedback på følgende:
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Følgende ligger som grundlag for den afsluttende karakter:
 
-- Individuel teoretisk test (10%)
-
-- Individuel praktisk prøve (20%)
-
-- Laboratoriejournal fra LAB øvelser (20%)
-
-- Gruppe praktisk opgave (50%)
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Individuel teoretisk test | 10 % |
+| Individuel praktisk prøve | 20 % |
+| Laboratoriejournal fra labøvelser | 20 % |
+| Praktisk gruppeopgave | 50 % |
 
 ##### Bedømmelseskriterier
 
@@ -80,4 +99,3 @@ Følgende anvendes som bedømmelseskriterier
 - Lærlingen kan i minimal grad opbygge og konfigurerer Netværk
 
 - Lærlingen kan i minimal grad dokumentere det opbyggede Netværk
-

@@ -9,11 +9,22 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+Undervisningen har til formål at samle lærlingens kompetencer fra it-supporteruddannelsen i et praksisnært projekt. Lærlingen arbejder i en projektgruppe med at analysere et behov, planlægge og opbygge et virksomhedsnetværk samt dokumentere, afprøve og præsentere den valgte løsning.
+
+Der lægges vægt på samarbejde, konstruktiv kommunikation, fagligt begrundede valg og en dokumentation, som kan anvendes ved drift, support og overdragelse. Forløbet skal samtidig give den enkelte lærling mulighed for at vise sit eget faglige bidrag. Denne lokale beskrivelse erstatter ikke gældende regler for den afsluttende prøve.
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+Lærlingen kan:
+
+- omsætte et praksisnært behov til krav, afgrænsning og en realistisk projektplan,
+- samarbejde og kommunikere konstruktivt om opgaver, ansvar og fremdrift,
+- opbygge og idriftsætte et virksomhedsnetværk ud fra de valgte krav,
+- afprøve løsningen systematisk og håndtere fundne fejl,
+- udarbejde anvendelig projekt-, drifts- og netværksdokumentation,
+- begrunde faglige valg og præsentere både løsning og eget bidrag.
+
+Forløbet bygges op fra krav og planlægning over implementering og test til dokumentation og individuel præsentation. Målene er lokale inspirationsforslag og skal kontrolleres mod den gældende uddannelsesordning og prøvebeskrivelse.
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -31,15 +42,14 @@ Underviseren giver feedback på følgende:
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Følgende ligger som grundlag for den afsluttende karakter:
 
-- Individuel præsentation (20%)
-
-- Projekt dokumentation (30%)
-
-- Observation af lærlingens samarbejde med øvrige gruppemedlemmer (20%)
-
-- Opbyggede virksomhedsnetværk (30%)
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Individuel præsentation | 20 % |
+| Projektdokumentation | 30 % |
+| Observation af lærlingens samarbejde med øvrige gruppemedlemmer | 20 % |
+| Det opbyggede virksomhedsnetværk | 30 % |
 
 ##### Bedømmelseskriterier
 
@@ -68,4 +78,3 @@ Følgende anvendes som bedømmelseskriterier
 - Lærlingens praktiske færdigheder lever minimalt op til gældende kompetencemæssige standard. Væsentlige minimale kompetencemæssige mangler accepteres.
 
 - Lærlingen kan demonstrere minimal forståelse for modulets dybde og bredde samt kommunikere på et fagligt minimalt niveau
-

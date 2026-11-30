@@ -9,11 +9,34 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+::: {.ai-indhold}
+**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
+
+Anden del har lokalt fokus på kryptografiske principper i serversideapplikationer. Lærlingen arbejder med at vælge og anvende hashing, symmetrisk og asymmetrisk kryptering samt med nøglehåndtering, sikker lagring, transport og dokumentation af sikkerhedsvalg i en eksisterende serversideløsning.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: IU-vejledningen angiver punkt 14-15 om kryptografi, men dens foreslåede placering overlapper H3. Den lokale H3/H5-opdeling skal derfor godkendes. -->
+
+::: {.ai-indhold}
+**AI INDHOLD – FORSLAG TIL LOKALE MÅL FOR 2 AF 2**
+
+Lærlingen kan:
+
+- redegøre for fordele, ulemper og relevante anvendelser af forskellige kryptografiske teknikker,
+- skelne mellem hashing, symmetrisk kryptering og asymmetrisk kryptering,
+- anvende hashing til relevante formål uden at behandle hashing som reversibel kryptering,
+- anvende symmetrisk eller asymmetrisk kryptering i en serversideapplikation,
+- håndtere nøgler, secrets og konfiguration på en sikker måde,
+- afprøve og dokumentere sikkerhedsforanstaltningernes funktion og begrænsninger.
+
+Forløbet tager udgangspunkt i serversideløsningen fra del 1. Først behandles formål og trusselsbillede, derefter teknikker og implementering, og til sidst test, dokumentation og begrundelse af valgene. Dette er en lokal opdeling og ikke en officiel fordeling af fagets mål.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -33,13 +56,13 @@ Underviseren giver feedback på følgende:
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Følgende ligger som grundlag for den afsluttende karakter:
 
-- Evnen til at indgå i et hold, så andre også kan benytte fælles serverside-udvikling. (0.3)
-
-- Evnen til at skabe overblik over serverside-udvikling via diagrammer (0.2)
-
-- Udviser forståelse for brug af serverside-programmering (0.5)
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Samarbejde om den fælles serversideløsning | 30 % |
+| Overblik gennem diagrammer og dokumentation | 20 % |
+| Forståelse og anvendelse af serversideprogrammering og kryptografi | 50 % |
 
 ##### Bedømmelseskriterier
 
@@ -70,4 +93,3 @@ Følgende anvendes som bedømmelseskriterier
 - Eleven kan demonstrere minimal forståelse for modulets dybde og bredde samt kommunikere på et fagligt minimalt niveau
 
 - Eleven kan med minimalt accepteret niveau planlægge, udføre og systematisk fejlrette i arbejdsprocessen
-

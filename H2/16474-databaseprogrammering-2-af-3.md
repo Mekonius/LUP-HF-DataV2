@@ -9,11 +9,40 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+::: {.ai-indhold}
+**AI INDHOLD – forslag til faglig godkendelse**
+
+Formålet med undervisningen er, at lærlingen videreudvikler sit grundlæggende databasearbejde til avanceret databasedesign. Lærlingen arbejder med konsistens, referenceintegritet, rettighedsstyring, stored procedures, triggers, sikkerhed, indeksering, normalisering og måling af performance.
+
+Forløbet gennemføres som en sammenhængende case, hvor lærlingen designer, optimerer, dokumenterer og implementerer en større relationel database. Databasen skal kunne danne grundlag for et efterfølgende brugerinterface.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: IU's undervisningsvejledning fordeler databaseprogrammeringens målpind 10-17 til H2. Den gældende uddannelsesordning skal fortsat kontrolleres. -->
+
+::: {.ai-indhold}
+**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
+
+**Formelle læringsmål afventer kildekontrol.** Forslagene er lokale inspirationsmål og er ikke officielle mål i uddannelsesordningen.
+
+Efter undervisningen forventes det, at lærlingen kan:
+
+- anvende avancerede SQL-kommandoer med parametre, kontrolstrukturer og rettighedsstyring
+- forklare og anvende konsistenskrav, referenceintegritet, relationer og constraints
+- oprette, redigere og slette stored procedures til administration og databehandling
+- oprette og administrere triggers, som understøtter databasens konsistens
+- træffe relevante forholdsregler mod SQL-injektion
+- oprette og administrere indeks med henblik på performance
+- gennemføre og dokumentere performance-målinger på en større database
+- normalisere en database og begrunde de valgte normalformer
+
+Den didaktiske progression går fra analyse af et eksisterende design over konsistens og avanceret SQL til automatisering med stored procedures og triggers. Forløbet afsluttes med sikkerhed, indeksering, normalisering, performance-måling og dokumentation af en samlet case.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -31,27 +60,36 @@ Underviseren giver feedback på følgende:
 
 Følgende ligger som grundlag for den afsluttende karakter
 
-- Evnen til at indgå i et hold, så andre også kan benytte fælles database. 30 %
+| Bedømmelseselement | Vægt |
+|---|---:|
+| Evnen til at indgå i et hold, så andre også kan benytte den fælles database | 30 % |
+| Evnen til at skabe overblik over databasen via diagrammer | 20 % |
+| Forståelse for brug af databasetermer | 35 % |
+| Databasesikkerhed | 15 % |
 
-- Lærlingen bedømmes ud fra deres samarbejdsevner og evne til at arbejde sammen med andre. Dette inkluderer at gøre brug af design patterns der er relevante i forhold til Databaseprogrammering
+Uddybning af bedømmelseselementerne:
 
-- Lærlingens evne til at deltage i et team og arbejde med fælles kodestandarder vurderes. Dette inkluderer at skrive kode, der er let at forstå og vedligeholde for andre i gruppen.
+- **Evnen til at indgå i et hold, så andre også kan benytte den fælles database**
 
-- Evnen til at skabe overblik over database via diagrammer 20 %
+  - Lærlingen bedømmes ud fra deres samarbejdsevner og evne til at arbejde sammen med andre. Dette inkluderer at gøre brug af design patterns der er relevante i forhold til Databaseprogrammering.
 
-- Lærlingen skal demonstrere deres evne til at planlægge og strukturere deres database ved hjælp af et ER-Diagram.
+  - Lærlingens evne til at deltage i et team og arbejde med fælles kodestandarder vurderes. Dette inkluderer at skrive kode, der er let at forstå og vedligeholde for andre i gruppen.
 
-- Udviser forståelse for brug af databasetermer 35 %
+- **Evnen til at skabe overblik over databasen via diagrammer**
 
-- Lærlingen kan oprette en code-first database, ved hjælp af migrations og dertilhørende services
+  - Lærlingen skal demonstrere deres evne til at planlægge og strukturere deres database ved hjælp af et ER-diagram.
 
-- Lærlingen kan gøre brug af ORM.
+- **Forståelse for brug af databasetermer**
 
-- Eleven har kendskab til Database Sikkerhed, og hvordan man skal designe sin database op til de nuværende standarter.
+  - Lærlingen kan oprette en code-first-database ved hjælp af migrations og dertilhørende services.
 
-- Database sikkerhed 15 %
+  - Lærlingen kan gøre brug af ORM.
 
-- Lærlingen har en bred viden om potentielle sikkerhedsrisici i forbindelse med databaser og kan implementere relevante sikkerhedsforanstaltninger såsom kryptering af data og sikker adgangskontrol for at beskytte databasen mod uautoriseret adgang og potentielle angreb, herunder SQL Injektion.
+  - Eleven har kendskab til databasesikkerhed, og hvordan databasen designes efter de nuværende standarder.
+
+- **Databasesikkerhed**
+
+  - Lærlingen har en bred viden om potentielle sikkerhedsrisici i forbindelse med databaser og kan implementere relevante sikkerhedsforanstaltninger såsom kryptering af data og sikker adgangskontrol for at beskytte databasen mod uautoriseret adgang og potentielle angreb, herunder SQL-injektion.
 
 ##### Bedømmelseskriterier
 
@@ -90,4 +128,3 @@ Følgende anvendes som bedømmelseskriterier
 - Eleven kan demonstrere minimal forståelse for modulets dybde og bredde samt kommunikere på et fagligt minimalt niveau
 
 - Eleven kan med minimalt accepteret niveau planlægge, udføre og systematisk fejlrette i arbejdsprocessen
-

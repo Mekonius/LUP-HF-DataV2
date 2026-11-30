@@ -9,11 +9,31 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+
+Undervisningen har til formål at give lærlingen kompetencer til at designe, installere og administrere en virtualiseringsplatform, som den kan indgå i et datacenter. Der arbejdes med hypervisorer, central administration, virtuelle netværk, storage, virtuelle maskiner, migration, ressourcestyring, høj tilgængelighed, rettigheder og dokumentation.
+
+
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: Forslaget er baseret på IU's undervisningsvejledning for fag 16869. Gældende uddannelsesordning skal fortsat kontrolleres. -->
+
+:
+
+Lærlingen kan:
+
+- redegøre for fordele og ulemper ved en virtualiseret infrastruktur,
+- installere og konfigurere en hypervisor og et centralt administrationsværktøj,
+- konfigurere redundante netværksforbindelser til management, storage og virtuelle maskiner,
+- integrere relevant network storage, eksempelvis SAN, NAS eller iSCSI,
+- oprette, udrulle, administrere og migrere virtuelle maskiner,
+- administrere roller, rettigheder og hardwareressourcer,
+- etablere og administrere et virtuelt cluster med live migration, automatisk ressourcestyring og høj tilgængelighed,
+- undersøge og vurdere nyere virtualiseringsteknologier.
+
+Forløbet bevæger sig fra arkitektur og kapacitetsbehov over grundinstallation og central administration til storage, netværk, migration, høj tilgængelighed, fejlfinding og dokumentation. 
+
+
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -33,13 +53,13 @@ Underviseren giver feedback på følgende:
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Følgende ligger som grundlag for den afsluttende karakter:
 
-- Gruppe praktisk opgave (CASE) (50%)
-
-- Gruppe fremlæggelse af design (CASE) (10%)
-
-- Det daglige arbejde med teori og praksis (40%)
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Praktisk gruppeopgave (case) | 50 % |
+| Gruppefremlæggelse af design (case) | 10 % |
+| Det daglige arbejde med teori og praksis | 40 % |
 
 ##### Bedømmelseskriterier
 
@@ -80,4 +100,3 @@ Følgende anvendes som bedømmelseskriterier
 - Lærlingen kan i minimal grad designe og opbygge et virtuelt miljø
 
 - Lærlingen kan i minimal grad dokumentere det designede virtuelt miljø
-

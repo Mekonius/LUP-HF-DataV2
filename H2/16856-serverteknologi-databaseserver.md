@@ -5,15 +5,46 @@
 | Fagnummer | 16856 |
 | Hovedforløb | H2 |
 | Specialeretninger | DTP |
+| Niveau | 3 |
 | Afsluttende bedømmelse | standpunktskarakter |
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+::: {.ai-indhold}
+**AI INDHOLD – forslag til faglig godkendelse**
+
+Formålet med undervisningen er, at lærlingen kan planlægge, installere, administrere og dokumentere en relationsdatabaseserver som en del af en samlet serverløsning. Der arbejdes med databaseobjekter, brugere og rettigheder, automatiserede jobs, backup og recovery, performance, klientforbindelser og systematisk fejlsøgning.
+
+Undervisningen tager udgangspunkt i en praksisnær servercase, hvor lærlingen både gennemfører den tekniske installation og dokumenterer de valgte løsninger og procedurer.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDE: STILs uddannelsesordning for uddannelse 1205, ikrafttrædelsesdato 01-08-2026, niveau 3. -->
+
+De officielle læringsmål for niveau 3 er, at lærlingen kan:
+
+- designe, planlægge, installere, konfigurere og dokumentere en avanceret serverløsning på baggrund af en caseopgave
+- redegøre for arkitekturen i et relationsdatabasesystem, herunder systemtabeller og metadata
+- planlægge, installere og grundkonfigurere et RDBMS med relevante logiske og fysiske lagringsområder
+- oprette en database og administrere centrale objekter såsom tabeller, indeks, views, constraints og brugere med rettigheder
+- administrere brugerkonti, rettigheder, ressourcer og Authentication Modes
+- administrere tilladelser til kommandoer, views, stored procedures og funktioner
+- anvende grafiske administrationsværktøjer og SQL-kommandoer samt automatisere administrative jobs
+- gennemføre backup, restore og recovery og implementere en backupstrategi
+- optimere databaseserverens performance ved hjælp af blandt andet indeksering, stored procedures, statistics og monitoreringsværktøjer
+- konfigurere forbindelsen mellem klient og databaseserver og flytte data til og fra serveren
+- redegøre for og anvende metoder til retablering og fejlsøgning af beskadigede databaser
+
+::: {.ai-indhold}
+**AI INDHOLD – forslag til lokal progression**
+
+Progressionen går fra arkitektur og installationsplan over grundkonfiguration, databaseobjekter, brugere og rettigheder til administrative jobs og klientforbindelser. Derefter arbejdes der med backup, restore og recovery samt overvågning og performanceoptimering. Forløbet afsluttes med fejlsøgning, retablering og dokumentation af den samlede løsning.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -31,13 +62,13 @@ Underviseren giver feedback på følgende:
 
 Følgende ligger som grundlag for den afsluttende karakter
 
-- Eleven vurderes på den obligatoriske afleveringsopgave, (45 %) ..hvori elevgruppen har dokumenteret Installationen af MS Serveren, samt fokuseret på et af tre nedenstående undertemaer: a) Integritet og Performance
+| Bedømmelseselement | Vægt |
+|---|---:|
+| Obligatorisk afleveringsopgave | 45 % |
+| Teoretisk prøve | 45 % |
+| Løbende observationer | 10 % |
 
-- b) Backup-modeller, BackUp/Restore samt redegørelse for SSMS, SSIS, SSAS, SSRS) c) Authentication (Heri beskrives hvorledes MS-Server foretager Authentication samt beskrivelse af alternativer - hvis en bruger har behov for tildeling af specielle rettigheder).
-
-- Teoretisk prøve (45 %)
-
-- Løbende observationer (10 %)
+Den obligatoriske afleveringsopgave dokumenterer installationen af MS-serveren og fokuserer på ét af tre undertemaer: integritet og performance; backupmodeller, backup/restore samt redegørelse for SSMS, SSIS, SSAS og SSRS; eller authentication, herunder hvordan MS-serveren foretager authentication og mulige alternativer, hvis en bruger har behov for særlige rettigheder.
 
 ##### Bedømmelseskriterier
 
@@ -81,7 +112,26 @@ Følgende anvendes som bedømmelseskriterier
 
 <!-- REDAKTION: Indsæt eller kontrollér de fagspecifikke kendetegn for karakteren 12. -->
 
+::: {.ai-indhold}
+**AI INDHOLD – forslag til fagspecifikke kendetegn for 12**
+
+- Lærlingen installerer, konfigurerer og dokumenterer databaseserveren selvstændigt og sikkert.
+- Lærlingen anvender korrekte faglige termer og kan begrunde valg vedrørende objekter, rettigheder, backup og performance.
+- Lærlingen gennemfører systematisk fejlsøgning og retablering med ingen eller få uvæsentlige mangler.
+
+**AI INDHOLD – SLUT**
+:::
+
 {{< var karakter-02-standard >}}
 
 <!-- REDAKTION: Indsæt eller kontrollér de fagspecifikke kendetegn for karakteren 02. -->
 
+::: {.ai-indhold}
+**AI INDHOLD – forslag til fagspecifikke kendetegn for 02**
+
+- Lærlingen kan med væsentlige mangler installere og grundkonfigurere en databaseserver.
+- Lærlingen kan i minimalt acceptabel grad oprette centrale databaseobjekter samt arbejde med brugere og rettigheder.
+- Lærlingen kan med støtte gennemføre en enkel backup, restore eller fejlsøgning og dokumentere de vigtigste trin.
+
+**AI INDHOLD – SLUT**
+:::

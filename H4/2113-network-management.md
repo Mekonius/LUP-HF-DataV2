@@ -9,11 +9,26 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+
+Undervisningen har til formål at gøre lærlingen i stand til at designe, installere og anvende en overvågningsløsning til netværk og servere. Der arbejdes med behovsafdækning, valg af målepunkter, protokoller, alarmer, dashboards, adgang, kapacitetsdata, dokumentation og håndtering af hændelser.
+
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+
+
+Lærlingen kan:
+
+- analysere behovet for overvågning af netværk, servere og services,
+- prioritere driftskritiske enheder, services og målepunkter,
+- designe og dokumentere en overvågningsarkitektur,
+- installere og konfigurere relevant overvågningssoftware,
+- anvende protokoller og teknologier som SNMP, syslog og relevante API'er,
+- konfigurere alarmer, tærskler og visualisering af driftsdata,
+- verificere hændelser og anvende data i systematisk fejlfinding,
+- vurdere adgangssikkerhed og databeskyttelse i overvågningsløsningen.
+
+Forløbet går fra behov og dokumentation over installation og dataindsamling til alarmer, visualisering, hændelseshåndtering og præsentation af en samlet løsning. 
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -33,13 +48,13 @@ Underviseren giver feedback på følgende:
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Følgende ligger som grundlag for den afsluttende karakter:
 
-- Gruppe fremlæggelse af design (Case) (10%)
-
-- Gruppe praktisk opgave (Case) (50%)
-
-- Deltagelse i gruppearbejde (40%)
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Gruppefremlæggelse af design (case) | 10 % |
+| Praktisk gruppeopgave (case) | 50 % |
+| Deltagelse i gruppearbejde | 40 % |
 
 ##### Bedømmelseskriterier
 
@@ -72,4 +87,3 @@ Følgende anvendes som bedømmelseskriterier
 - Eleven kan demonstrere minimal forståelse for modulets dybde og bredde samt kommunikere på et fagligt minimalt niveau
 
 - Eleven kan med minimalt accepteret niveau planlægge, udføre og systematisk fejlrette i arbejdsprocessen
-

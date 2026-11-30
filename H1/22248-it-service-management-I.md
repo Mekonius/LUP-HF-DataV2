@@ -1,8 +1,8 @@
-### 16853 IT-service Management I {#it-service-management-i}
+### 22248 IT-Service Management I {#h1-22248-it-service-management-i}
 
 | Felt | Oplysning |
 |---|---|
-| Fagnummer | 16853 |
+| Fagnummer | 22248 |
 | Hovedforløb | H1 |
 | Specialeretninger | IT-supporter og Datatekniker Infrastruktur |
 | Afsluttende bedømmelse | Standpunktskarakter |
@@ -15,30 +15,18 @@ Lærlingen arbejder med centrale begreber, roller og arbejdsprocesser i IT-servi
 
 Undervisningen veksler mellem faglige oplæg, dialog om dagens emne, arbejde med en obligatorisk afleveringsopgave og en afsluttende multiple choice-prøve.
 
-<!-- REDAKTION: De officielle læringsmål skal fortsat kontrolleres mod den gældende uddannelsesordning. -->
+<!-- KILDE: STILs uddannelsesordning for uddannelse 1205, ikrafttrædelsesdato 01-08-2026. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
+De officielle læringsmål for faget er, at lærlingen kan:
 
-**Formelle læringsmål afventer kildekontrol.**
+- redegøre for centrale ITIL-begreber såsom Service, Value, Co-creation, Outcome, Output, SLA og Risk
+- redegøre for en Service Value Chain og forklare, hvordan den binder de organisatoriske enheder sammen
+- redegøre for de syv principper og de fire dimensioner, som udgør fundamentet for ITIL 4
+- redegøre for anvendelsen af centrale practices og deres indbyrdes sammenhæng, herunder Change Control, Service Level Management, Incident Management, Problem Management og Configuration Management
+- anvende ITIL til at understøtte og forbedre kvaliteten af virksomhedens IT-services
+- anvende rammeværktøjerne på en case med udfordringer i en virksomheds driftssetup
 
-Forslagene nedenfor er lokale læringsmål til undervisningens planlægning og er ikke officielle mål i uddannelsesordningen.
-
-Efter undervisningen forventes det, at lærlingen kan:
-
-- forklare formålet med IT-service management i en serviceorganisation
-- beskrive centrale roller og supportniveauer i en IT-serviceorganisation
-- forklare service deskens funktion og placering i organisationen
-- skelne mellem incidents og problems og beskrive deres grundlæggende arbejdsgange
-- forklare formålet med en SLA og knytte serviceniveauer til kundens behov
-- anvende centrale begreber fra service strategy, service design, service transition og service operation
-- anvende relevante faglige termer i dokumentation og kommunikation
-- analysere en enkel servicesituation og foreslå en struktureret håndtering
-
-Den didaktiske progression går fra introduktion til serviceorganisation og roller over incidents, problems og serviceniveauaftaler til en praksisnær afleveringsopgave. Forløbet afsluttes med opsamling og multiple choice-prøve.
-
-**AI INDHOLD – SLUT**
-:::
+Den lokale didaktiske progression går fra introduktion til ITIL 4's kernebegreber over Service Value Chain, principper, dimensioner og practices til en praksisnær afleveringsopgave. Forløbet afsluttes med opsamling og multiple choice-prøve.
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -59,9 +47,6 @@ Følgende indgår i grundlaget for standpunktskarakteren:
 - kvaliteten af den obligatoriske afleveringsopgave
 - resultatet af den afsluttende multiple choice-prøve
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
-
 Forslag til lokal vægtning:
 
 | Bedømmelseselement | Vægt |
@@ -69,16 +54,13 @@ Forslag til lokal vægtning:
 | Obligatorisk afleveringsopgave | 60 % |
 | Afsluttende multiple choice-prøve | 40 % |
 
-**AI INDHOLD – SLUT**
-:::
-
 ##### Bedømmelseskriterier
 
 Der lægges vægt på, at lærlingen:
 
 - forstår behovet for at styre etableringen af en forretningsmodel med henblik på serviceniveauet
 - har forståelse for IT-supportniveauer og roller i serviceorganisationen
-- kan forklare centrale ITIL-begreber, herunder service desk, SLA, service strategy, service design, service transition, service operation samt forskellen på incidents og problems
+- kan forklare centrale ITIL 4-begreber, Service Value Chain, de syv principper, de fire dimensioner samt sammenhængen mellem relevante practices
 
 ##### Væsentlige og uvæsentlige mangler
 

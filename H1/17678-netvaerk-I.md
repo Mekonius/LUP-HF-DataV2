@@ -17,10 +17,6 @@ Undervisningen veksler mellem korte faglige oplæg, demonstrationer, praktiske k
 
 <!-- REDAKTION: De officielle læringsmål skal fortsat kontrolleres mod den gældende uddannelsesordning. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
-
-**Formelle læringsmål afventer kildekontrol.**
 
 Forslagene nedenfor er lokale læringsmål til undervisningens planlægning og er ikke officielle mål i uddannelsesordningen.
 
@@ -38,12 +34,8 @@ Efter undervisningen forventes det, at lærlingen kan:
 
 Den didaktiske progression går fra netværkets komponenter og grundbegreber over fysisk eller simuleret opbygning til konfiguration, test og fejlfinding. Forløbet afsluttes med dokumentation og mundtlig fremlæggelse af det praktiske arbejde.
 
-**AI INDHOLD – SLUT**
-:::
-
 #### Løbende evaluering og feedback i undervisningen
 
-{{< var feedback-standard >}}
 
 Der gives feedback på:
 
@@ -61,8 +53,8 @@ Følgende indgår i grundlaget for standpunktskarakteren:
 |---|---:|
 | Mundtlig fremlæggelse af praktisk arbejde | 20 % |
 | Individuel eller gruppevis fremlæggelse af emner inden for faget | 30 % |
-| Dokumentation af konfigurationskommandoer | 30 % |
-| Aflevering af dokumentation og arbejdsopgaver | 10 % |
+| Dokumentation af konfigurationskommandoer | 10 % |
+| Vurdering af arbejdsdokumenation | 30 % |
 | Løbende observationer | 10 % |
 
 ##### Bedømmelseskriterier
@@ -75,12 +67,12 @@ Der lægges vægt på, at lærlingen:
 
 ##### Væsentlige og uvæsentlige mangler
 
-{{< var karakter-12-standard >}}
+**Den fremragende præstation (12) – uvæsentlige mangler:**
 
 - Lærlingen anvender korrekte faglige termer i dokumentation og kommunikation. Enkelte forkerte eller upræcise termer accepteres.
 - Lærlingen udfører praktisk arbejde med konfiguration af fysisk eller simuleret netværksudstyr med høj sikkerhed.
 
-{{< var karakter-02-standard >}}
+**Den tilstrækkelige præsentation (02) – væsentlige mangler:**
 
 - Lærlingen anvender faglige termer i dokumentation og kommunikation i minimalt acceptabel grad.
 - Lærlingen udfører praktisk arbejde med konfiguration af fysisk eller simuleret netværksudstyr i minimalt acceptabel grad.

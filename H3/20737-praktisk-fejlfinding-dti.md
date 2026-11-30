@@ -29,9 +29,9 @@ Endvidere trænes lærlingen i at dokumentere fejl, årsager, løsningsforslag o
 
 - Lærlingen kan anvende fejlfindingskommandoer op mod en kommandobaseret grænseflade (CMD,CLI).
 
-#### Løbende evaluering og feedback i undervisningen
+Forløbet begynder med kendte, afgrænsede fejl på klienter og netværksforbindelser. Derefter arbejder lærlingen med fejl, der går på tværs af VLAN, routing, servere og firewalls. Kompleksiteten øges gradvist, mens lærlingen overtager ansvaret for problemverificering, hypotesedannelse, test, fejlretning og dokumentation af hele processen.
 
-{{< var feedback-standard >}}
+#### Løbende evaluering og feedback i undervisningen
 
 Underviseren giver feedback på følgende:
 
@@ -49,13 +49,13 @@ Underviseren giver feedback på følgende:
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Følgende ligger som grundlag for den afsluttende karakter:
 
-- Individuel teoretisk test om OSI modellen (10%)
-
-- Individuel praktisk prøve (20%)
-
-- Journal fra LAB øvelser (Trouble tickets) (70%)
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Individuel teoretisk test om OSI-modellen | 10 % |
+| Individuel praktisk prøve | 20 % |
+| Journal fra labøvelser (trouble tickets) | 70 % |
 
 ##### Bedømmelseskriterier
 
@@ -75,7 +75,7 @@ Følgende anvendes som bedømmelseskriterier
 
 ##### Væsentlige og uvæsentlige mangler
 
-{{< var karakter-12-standard >}}
+**Den fremragende præstation (12) – uvæsentlige mangler:**
 
 - Lærlingens håndværksmæssige færdigheder lever fuldt ud op til forventet kvalitet. Enkeltstående uvæsentlige håndværksmæssige mangler accepteres
 
@@ -85,7 +85,7 @@ Følgende anvendes som bedømmelseskriterier
 
 - Lærlingen kan dokumentere fejlfindingsprocessen
 
-{{< var karakter-02-standard >}}
+**Den tilstrækkelige præsentation (02) – væsentlige mangler:**
 
 - Lærlingens håndværksmæssige færdigheder lever i minimal grad op til forventet kvalitet.
 
@@ -94,4 +94,3 @@ Følgende anvendes som bedømmelseskriterier
 - Lærlingen kan i minimal grad fejlfinde netværksmiljøer
 
 - Lærlingen kan i minimal grad dokumentere fejlfindingsprocessen
-

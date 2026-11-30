@@ -9,11 +9,36 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+::: {.ai-indhold}
+**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
+
+Undervisningen har til formål at samle lærlingens kompetencer i systemudvikling, projektplanlægning, dokumentation og faglig præsentation. Lærlingen arbejder med en praksisnær case fra etablering og målformulering over tids- og ressourceplanlægning til udvikling, idriftsættelse, kvalitetssikring og evaluering af et avanceret IT-system.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: Forslaget er baseret på IU's undervisningsvejledning for fag 16879. Gældende uddannelsesordning skal fortsat kontrolleres. -->
+
+::: {.ai-indhold}
+**AI INDHOLD – INSPIRATION; FORMELLE LÆRINGSMÅL AFVENTER KILDEKONTROL**
+
+Lærlingen kan:
+
+- arbejde med projektets faser fra etablering til afslutning og afrapportering,
+- opstille hoved- og delmål samt estimere tid, ressourcer og afhængigheder,
+- vælge og anvende en situationsbestemt systemudviklings- og projektstyringsmetode,
+- udvikle og idriftsætte et avanceret IT-system ud fra egne beregninger og planer,
+- følge fremdrift og håndtere problemer og ændringer undervejs,
+- udarbejde produkt-, proces- og præsentationsdokumentation,
+- begrunde valgte løsninger, også i ikke-rutinemæssige situationer,
+- forberede og gennemføre en faglig præsentation af system og proces.
+
+Forløbet gennemføres som et samlet projekt fra caseanalyse og metodevalg over planlægning og udvikling til test, rapportering og en afsluttende mini-præsentation. Målene er lokale inspirationsforslag og ikke officielle mål.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -33,13 +58,13 @@ Underviseren giver feedback på følgende:
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Følgende ligger som grundlag for den afsluttende karakter:
 
-- Evnen til at indgå i et hold, så andre også kan benytte fælles Systemudvikling og projektstyrings-udvikling. (0.3)
-
-- Evnen til at skabe overblik over Systemudvikling og projektstyring via diagrammer (0.2)
-
-- Udviser forståelse for brug af Systemudvikling og projektstyrings-værktøj (0.5)
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Samarbejde om systemudvikling og projektstyring | 30 % |
+| Overblik gennem planer, diagrammer og dokumentation | 20 % |
+| Anvendelse af systemudviklings- og projektstyringsværktøjer | 50 % |
 
 ##### Bedømmelseskriterier
 
@@ -70,4 +95,3 @@ Følgende anvendes som bedømmelseskriterier
 - Eleven kan demonstrere minimal forståelse for modulets dybde og bredde samt kommunikere på et fagligt minimalt niveau
 
 - Eleven kan med minimalt accepteret niveau planlægge, udføre og systematisk fejlrette i arbejdsprocessen
-

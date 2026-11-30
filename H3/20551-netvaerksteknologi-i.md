@@ -9,11 +9,42 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+::: {.ai-indhold}
+**AI INDHOLD – forslag til faglig godkendelse**
+
+Formålet med undervisningen er, at lærlingen kan beskrive, konfigurere, optimere og sikre routing i et enterprise-netværk. Der arbejdes med IPv4 og IPv6, RIP, EIGRP, OSPF, path control, redistribution, BGP samt sikker administration af routere.
+
+Undervisningen gennemføres med konfigurationsøvelser, dokumentation og systematisk fejlsøgning på fysisk eller virtuelt netværksudstyr og afsluttes med en samlet enterprise-case.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: Forslaget følger emnefordelingen for Netværksteknologi I i IU's undervisningsvejledning. Lokalt fagnummer og gældende uddannelsesordning skal fortsat kontrolleres. -->
+
+::: {.ai-indhold}
+**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
+
+**Formelle læringsmål afventer kildekontrol.** Forslagene er lokale inspirationsmål og er ikke officielle mål i uddannelsesordningen.
+
+Efter undervisningen forventes det, at lærlingen kan:
+
+- beskrive et enterprise-netværk med en eller flere internetforbindelser
+- forklare væsentlige forskelle mellem routingprotokoller
+- implementere RIPv2 og RIPng
+- konfigurere, implementere og optimere EIGRP for IPv4 og IPv6
+- konfigurere, implementere og optimere OSPF for IPv4 og IPv6
+- forklare og vurdere routingopdateringers betydning for performance
+- implementere path control med relevante teknologier
+- etablere redistribution mellem routingprotokoller
+- forklare, konfigurere, afprøve og fejlfinde en grundlæggende BGP-løsning
+- sikre managementdelen af routere med authentication og relevante best practices
+
+Progressionen går fra enterprise-arkitektur og sammenligning af protokoller over intern routing og optimering til path control, redistribution og BGP. Forløbet afsluttes med sikker administration, systematisk fejlsøgning og dokumentation af en samlet case.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -35,13 +66,12 @@ Underviseren giver feedback på følgende:
 
 Følgende ligger som grundlag for den afsluttende karakter
 
-- Individuel teoretisk test (10%)
-
-- Individuel praktisk prøve (20%)
-
-- Laboratoriejournal fra LAB øvelser (20%)
-
-- Gruppe praktisk opgave (50%)
+| Bedømmelseselement | Vægt |
+|---|---:|
+| Individuel teoretisk test | 10 % |
+| Individuel praktisk prøve | 20 % |
+| Laboratoriejournal fra LAB-øvelser | 20 % |
+| Praktisk gruppeopgave | 50 % |
 
 ##### Bedømmelseskriterier
 
@@ -80,4 +110,3 @@ Følgende anvendes som bedømmelseskriterier
 - Lærlingen kan i minimal grad opbygge og konfigurerer Netværk
 
 - Lærlingen kan i minimal grad dokumentere det opbyggede Netværk
-

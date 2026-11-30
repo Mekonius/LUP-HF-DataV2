@@ -9,11 +9,29 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+Formålet med undervisningen er, at lærlingen kan analysere en organisations behov og begrunde valg af cloudmodel og servicemodel. Lærlingen arbejder med public, private og hybrid cloud, IaaS, PaaS og SaaS samt sikkerhed, ansvar, oppetid, økonomi og relevante regler for placering og behandling af data.
+
+Undervisningen kombinerer begrebsarbejde med en praksisnær case, hvor lærlingen undersøger udbydere og udarbejder en dokumenteret anbefaling til en cloudløsning.
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: Målpindene er bearbejdet fra IU's undervisningsvejledning. Den gældende uddannelsesordning skal fortsat kontrolleres. -->
+
+
+**Formelle læringsmål afventer kildekontrol.** Forslagene er lokale inspirationsmål og er ikke officielle mål i uddannelsesordningen.
+
+Efter undervisningen forventes det, at lærlingen kan:
+
+- redegøre for datasikkerhed, oppetid og ansvarsdeling i cloudløsninger
+- sammenligne public, private og hybrid cloud med hinanden og med en on-premise-løsning
+- forklare IaaS og give eksempler på anvendelse
+- forklare SaaS og give eksempler på anvendelse
+- forklare PaaS og give eksempler på anvendelse
+- finde og inddrage relevante love og regler ved anvendelse af cloudteknologi
+- sammenligne relevante udbydere med hensyn til funktionalitet, pris, SLA og risici
+- dokumentere og begrunde valg af cloud- og servicemodel til en konkret case
+
+Progressionen går fra centrale cloudbegreber og modeller over udbydere og tekniske eksempler til sikkerhed, jura, økonomi og ansvarsdeling. Forløbet afsluttes med en casebaseret anbefaling og faglig præsentation.
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -37,7 +55,7 @@ Underviseren giver feedback på følgende:
 
 Følgende ligger som grundlag for den afsluttende karakter
 
-- Obligatorisk afleveringsopgave
+- Obligatorisk afleveringsopgaver
 
 - At lærlingen har kendskab til de største og mest etablerede Cloud-udbydere
 
@@ -46,6 +64,14 @@ Følgende ligger som grundlag for den afsluttende karakter
 - At lærlingen kan redegøre for centrale Cloud-begreber
 
 - At lærlingen kan gøre rede for problemområder samt love/forordninger
+
+Forslag til lokal vægtning:
+
+| Bedømmelseselement | Vægt |
+|---|---:|
+| Obligatorisk afleveringsopgave | 50 % |
+| Casebaseret valg og præsentation af cloudløsning | 30 % |
+| Løbende faglig dialog om begreber, risici og regler | 20 % |
 
 ##### Bedømmelseskriterier
 
@@ -65,13 +91,16 @@ Følgende anvendes som bedømmelseskriterier
 
 {{< var karakter-12-standard >}}
 
-- Lærlingen kan anvende korrekte faglige termer til dokumentation og kommunikation. Enkelte forkerte eller upræcise termer accepteres
+<!-- KILDEBEVARELSE: Den tidligere tekst om fast netværksudstyr og Packet Tracer passede ikke til Cloudteknologi og er erstattet af nedenstående AI-forslag. -->
 
-- Lærlingen kan udføre praktisk arbejde i form af konfiguration på fast udstyr samt/eller håndtere konfiguration i PacketTracer med uvæsentlige mangler
+- Lærlingen anvender cloudbegreber og faglige termer sikkert og præcist.
+- Lærlingen sammenligner relevante cloud- og servicemodeller og begrunder et valg ud fra behov, sikkerhed, økonomi og ansvar.
+- Lærlingen inddrager relevante regler om data og kan dokumentere og præsentere en sammenhængende cloudløsning med ingen eller få uvæsentlige mangler.
 
 {{< var karakter-02-standard >}}
 
-- Lærlingen kan i minimalt acceptable grad anvende faglige termer til dokumentation og kommunikation.
+<!-- KILDEBEVARELSE: Den tidligere tekst om fast netværksudstyr og Packet Tracer passede ikke til Cloudteknologi og er erstattet af nedenstående AI-forslag. -->
 
-- Lærlingen kan udføre praktisk arbejde i form af konfiguration på fast udstyr samt/eller håndtere konfiguration i PacketTracer i minimalt acceptable grad
-
+- Lærlingen kan i minimalt acceptabel grad forklare forskellen på centrale cloud- og servicemodeller.
+- Lærlingen kan med støtte vælge en cloudløsning til en enkel case og nævne centrale forhold om sikkerhed, ansvar og data.
+- Dokumentationen og den faglige begrundelse er tilstrækkelig, men kan indeholde væsentlige mangler og upræcise faglige termer.

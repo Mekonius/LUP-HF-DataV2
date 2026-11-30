@@ -9,11 +9,32 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+
+
+Undervisningen har til formål at udvikle lærlingens evne til systematisk at fejlfinde og vedligeholde komplekse netværk. Der arbejdes med anerkendte fejlfindingsmetoder, informationsindsamling på lag 2 og 3, trafikanalyse, monitoreringsdata, eventnotifikationer, netværksdokumentation, implementering og praktiske fejlscenarier.
+
+
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: Forslaget er inspireret af IU's undervisningsvejledning for Netværksteknologi III, som bruger fagnummer 16873. Fagnummer og gældende mål skal kontrolleres. -->
+
+
+
+Lærlingen kan:
+
+- anvende anerkendte og gennemprøvede fejlfindingsprincipper,
+- gennemføre og forklare en struktureret fejlfindingsproces,
+- anvende fejlfinding i forbindelse med daglig vedligeholdelse,
+- indsamle og analysere information om lag 2 og lag 3 med relevante kommandoer,
+- anvende eller forklare værktøjer til trafikopsamling, SNMP, NetFlow og eventnotifikationer,
+- opbygge og konfigurere et netværk ud fra en case,
+- dokumentere netværket, hypoteser, test og udførte rettelser,
+- formidle resultatet med korrekte faglige termer.
+
+Forløbet går fra metode og dokumentationsgrundlag over informationsindsamling og afgrænsede fejl til sammensatte fejlscenarier i den samlede case. 
+
+
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -33,13 +54,13 @@ Underviseren giver feedback på følgende:
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Følgende ligger som grundlag for den afsluttende karakter:
 
-- Implementering af Netværk ud fra Case (40%)
-
-- Fejlfinding på det opbyggede Netværk (40%)
-
-- Det daglige arbejde med teori og praksis (20%)
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Implementering af netværk ud fra case | 40 % |
+| Fejlfinding på det opbyggede netværk | 40 % |
+| Det daglige arbejde med teori og praksis | 20 % |
 
 ##### Bedømmelseskriterier
 
@@ -80,4 +101,3 @@ Følgende anvendes som bedømmelseskriterier
 - Lærlingen kan i minimal grad opbygge og konfigurerer Netværk
 
 - Lærlingen kan i minimal grad fejlfinde på det opbyggede Netværk
-

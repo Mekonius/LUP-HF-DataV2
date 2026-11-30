@@ -1,19 +1,36 @@
-### 6252 Netværksdesign I {#h4-6252-netvaerksdesign-i}
+### 22251 Netværksdesign {#h4-22251-netvaerksdesign}
 
 | Felt | Oplysning |
 |---|---|
-| Fagnummer | 6252 |
+| Fagnummer | 22251 |
 | Hovedforløb | H4 |
 | Specialeretninger | DTI |
 | Afsluttende bedømmelse | standpunktskarakter |
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+
+
+Undervisningen har til formål at gøre lærlingen i stand til at omsætte en kundes nuværende løsning og fremtidige behov til et sikkert, skalerbart og vedligeholdeligt netværksdesign. Der arbejdes med krav, modularitet, segmentering, trafikflow, fysisk og logisk topologi, high-level- og low-level-design, implementeringsplan, proof of concept og faglig præsentation.
+
+
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDE: STILs uddannelsesordning for uddannelse 1205, ikrafttrædelsesdato 01-08-2026. -->
+
+
+- designe en modulær netværksløsning på baggrund af en kundes eller virksomheds nuværende løsning og fremtidige krav med hensyn til tilgængelighed, skalerbarhed, sikkerhed og stabilitet
+- segmentere trafik ud fra virksomhedstypen, eksempelvis campus, hosting eller OT, blandt andet med henblik på netværkssikkerhed
+- udarbejde både low-level- og high-level-design
+- anvende relevante værktøjer til fysiske og logiske topologitegninger
+- udarbejde en plan for implementering og vedligeholdelse af det valgte design
+- udarbejde og konfigurere et proof of concept samt præsentere løsningen for virksomhedens IT-chef
+
+
+Forløbet begynder med kortlægning af den eksisterende løsning og kundens krav til tilgængelighed, skalerbarhed, sikkerhed og stabilitet. Herefter udarbejder lærlingen modulært design, segmentering samt high-level- og low-level-diagrammer. Designet valideres i et proof of concept og afsluttes med implementerings- og vedligeholdelsesplan samt præsentation for en relevant modtager.
+
+
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -33,15 +50,14 @@ Underviseren giver feedback på følgende:
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Følgende ligger som grundlag for den afsluttende karakter:
 
-- Individuel teoretisk test (20%)
-
-- Individuel aflevering/fremlæggelse (20%)
-
-- Gruppe praktisk opgave (CASE) (50%)
-
-- Gruppe fremlæggelse af design (CASE) (10%)
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Individuel teoretisk test | 20 % |
+| Individuel aflevering og fremlæggelse | 20 % |
+| Praktisk gruppeopgave (case) | 50 % |
+| Gruppefremlæggelse af design (case) | 10 % |
 
 ##### Bedømmelseskriterier
 
@@ -80,4 +96,3 @@ Følgende anvendes som bedømmelseskriterier
 - Lærlingen kan i minimal grad designe og opbygge et Netværk
 
 - Lærlingen kan i minimal grad dokumentere det designede Netværk
-

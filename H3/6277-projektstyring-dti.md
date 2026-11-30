@@ -9,7 +9,9 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+Undervisningen har til formål at give lærlingen en praktisk og teoretisk forståelse af projektstyring på et niveau svarende til PRINCE2. Lærlingen arbejder med metodens roller, processer, ledelsesprodukter og styringsprincipper og anvender udvalgte dele af metoden i et konkret projekt.
+
+Der lægges vægt på at kunne forbinde projektets formål, organisation, risici, kvalitet, planlægning og ændringsstyring samt på at kommunikere projektets beslutninger og fremdrift i et fagligt sprog.
 
 #### Læringsmål og didaktisk opbygning
 
@@ -33,6 +35,8 @@
 
 - Lærlingen kan gennemføre et projekt, som bygger på dele af PRINCE2 metoden.
 
+Forløbet bevæger sig fra introduktion til metode, begreber og roller over analyse af processer og ledelsesprodukter til planlægning og gennemførelse af et mindre projekt. Undervejs kobles teorien til konkrete beslutninger, leverancer og evaluering af projektets styring.
+
 #### Løbende evaluering og feedback i undervisningen
 
 {{< var feedback-standard >}}
@@ -51,13 +55,13 @@ Underviseren giver feedback på følgende:
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Følgende ligger som grundlag for den afsluttende karakter:
 
-- Fremlæggelse om PRINCE2-metoden i plenum (25%)
-
-- Individuel teoretiske test (25%)
-
-- Gruppe uge opgave (50%)
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Fremlæggelse om PRINCE2-metoden i plenum | 25 % |
+| Individuel teoretisk test | 25 % |
+| Gruppeugeopgave | 50 % |
 
 ##### Bedømmelseskriterier
 
@@ -90,4 +94,3 @@ Følgende anvendes som bedømmelseskriterier
 - Lærlingen kan demonstrere minimal forståelse for modulets dybde og bredde samt kommunikere på et fagligt minimalt niveau
 
 - Lærlingen kan med minimalt accepteret niveau planlægge, udføre og gennemføre projekt efter PRINCE2 arbejdsprocessen.
-

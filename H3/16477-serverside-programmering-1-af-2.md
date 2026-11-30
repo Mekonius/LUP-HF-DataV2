@@ -9,11 +9,42 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+::: {.ai-indhold}
+**AI INDHOLD – forslag til faglig godkendelse**
+
+Formålet med undervisningen er, at lærlingen kan udvikle en serverside-webapplikation og et API, der udveksler data med en klient. Der arbejdes med arkitektur, framework, routing, validering, dataadgang, services, test, exception handling, brugeradministration, sikkerhed og deployment.
+
+Forløbet gennemføres som en afgrænset serverløsning, der kan anvendes af en browser, SPA eller mobil klient og dokumenteres med API-beskrivelse, test og driftsvejledning.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: Den lokale opdeling anvender målpind 2-13 på H3. IU-vejledningen viser et overlap med målpind 14-15 på H5, som fortsat skal kontrolleres. -->
+
+::: {.ai-indhold}
+**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
+
+**Formelle læringsmål afventer kildekontrol.** Forslagene er lokale inspirationsmål og er ikke officielle mål i uddannelsesordningen.
+
+Efter undervisningen forventes det, at lærlingen kan:
+
+- forklare relevante arkitekturer for webapplikationer og API'er
+- opbygge og konfigurere en webapplikation og et API med et relevant framework
+- validere brugerinput og anvende passende view models eller DTO'er
+- anvende unit test og mocking
+- konfigurere routing og integrere en database, eventuelt gennem ORM
+- udvikle data-, logging- eller andre services med tydeligt ansvar
+- anvende en hensigtsmæssig strategi for exception handling
+- implementere grundlæggende sikkerhed og brugeradministration
+- deployere løsningen on-premise eller i cloud
+- anvende parallel eller asynkron programmering, hvor det er relevant
+
+Progressionen går fra arkitektur og projektstruktur over routing, validering og dataadgang til services, test og exception handling. Forløbet afsluttes med sikkerhed, deployment, driftsovervejelser og dokumentation.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -21,7 +52,10 @@
 
 Underviseren giver feedback på følgende:
 
-- Formativ feedback i gruppearbejdet, hvor lærlingene opmuntres til at sammenligne og evaluere hinandens anvendelse af design patterns. Målet er at styrke deres evne til at give og modtage konstruktiv feedback, så de kan identificere styrker og svagheder i deres kollegers kodning og bruge denne indsigt til at forbedre eget arbejde og udvikle deres færdigheder inden for programmering som en samlet gruppe.
+- Formativ feedback i gruppearbejdet
+
+  - Lærlingene opmuntres til at sammenligne og evaluere hinandens anvendelse af design patterns.
+  - Målet er at styrke evnen til at give og modtage konstruktiv feedback, identificere styrker og svagheder i kode og bruge denne indsigt til at forbedre eget og gruppens arbejde.
 
 #### Afsluttende bedømmelse (delkarakter)
 
@@ -29,19 +63,53 @@ Underviseren giver feedback på følgende:
 
 <!-- REDAKTION: Kilden indeholder ikke et særskilt bedømmelsesgrundlag for denne fagplacering. Indsæt eller kontrollér grundlaget. -->
 
+::: {.ai-indhold}
+**AI INDHOLD – forslag til faglig godkendelse**
+
+| Bedømmelseselement | Vægt |
+|---|---:|
+| Arkitektur, API-design og dokumentation | 20 % |
+| Praktisk implementering af webapplikation, API og dataadgang | 45 % |
+| Test, exception handling, sikkerhed og brugeradministration | 25 % |
+| Deployment og faglig præsentation | 10 % |
+
+**AI INDHOLD – SLUT**
+:::
+
 ##### Bedømmelseskriterier
 
 Følgende anvendes som bedømmelseskriterier:
 
-- Lærlingens evne til at udvikle serverside webapplikationer og web API/webservices Lærlingen skal kunne udvikle serverside webapplikationer, der leverer HTML-kode til browseren. Lærlingen skal kunne udvikle Web API eller webservices til dataudveksling med en client-applikation (browser eller mobil App). Lærlingen skal kunne redegøre for forskellige arkitekturer for webapplikationer og web API (web services), herunder fordele og ulemper. Lærlingen skal kunne opbygge og konfigurere en webapplikation og web API (web service) vha. et framework. Lærlingens evne til at implementere avancerede programmeringsteknikker og sikkerhed Lærlingen skal kunne validere brugerinput i en webapplikation. Lærlingen skal kunne anvende Unit Test og mocking af objekter. Lærlingen skal kunne konfigurere routing i en applikation. Lærlingen skal kunne udvide en applikation med en database, evt. med et ORM-framework. Lærlingen skal kunne programmere services til brug for en applikation (data- og logging-services). Lærlingen skal kunne anvende en hensigtsmæssig strategi for Exception handling. Lærlingen skal kunne implementere sikkerhed og brugeradministration i en applikation. Lærlingens evne til at deployere og vedligeholde applikationer Lærlingen skal kunne udrulle (deploy) en applikation, både On-Premises og Cloud baseret. Lærlingen skal kunne udføre Parallel Programming. Lærlingen skal kunne redegøre for fordele/ulemper ved forskellige teknikker inden for Cryptography.
+- Udvikling af serverside-webapplikationer og web-API'er/webservices
+
+  - Lærlingen kan udvikle serverside-webapplikationer, der leverer HTML-kode til browseren.
+  - Lærlingen kan udvikle web-API'er eller webservices til dataudveksling med en klientapplikation.
+  - Lærlingen kan redegøre for forskellige arkitekturer og deres fordele og ulemper.
+  - Lærlingen kan opbygge og konfigurere en webapplikation og et web-API ved hjælp af et framework.
+
+- Avancerede programmeringsteknikker og sikkerhed
+
+  - Lærlingen kan validere brugerinput og anvende unit test og mocking.
+  - Lærlingen kan konfigurere routing og udvide applikationen med en database, eventuelt via ORM.
+  - Lærlingen kan programmere data- og loggingservices og anvende en hensigtsmæssig strategi for exception handling.
+  - Lærlingen kan implementere sikkerhed og brugeradministration.
+
+- Udrulning og vedligeholdelse af applikationer
+
+  - Lærlingen kan udrulle en applikation både on-premises og i cloudmiljøer.
+  - Lærlingen kan arbejde med parallel programmering.
+  - Lærlingen kan redegøre for fordele og ulemper ved forskellige kryptografiske teknikker.
 
 ##### Væsentlige og uvæsentlige mangler
 
 {{< var karakter-12-standard >}}
 
-- Lærlingens praktiske færdigheder lever fuldt ud op til gældende kompetencemæssige standarder. Enkeltstående uvæsentlige kompetencemæssige mangler accepteres, hvis lærlingen selv kan påpege fejlene. Lærlingen kan demonstrere udtømmende forståelse for modulets dybde og bredde samt kommunikere på et fagligt højt niveau. Lærlingen kan selvstændigt og struktureret planlægge, udføre og systematisk fejlrette i arbejdsprocessen.
+- Lærlingens praktiske færdigheder lever fuldt ud op til gældende kompetencemæssige standarder. Enkeltstående uvæsentlige mangler accepteres, hvis lærlingen selv kan påpege fejlene.
+- Lærlingen demonstrerer udtømmende forståelse for modulets dybde og bredde og kommunikerer på et fagligt højt niveau.
+- Lærlingen kan selvstændigt og struktureret planlægge, udføre og systematisk fejlrette i arbejdsprocessen.
 
 {{< var karakter-02-standard >}}
 
-- Lærlingens praktiske færdigheder lever minimalt op til gældende kompetencemæssige standarder. Væsentlige minimale kompetencemæssige mangler accepteres. Lærlingen kan demonstrere minimal forståelse for modulets dybde og bredde samt kommunikere på et fagligt minimalt niveau. Lærlingen kan med minimalt accepteret niveau planlægge, udføre og systematisk fejlrette i arbejdsprocessen.
-
+- Lærlingens praktiske færdigheder lever minimalt op til gældende kompetencemæssige standarder. Væsentlige mangler accepteres.
+- Lærlingen demonstrerer minimal forståelse for modulets dybde og bredde og kommunikerer på et fagligt minimalt niveau.
+- Lærlingen kan på et minimalt acceptabelt niveau planlægge, udføre og systematisk fejlrette i arbejdsprocessen.

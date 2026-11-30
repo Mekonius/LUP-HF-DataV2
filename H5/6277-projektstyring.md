@@ -9,11 +9,32 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+::: {.ai-indhold}
+**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
+
+Undervisningen har til formål at give lærlingen en praktisk og teoretisk forståelse af projektstyring på et niveau svarende til PRINCE2. Lærlingen arbejder med metodens roller, processer, ledelsesprodukter og styringsprincipper og anvender udvalgte dele i et konkret IT-projekt.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+::: {.ai-indhold}
+**AI INDHOLD – INSPIRATION; FORMELLE LÆRINGSMÅL AFVENTER KILDEKONTROL**
+
+Lærlingen kan:
+
+- forklare formålet med PRINCE2 og centrale projektbegreber,
+- redegøre for projektroller og deres ansvar,
+- forklare sammenhængen mellem processer, leverancer, roller og ledelsesprodukter,
+- arbejde med planlægning, kvalitet, risiko, ændringer og fremdrift,
+- anvende relevante styringsteknikker og dokumentere projektets beslutninger,
+- gennemføre og evaluere et mindre IT-projekt med relevante dele af metoden.
+
+Forløbet går fra metode, roller og begreber over planlægning og ledelsesprodukter til gennemførelse og evaluering af et mindre projekt. Målene er lokale inspirationsforslag og ikke officielle mål.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -33,13 +54,13 @@ Underviseren giver feedback på følgende:
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Følgende ligger som grundlag for den afsluttende karakter:
 
-- Fremlæggelse om PRINCE2-metoden i plenum (25%)
-
-- Individuel teoretiske test (25%)
-
-- Gruppe uge opgave (50%)
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Fremlæggelse om PRINCE2-metoden i plenum | 25 % |
+| Individuel teoretisk test | 25 % |
+| Gruppeugeopgave | 50 % |
 
 ##### Bedømmelseskriterier
 
@@ -72,4 +93,3 @@ Følgende anvendes som bedømmelseskriterier
 - Lærlingen kan demonstrere minimal forståelse for modulets dybde og bredde samt kommunikere på et fagligt minimalt niveau
 
 - Lærlingen kan med minimalt accepteret niveau planlægge, udføre og gennemføre projekt efter PRINCE2 arbejdsprocessen.
-

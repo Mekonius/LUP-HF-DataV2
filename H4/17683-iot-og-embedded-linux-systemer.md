@@ -9,11 +9,35 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+::: {.ai-indhold}
+**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
+
+Undervisningen har til formål at udvikle lærlingens evne til at etablere en sikker IoT- eller IIoT-løsning på en embedded Linux-platform. Der arbejdes med installation, shell, filsystem, brugere og rettigheder, softwareadministration, applikationsudvikling, sensordata, kommunikation, ressourcer, opdatering, sikkerhed og dokumentation.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+::: {.ai-indhold}
+**AI INDHOLD – INSPIRATION; FORMELLE LÆRINGSMÅL AFVENTER KILDEKONTROL**
+
+Lærlingen kan:
+
+- analysere krav og designe en IoT-løsning baseret på embedded Linux,
+- installere og konfigurere et Linux-baseret styresystem på en embedded-platform,
+- navigere i filsystemet og anvende shell og eksterne klientværktøjer,
+- installere, opgradere og afinstallere software fra shell,
+- administrere brugere, profiler og rettigheder,
+- udvikle og udrulle en applikation med hensyn til platformens ressourcer og begrænsninger,
+- indsamle sensordata og kommunikere med centrale systemer eller cloudtjenester,
+- anvende relevante sikkerhedsprincipper og planlægge løbende opdatering,
+- teste, fejlfinde og dokumentere den samlede løsning.
+
+Forløbet går fra installation og grundlæggende administration over applikationsudvikling og hardwareintegration til kommunikation, sikkerhed, opdatering og samlet dokumentation. Målene er lokale inspirationsforslag og ikke officielle mål.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -31,35 +55,50 @@
 
 <!-- REDAKTION: Kilden indeholder ikke et særskilt bedømmelsesgrundlag for denne fagplacering. Indsæt eller kontrollér grundlaget. -->
 
+::: {.ai-indhold}
+**AI INDHOLD – FORSLAG TIL FAGLIG GODKENDELSE**
+
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Design og dokumentation af embedded Linux-løsningen | 20 % |
+| Installation, administration og rettighedsstyring | 25 % |
+| Applikationsudvikling, sensordata og integration | 35 % |
+| Sikkerhed, opdatering, test og fejlfinding | 20 % |
+
+**AI INDHOLD – SLUT**
+:::
+
 ##### Bedømmelseskriterier
 
-- Design, Opbygning og Dokumentation af Embedded Linux IoT Løsning:
+- Design, opbygning og dokumentation
 
-- Lærlingen bedømmes på deres evne til at designe og dokumentere en komplet IoT-løsning, der anvender embedded Linux. Der lægges vægt på forståelsen af kravspecifikationer og valg af passende teknologier.
+  - Lærlingen kan designe og dokumentere en samlet IoT-løsning baseret på embedded Linux.
+  - Lærlingen kan omsætte krav til relevante teknologivalg.
 
-- Installation og Opsætning af Linux-baseret Styresystem:
+- Installation af Linux-baseret styresystem
 
-- Lærlingen vurderes på deres praktiske evner til at installere og konfigurere Linux på en embedded platform, samt deres forståelse af systemets filstruktur og anvendelse af Shell-kommandoer.
+  - Lærlingen kan installere og konfigurere Linux på en embedded-platform.
+  - Lærlingen forstår filstrukturen og kan anvende shellkommandoer.
 
-- Brug af Eksterne Klientprogrammer:
+- Eksterne klientprogrammer
 
-- Lærlingen vurderes på deres evne til at anvende eksterne klientprogrammer effektivt til at arbejde med et Linux- baseret system.
+  - Lærlingen kan anvende relevante klientprogrammer til administration af det Linux-baserede system.
 
-- Software Administration via Shell Kommandoer:
+- Softwareadministration
 
-- Lærlingen skal demonstrere deres evne til at administrere software på et Linux-system ved hjælp af Shell- kommandoer, inklusive installation, opgradering og afinstallation.
+  - Lærlingen kan installere, opgradere og afinstallere software ved hjælp af shellkommandoer.
 
-- Opsætning af Rettigheder og Brugerprofiler:
+- Rettigheder og brugerprofiler
 
-- Lærlingen bedømmes på deres evne til at opsætte og administrere rettigheder og brugerprofiler i Linux, i overensstemmelse med opgavekravene.
+  - Lærlingen kan konfigurere og administrere rettigheder og brugerprofiler i overensstemmelse med kravene.
 
-- Udvikling af Applikationer på Embedded Linux Systemer:
+- Applikationsudvikling
 
-- Lærlingen skal demonstrere deres evne til at udvikle og implementere applikationer på embedded Linux-systemer, herunder deres forståelse af systemets ressourcer og begrænsninger.
+  - Lærlingen kan udvikle og implementere applikationer med hensyn til platformens ressourcer og begrænsninger.
 
-- Opbygning og Udvikling af IoT/IIoT Systemer:
+- IoT- og IIoT-integration
 
-- Lærlingen vurderes på deres evne til at bygge IoT/IIoT-systemer, der kan integrere sensordata og kommunikere med centrale systemer eller cloud-løsninger.
+  - Lærlingen kan integrere sensordata og kommunikere med centrale systemer eller cloudløsninger.
 
 ##### Væsentlige og uvæsentlige mangler
 
@@ -74,4 +113,3 @@
 - Lærlingens færdigheder opfylder minimalt de opstillede mål med væsentlige mangler, men de formår at gennemføre opgaverne på et grundlæggende niveau.
 
 - Lærlingen kan udføre de nødvendige opgaver, selvom der er væsentlige fejl eller mangler i både planlægning og implementering, herunder sikkerhedsaspekter.
-

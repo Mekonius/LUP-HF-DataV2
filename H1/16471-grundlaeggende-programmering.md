@@ -16,32 +16,27 @@ Lærlingen arbejder med grundlæggende programmeringsprincipper, herunder variab
 
 Undervisningen veksler mellem faglige oplæg, individuelle øvelser og teamarbejde om et fælles projekt. Lærlingen dokumenterer projekt og kode med relevante visuelle repræsentationer.
 
-<!-- REDAKTION: De officielle læringsmål skal fortsat kontrolleres mod den gældende uddannelsesordning. -->
-
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
-
-**Formelle læringsmål afventer kildekontrol.**
-
 Forslagene nedenfor er lokale læringsmål til undervisningens planlægning og er ikke officielle mål i uddannelsesordningen.
 
 Efter undervisningen forventes det, at lærlingen kan:
 
-- anvende variabler og relevante datatyper i et mindre program
-- anvende betingelser og løkker til at styre et programs handlinger
-- opdele programkode i funktioner eller metoder med tydeligt ansvar
-- modtage input, behandle data og præsentere et resultat
+- skrive mindre konsolprogrammer, der løser afgrænsede, veldefinererede opgaver
+- anvende variabler, konstanter og relevante datatyper
+- anvende operatorer til sammenligninger, logiske operationer og tildeling af værdier
+- oprette, anvende, sortere og søge i enkelt- og flerdimensionelle arrays
+- anvende forgrening og løkker til at styre et programs handlinger
+- opdele programkode i funktioner med tydelig fordeling af ansvar
+- modtage input, behandle data og præsentere et resultat (output)
 - anvende grundlæggende programmeringstermer korrekt
-- strukturere kode, så den er læsbar og kan vedligeholdes af andre
-- identificere og rette almindelige syntaks- og logikfejl
+- strukturere kode, så den er læsbar, overholder kodestandarder og kan vedligeholdes af andre
+- benytte værktøjer til debugging samt identificere og rette almindelige syntaks- og logikfejl
 - anvende simple diagrammer til at planlægge eller forklare programmets opbygning
 - dokumentere centrale dele af kode og arbejdsproces
-- anvende grundlæggende versionsstyring og fælles kodestandarder i samarbejde med andre
+- anvende grundlæggende versionsstyring og samarbejde med andre om udvikling af en fælles kodebase
 
-Den didaktiske progression går fra introduktion til udviklingsmiljø, variabler og datatyper over programstyring og funktioner til et mindre teamprojekt. Forløbet afsluttes med test, fejlfinding, dokumentation og præsentation af løsningen.
+Den didaktiske progression går fra introduktion til diagrammering og versionsstyring, variabler og datatyper over operatorer, branching, loops og funktioner til et mindre teamprojekt. Forløbet afsluttes med test, fejlfinding, dokumentation og præsentation af løsningen.
 
-**AI INDHOLD – SLUT**
-:::
+Underviser afdækker elevens forkundskaber inden for programmering med henblik på differentiering og evt. særlige behov med henblik på inkluderende undervisning. Hver dag begynder med en fælles gennemgang af de planlagte aktiviteter med henblik på at skabe en tydelig struktur for undervisningen. Undervisningsformerne inkluderer fælles gennemgang af teori og code-along, løsning af individuelle programmeringsopgaver og projektarbejde i mindre teams. Underviser er i løbende dialog med den enkelte elev og justerer opgaverne efter dennes niveau.
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -57,11 +52,11 @@ Følgende indgår i grundlaget for standpunktskarakteren:
 
 | Element | Vægt |
 |---|---:|
-| Deltagelse i et team og arbejde med fælles kodestandarder | 30 % |
+| Aktiv deltagelse i undervisningen og teamarbejde | 30 % |
 | Dokumentation og visuelt overblik over projekt og kode | 20 % |
 | Forståelse og anvendelse af programmeringsspecifikke termer og sprog | 50 % |
 
-Teamarbejdet omfatter evnen til at skrive kode, som andre kan forstå og vedligeholde. Dokumentationen kan blandt andet bestå af flowcharts, UML-diagrammer eller andre relevante visuelle repræsentationer.
+Teamarbejdet omfatter evnen til at skrive kode, som andre kan forstå og vedligeholde, samt overholde fælles kodestandarder. Dokumentationen kan blandt andet bestå af flowcharts, UML-diagrammer eller andre relevante visuelle repræsentationer.
 
 ##### Bedømmelseskriterier
 

@@ -9,11 +9,31 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+
+
+Undervisningen har til formål at samle lærlingens kompetencer i planlægning, udvikling, opbygning, dokumentation og kvalitetskontrol af et IT-system. Der arbejdes med teknologiske udviklingstendenser, metode- og værktøjsvalg, struktureret udvikling, relevante krav og standarder samt innovative løsninger i en praksisnær case.
+
+
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: Forslaget er baseret på IU's undervisningsvejledning for fag 16878. Gældende uddannelsesordning skal fortsat kontrolleres. -->
+
+
+
+Lærlingen kan:
+
+- redegøre for relevante teknologiske udviklingstendenser og anvende dem i egen udviklingsproces,
+- forklare og vælge værktøjer og metoder til udvikling og opbygning af IT-systemer,
+- planlægge og tilrettelægge udviklingen eller opbygningen af et IT-system,
+- gennemføre arbejdet og vurdere resultatets kvalitet i forhold til krav, standarder og normer,
+- anvende strukturerede teknikker i udviklings- og opbygningsprocessen,
+- anvende IT-værktøjer til planlægning, gennemførelse, dokumentation og systematisk kvalitetskontrol,
+- udvikle og begrunde innovative løsninger i forbindelse med produktudvikling.
+
+Forløbet går fra trend- og behovsanalyse over metodevalg og planlægning til udvikling eller opbygning, kvalitetskontrol, rapportering og præsentation.
+
+
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -33,13 +53,13 @@ Underviseren giver feedback på følgende:
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Følgende ligger som grundlag for den afsluttende karakter:
 
-- Evnen til at indgå i et hold, så andre også kan benytte fælles Udviklings-udvikling. (0.3)
-
-- Evnen til at skabe overblik over Udvikling via diagrammer (0.2)
-
-- Udviser forståelse for brug af Udviklings-værktøj (0.5)
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Samarbejde om den fælles udviklings- eller opbygningsproces | 30 % |
+| Overblik gennem planer, diagrammer og dokumentation | 20 % |
+| Anvendelse af udviklingsværktøjer, metode og kvalitetskontrol | 50 % |
 
 ##### Bedømmelseskriterier
 
@@ -70,4 +90,3 @@ Følgende anvendes som bedømmelseskriterier
 - Eleven kan demonstrere minimal forståelse for modulets dybde og bredde samt kommunikere på et fagligt minimalt niveau
 
 - Eleven kan med minimalt accepteret niveau planlægge, udføre og systematisk fejlrette i arbejdsprocessen
-

@@ -9,11 +9,36 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+::: {.ai-indhold}
+**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
+
+Undervisningen har til formål at give lærlingen et anvendeligt grundlag for udvikling og problemløsning på Linux-baserede server- og embedded-platforme. Der arbejdes med shell, distributioner, open source, filsystem, kernelens rolle, udviklingsværktøjer, programmeringsmodel, dokumentationssøgning og dokumentation af egne løsninger.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: Forslaget er baseret på IU's undervisningsvejledning for fag 16481. Gældende uddannelsesordning skal fortsat kontrolleres. -->
+
+::: {.ai-indhold}
+**AI INDHOLD – INSPIRATION; FORMELLE LÆRINGSMÅL AFVENTER KILDEKONTROL**
+
+Lærlingen kan:
+
+- anvende generel viden om Linux i opgaver rettet mod server- og embedded-systemer,
+- navigere i et shellmiljø og anvende almindelige Linux-kommandoer,
+- forklare centrale forskelle mellem distributioner og principper i open source-miljøet,
+- redegøre for Linux-systemets opbygning og kernelens grundlæggende rolle,
+- anvende et Linux-baseret programmeringsmiljø og relevante udviklingsværktøjer,
+- tilpasse programmeringsmodellen til forskellige Linux-varianter,
+- finde nødvendig information selvstændigt i Linux-dokumentation,
+- dokumentere egne løsninger i et relevant dokumentationssystem.
+
+Forløbet går fra shell, filsystem og dokumentation over systemopbygning og udviklingsværktøjer til en mindre løsning, der afprøves på en server- eller embedded-platform. Målene er lokale inspirationsforslag og ikke officielle mål.
+
+**AI INDHOLD – SLUT**
+:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -31,23 +56,37 @@
 
 <!-- REDAKTION: Kilden indeholder ikke et særskilt bedømmelsesgrundlag for denne fagplacering. Indsæt eller kontrollér grundlaget. -->
 
+::: {.ai-indhold}
+**AI INDHOLD – FORSLAG TIL FAGLIG GODKENDELSE**
+
+| Bedømmelseselement | Vægtning |
+|---|---:|
+| Praktiske shell- og administrationsopgaver | 25 % |
+| Udvikling og afprøvning af en Linux-baseret løsning | 40 % |
+| Forståelse af Linux, distributioner, kernel og open source | 20 % |
+| Dokumentation og faglig præsentation | 15 % |
+
+**AI INDHOLD – SLUT**
+:::
+
 ##### Bedømmelseskriterier
 
-- Navigering og Anvendelse af Linux Shell og Værktøjer:
+- Navigering og anvendelse af Linux-shell og værktøjer
 
-- Lærlingen bedømmes på deres evne til at navigere effektivt i Linux shell-miljøet og anvende relevante Linux- værktøjer. Der lægges vægt på, hvordan lærlingen kan tilpasse deres viden til forskellige Linux-varianter, herunder server- og embedded Linux.
+  - Lærlingen kan navigere effektivt i shellmiljøet og anvende relevante Linux-værktøjer.
+  - Lærlingen kan tilpasse sin viden til forskellige Linux-varianter, herunder server- og embedded Linux.
 
-- Forståelse af Linux Distributioner og Open Source Miljøet:
+- Forståelse af distributioner og open source-miljøet
 
-- Lærlingen vurderes ud fra deres forståelse af Linux-distributioner og open source-miljøet, samt hvordan denne forståelse kan anvendes praktisk i forskellige scenarier.
+  - Lærlingen forstår centrale forskelle mellem Linux-distributioner og kan anvende forståelsen i praksis.
 
-- Kendskab til Linux Opbygning og Kernel:
+- Kendskab til Linux-systemets opbygning og kernel
 
-- Lærlingen bedømmes på deres forståelse af Linux’ opbygning og kernel-funktionalitet, og deres evne til at anvende denne viden i praksis.
+  - Lærlingen forstår Linux-systemets opbygning og kernelens grundlæggende funktion og kan anvende denne viden i praksis.
 
-- Anvendelse af Linux Programmeringsmiljøet:
+- Anvendelse af Linux-programmeringsmiljøet
 
-- Lærlingen skal vise kompetence i anvendelse af Linux-programmeringsmiljøet og relevante værktøjer, med fokus på både udvikling og vedligeholdelse af software.
+  - Lærlingen kan anvende programmeringsmiljø og relevante værktøjer til udvikling og vedligeholdelse af software.
 
 ##### Væsentlige og uvæsentlige mangler
 
@@ -58,4 +97,3 @@
 {{< var karakter-02-standard >}}
 
 - Lærlingens færdigheder opfylder minimalt de gældende kompetencemæssige standarder. Der kan være væsentlige mangler, men lærlingen viser en grundlæggende forståelse af fagets hovedbegreber. Lærlingen kan planlægge, udføre og rette fejl i deres arbejde, men med væsentlige mangler, der dog ikke hindrer dem i at nå læringsmålene på et grundlæggende niveau.
-

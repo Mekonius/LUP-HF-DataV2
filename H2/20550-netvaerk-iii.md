@@ -9,11 +9,33 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-<!-- REDAKTION: Dette afsnit findes ikke i LUP-udskriften. Indsæt fagets formål, konkrete indhold, arbejdsformer og sammenhæng med praksis. -->
+
+Formålet med undervisningen er, at lærlingen kan planlægge, etablere, sikre og fejlfinde en WAN-løsning til et virksomhedsnetværk. Lærlingen arbejder med datalinkprotokoller, fjernadgang, bredbåndsteknologier, tunneller, ekstern routing, access-lister og relevante sikkerhedsforanstaltninger.
+
+Undervisningen gennemføres med teori, praktiske konfigurationer og en sammenhængende enterprise-case, hvor lærlingen dokumenterer og præsenterer sine valg.
+
+
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- REDAKTION: Indsæt de gældende læringsmål og beskriv fagets rækkefølge og didaktiske opbygning. Kontrollér mod uddannelsesordningen. -->
+<!-- KILDEGRUNDLAG: Forslaget følger emnefordelingen for Netværk III i IU's undervisningsvejledning. Lokalt fagnummer og gældende uddannelsesordning skal fortsat kontrolleres. -->
+
+
+
+Efter undervisningen forventes det, at lærlingen kan:
+
+- løse en arbejdsopgave om en WAN-løsning selvstændigt eller i samarbejde med andre
+- konfigurere og fejlfinde struktureret på enheder i et enterprise-netværk
+- løse almindelige problemer med datalinkprotokoller
+- implementere fjernadgang og vælge en passende bredbåndsteknologi til virksomhedsbrug
+- gennemføre en enkel implementering af en ekstern routingprotokol
+- etablere en tunnel mellem to netværksenheder
+- vælge og etablere passende sikkerhedsforanstaltninger i en WAN-løsning
+- udvikle og implementere avancerede access-lister i IPv4- og/eller IPv6-miljøer
+- forklare betydningen af QoS, IoT, cloud computing og virtualisering i netværkssammenhæng
+
+Progressionen går fra WAN-arkitektur og datalink over fjernadgang, bredbånd og tunneller til ekstern routing, access-lister og sikkerhed. Forløbet afsluttes med en samlet case, systematisk fejlfinding, dokumentation og praktisk prøve.
+
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -33,11 +55,11 @@ Underviseren giver feedback på følgende:
 
 Følgende ligger som grundlag for den afsluttende karakter
 
-- Praktisk arbejde i form af case (50%)
-
-- Enkelt fremlæggelse af emner indenfor faget (40%)
-
-- Løbende observationer (10%)
+| Bedømmelseselement | Vægt |
+|---|---:|
+| Praktisk arbejde i form af en case | 50 % |
+| Individuel fremlæggelse af emner inden for faget | 40 % |
+| Løbende observationer | 10 % |
 
 ##### Bedømmelseskriterier
 
@@ -55,15 +77,14 @@ Følgende anvendes som bedømmelseskriterier
 
 ##### Væsentlige og uvæsentlige mangler
 
-{{< var karakter-12-standard >}}
+**Den fremragende præstation (12) – uvæsentlige mangler:**
 
 - Lærlingen kan anvende korrekte faglige termer til dokumentation og kommunikation. Enkelte forkerte eller upræcise termer accepteres
 
 - Lærlingen kan udføre praktisk arbejde i form af konfiguration på fast udstyr samt/eller håndtere konfiguration i PacketTracer med uvæsentlige mangler
 
-{{< var karakter-02-standard >}}
+**Den tilstrækkelige præsentation (02) – væsentlige mangler:**
 
 - Lærlingen kan i minimalt acceptable grad anvende faglige termer til dokumentation og kommunikation.
 
 - Lærlingen kan udføre praktisk arbejde i form af konfiguration på fast udstyr samt/eller håndtere konfiguration i PacketTracer i minimalt acceptable grad
-

@@ -9,9 +9,6 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
-
 Formålet med undervisningen er, at lærlingen opnår en grundlæggende forståelse af cloudteknologi og kan vælge og beskrive en cloudløsning ud fra en konkret organisations behov. Lærlingen arbejder med udbydere, implementeringsmodeller, servicemodeller, risici og relevante lovmæssige forhold.
 
 - **Cloudmodeller og udbydere**
@@ -25,15 +22,9 @@ Formålet med undervisningen er, at lærlingen opnår en grundlæggende forståe
 
 Undervisningen veksler mellem faglige oplæg, undersøgende opgaver, praksisnære cases og en obligatorisk afleveringsopgave, hvor lærlingen begrunder valg af udbyder og model.
 
-**AI INDHOLD – SLUT**
-:::
-
 #### Læringsmål og didaktisk opbygning
 
 <!-- REDAKTION: De officielle læringsmål skal fortsat kontrolleres mod den gældende uddannelsesordning. -->
-
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
 
 **Formelle læringsmål afventer kildekontrol.**
 
@@ -54,9 +45,6 @@ Efter undervisningen forventes det, at lærlingen kan:
 - dokumentere og præsentere et begrundet forslag til en cloudløsning
 
 Den didaktiske progression går fra cloudbegreber, udbydere og modeller over behovsafdækning og løsningsvalg til risici, lovgivning og en samlet case. Forløbet afsluttes med en dokumenteret anbefaling og faglig dialog.
-
-**AI INDHOLD – SLUT**
-:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -90,9 +78,6 @@ Følgende ligger som grundlag for den afsluttende karakter
 
 - At lærlingen kan gøre rede for problemområder samt love/forordninger
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
-
 Forslag til lokal vægtning:
 
 | Bedømmelseselement | Vægt |
@@ -100,9 +85,6 @@ Forslag til lokal vægtning:
 | Obligatorisk afleveringsopgave | 50 % |
 | Casebaseret valg og præsentation af cloudløsning | 30 % |
 | Løbende faglig dialog om begreber, risici og regler | 20 % |
-
-**AI INDHOLD – SLUT**
-:::
 
 ##### Bedømmelseskriterier
 
@@ -124,26 +106,14 @@ Følgende anvendes som bedømmelseskriterier
 
 <!-- KILDEARKIV: Den tidligere tekst henviste til konfiguration på fast udstyr og Packet Tracer. Det vurderes ikke at være fagspecifikt for Cloudteknologi og er derfor erstattet af et forslag til faglig godkendelse. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
-
 - Lærlingen anvender korrekte cloudfaglige termer i dokumentation og kommunikation. Enkelte forkerte eller upræcise termer accepteres.
 - Lærlingen sammenligner relevante cloud-, service- og implementeringsmodeller og begrunder sit valg ud fra casens behov med ingen eller få uvæsentlige mangler.
 - Lærlingen beskriver en sammenhængende proces for etablering af en cloudbaseret løsning og forholder sig relevant til sikkerhed, ansvar og gældende rammer.
-
-**AI INDHOLD – SLUT**
-:::
 
 {{< var karakter-02-standard >}}
 
 <!-- KILDEARKIV: Den tidligere tekst henviste til konfiguration på fast udstyr og Packet Tracer. Det vurderes ikke at være fagspecifikt for Cloudteknologi og er derfor erstattet af et forslag til faglig godkendelse. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
-
 - Lærlingen anvender cloudfaglige termer i minimalt acceptabel grad.
 - Lærlingen kan med støtte skelne mellem centrale cloud- og servicemodeller og foreslå en enkel løsning, som i hovedtræk passer til casens behov.
 - Lærlingen kan i minimalt acceptabel grad beskrive etableringen af løsningen og identificere centrale risici eller krav.
-
-**AI INDHOLD – SLUT**
-:::
