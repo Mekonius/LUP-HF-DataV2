@@ -43,6 +43,8 @@ Efter undervisningen forventes det, at lærlingen kan:
 
 Progressionen går fra arkitektur og projektstruktur over routing, validering og dataadgang til services, test og exception handling. Forløbet afsluttes med sikkerhed, deployment, driftsovervejelser og dokumentation.
 
+Når faget indgår i det seks uger lange [H3-Scrum-projekt](03-indhold-i-undervisningen-generelt.md#h3-scrum), udvikler lærlingen MVP'ens serverfunktioner og grænseflade til klient og data. Ved genindkaldelse til dette fag kan klient eller datagrundlag stilles til rådighed, så lærlingen kan arbejde med fagets egne mål uden hele gruppeprojektet.
+
 **AI INDHOLD – SLUT**
 :::
 
