@@ -22,6 +22,7 @@ Do not change the reference files. Do not invent formal learning objectives, off
 - Keep subject 17509 Cybersecurity Operations in its existing DTI and DTP placements. It is an individual subject in those specialisations, not a local teaching plan for the cybersecurity specialisation.
 - Treat Big Data subjects 20556 (H3) and 20555 (H4) as separate subjects, each with its own standpunktskarakter, according to the user's 1 December 2026 decision. Do not describe 20556 as a delkarakter for 20555.
 - The user reports having reviewed the H3 and H5 subject files and directs removal of their visible AI labels. Preserve the subject text and record the label removal in the editorial workflow and Git history. Do not describe the resulting text as human-authored solely because a label was removed.
+- The H3 Scrum proposal from the earlier branch has been integrated into `03-indhold-i-undervisningen-generelt.md` and the five existing H3 programming subjects without reintroducing AI labels. It remains a shared didactic framework, not an additional official subject.
 - Use the same general H6 project structure in DTI and DTP, retaining each specialisation's subject numbers and technical examples. This does not establish official examination rules; both files still defer to the applicable official sources.
 
 ## Earlier user decisions — 11 September 2026

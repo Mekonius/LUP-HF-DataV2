@@ -32,6 +32,8 @@ Lærlingen kan:
 Forløbet går fra fælles begreber og korte øvelser i estimering og feedback til et teambaseret udviklingsforløb med planlægning, sprintarbejde og retrospektiv evaluering. Målene er lokale inspirationsforslag og skal kontrolleres mod den gældende uddannelsesordning.
 
 
+Når faget indgår i det seks uger lange [H3-Scrum-projekt](03-indhold-i-undervisningen-generelt.md#h3-scrum), anvender lærlingen Scrum-roller, backlog, sprintplanlægning og retrospektiver i den fælles MVP. Ved genindkaldelse til dette fag kan de samme faglige arbejdsformer dokumenteres i et afgrænset udviklingsforløb uden deltagelse i hele gruppeprojektet.
+
 #### Løbende evaluering og feedback i undervisningen
 
 {{< var feedback-standard >}}

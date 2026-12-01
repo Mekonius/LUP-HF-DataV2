@@ -35,6 +35,8 @@ Efter undervisningen forventes det, at lærlingen kan:
 Progressionen går fra SPA-arkitektur og projektstruktur over komponenter og services til routing og asynkron HTTP-kommunikation. Forløbet afsluttes med sikkerhed, fejlhåndtering, debugging og præsentation af den samlede klient.
 
 
+Når faget indgår i det seks uger lange [H3-Scrum-projekt](03-indhold-i-undervisningen-generelt.md#h3-scrum), udvikler og afprøver lærlingen MVP'ens brugerflade og samspil med serverdelen. Ved genindkaldelse til dette fag kan lærlingen arbejde med en udleveret serverdel og fokusere på fagets egne mål.
+
 #### Løbende evaluering og feedback i undervisningen
 
 {{< var feedback-standard >}}

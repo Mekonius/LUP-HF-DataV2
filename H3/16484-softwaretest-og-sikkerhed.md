@@ -38,6 +38,8 @@ Efter undervisningen forventes det, at lærlingen kan:
 Progressionen går fra krav, testplan og manuelle tests over automatisering og performance til autentifikation, kryptering og sårbarhedstest. Forløbet afsluttes med en samlet testrapport og dokumenterede sikkerhedsforbedringer.
 
 
+Når faget indgår i det seks uger lange [H3-Scrum-projekt](03-indhold-i-undervisningen-generelt.md#h3-scrum), afprøver lærlingen MVP'en gennem planlagte tests og dokumenterer relevante sikkerhedsforbedringer. Ved genindkaldelse til dette fag kan test og sikkerhed gennemføres på en udleveret eller selvstændig, afgrænset løsning.
+
 #### Løbende evaluering og feedback i undervisningen
 
 {{< var feedback-standard >}}

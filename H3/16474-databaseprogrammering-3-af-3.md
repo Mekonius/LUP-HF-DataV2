@@ -35,6 +35,8 @@ Efter undervisningen forventes det, at lærlingen kan:
 Progressionen går fra domænemodellering og grundlæggende mapping over generering og forespørgsler til arbejde med en dokumentdatabase. Forløbet afsluttes med performance-målinger, sammenligning af databasetyper og dokumentation af den samlede løsning.
 
 
+Når faget indgår i det seks uger lange [H3-Scrum-projekt](03-indhold-i-undervisningen-generelt.md#h3-scrum), arbejder lærlingen med MVP'ens datamodel, ORM og valg af dataløsning. Ved genindkaldelse til dette fag kan en afgrænset case eller en udleveret applikationsramme bruges, så fagets egne mål kan dokumenteres selvstændigt.
+
 #### Løbende evaluering og feedback i undervisningen
 
 {{< var feedback-standard >}}
