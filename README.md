@@ -18,7 +18,7 @@ Arbejdsudgaven omfatter IT-supporter samt datatekniker med speciale i infrastruk
 
 Arbejdsudgaven er planlagt til **2026/27 og frem**, også for eksisterende hold. H1–H6 og fagopdelingerne bevares. Den præcise ordning bag henvisningen `10.41` skal fortsat verificeres.
 
-Nye forslag til bedømmelse og vægtning står i synlige `AI INDHOLD`-blokke. Se [AI-arbejdsgangen](redaktion/AI-arbejdsgang.md) og den separate fil med [forslag til fagopdeling](redaktion/FORSLAG-fagopdeling.md). Forslag er ikke det samme som godkendt undervisnings- eller prøvegrundlag.
+Nye forslag til bedømmelse og vægtning, som stadig afventer gennemgang, står i synlige `AI INDHOLD`-blokke. Tidligere markeringer i H3 og H5 er fjernet efter brugerens gennemgang og kan ses i Git-historikken. Se [AI-arbejdsgangen](redaktion/AI-arbejdsgang.md) og den separate fil med [forslag til fagopdeling](redaktion/FORSLAG-fagopdeling.md). Forslag er ikke det samme som godkendt undervisnings- eller prøvegrundlag.
 
 Åbn projektmappen i VS Code med Quarto-udvidelsen installeret. Åbn en `.md`-fil, og vælg **Visual** for en redigering, der minder om en almindelig tekstbehandler.
 

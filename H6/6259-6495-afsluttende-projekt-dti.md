@@ -13,7 +13,7 @@
 
 Forløbet har til formål at give lærlingen mulighed for at samle og demonstrere sine kompetencer i analyse, design, opbygning, sikring, test, dokumentation og præsentation af en infrastrukturløsning. Projektet tager udgangspunkt i en praksisnær problemstilling med tydelige krav, afgrænsning og mulighed for individuelt fagligt ansvar.
 
-Den konkrete prøveform, vejledning, tidsramme, krav til produkt og rapport samt bedømmelse følger de gældende officielle regler for den relevante uddannelsesording og bekendgørelse for lærlingen. 
+Den konkrete prøveform, vejledning, tidsramme, krav til produkt og rapport samt bedømmelse følger de officielle regler i den uddannelsesordning og bekendtgørelse, der gælder for lærlingen.
 
 
 #### Læringsmål og didaktisk opbygning
@@ -31,7 +31,7 @@ Som lokalt arbejdsgrundlag kan lærlingen arbejde med at:
 - reflektere over proces, resultat, begrænsninger og forbedringsmuligheder,
 - præsentere og demonstrere løsningen i et klart fagligt sprog.
 
-En mulig progression går fra problem- og kravfase over planlægning og design til implementering, test, dokumentation og præsentation. 
+En mulig progression går fra problem- og kravfase over planlægning og design til implementering, test, dokumentation og præsentation.
 Progressionen skal tilpasses de officielle prøvevilkår og må ikke ændre prøvekravene.
 
 
@@ -53,7 +53,7 @@ Hvor de officielle prøvevilkår tillader det, kan underviseren før den endelig
 ##### Bedømmelsesgrundlag
 
 <!-- REDAKTION: Indsæt bedømmelsesgrundlaget. -->
-Følger det til en hver tid gældende prøvegrundlag.
+Bedømmelsesgrundlaget følger det til enhver tid gældende prøvegrundlag.
 
 ::: {.ai-indhold}
 **AI INDHOLD – REDAKTIONEL AFGRÆNSNING**
@@ -69,7 +69,7 @@ Denne lokale beskrivelse er **ikke et officielt prøvegrundlag** og fastsætter 
 ##### Bedømmelseskriterier
 
 <!-- REDAKTION: Indsæt bedømmelseskriterierne. -->
-Følger det til en hver tid gældende prøvegrundlag.
+Bedømmelseskriterierne følger det til enhver tid gældende prøvegrundlag.
 
 
 ##### Væsentlige og uvæsentlige mangler

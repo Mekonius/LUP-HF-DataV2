@@ -14,7 +14,7 @@ Status: 22. september 2026. Alle 73 fagplaceringer er gennemgået strukturelt. D
 - Den oplyste ordningshenvisning er `10.41`; præcis officiel kilde og holdtilknytning afventer kontrol.
 - H1–H6, fagplaceringer og eksisterende opdelinger bevares af hensyn til planlægning og vagtplaner.
 - Når et fag findes på flere valgbare niveauer, anvendes det næsthøjeste tilgængelige niveau. Det svarer eksempelvis til niveau 3 ved valget 2/3/4.
-- AI må foreslå manglende bedømmelsesindhold og procentfordeling. Alle forslag skal have synlig **AI INDHOLD**-markering og faglig godkendelse før anvendelse.
+- AI må foreslå manglende bedømmelsesindhold og procentfordeling. Nye forslag, der endnu afventer gennemgang, skal have synlig **AI INDHOLD**-markering og faglig godkendelse før anvendelse. H3- og H5-markeringer er fjernet efter brugerens gennemgang; oprindelsen er bevaret i Git-historikken.
 - Der foreligger ikke lokale prøveoplæg til de to H6-projekter. Der er derfor alene skrevet prøveforberedende projektudkast uden nye officielle prøvekrav eller prøvevægte.
 
 ## Status i tal

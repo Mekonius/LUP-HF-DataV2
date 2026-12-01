@@ -9,22 +9,16 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Formålet med undervisningen er, at lærlingen kan udvikle genanvendelige automatiseringsløsninger i et scriptsprog, som kan anvendes på tværs af platforme. Der arbejdes med egne funktioner, dokumentation, indbygget hjælp, programstrukturer samt biblioteker og moduler.
 
 Forløbet bygger videre på Serverautomatisering I og gennemføres gennem stigende komplekse administrationsopgaver, som samles i et dokumenteret modul.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Læringsmål og didaktisk opbygning
 
 <!-- KILDEGRUNDLAG: Forslaget er baseret på IU's undervisningsvejledning for fag 16870. Den gældende uddannelsesordning skal fortsat kontrolleres. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
 
 **Formelle læringsmål afventer kildekontrol.** Forslagene er lokale inspirationsmål og er ikke officielle mål i uddannelsesordningen.
 
@@ -40,8 +34,6 @@ Efter undervisningen forventes det, at lærlingen kan:
 
 Progressionen går fra repetition af scriptsprogets grundbegreber over programstrukturer og egne funktioner til avancerede funktioner, indbygget hjælp og moduler. Forløbet afsluttes med test, dokumentation og præsentation af en genanvendelig automatiseringsløsning.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Løbende evaluering og feedback i undervisningen
 

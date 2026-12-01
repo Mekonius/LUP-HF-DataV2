@@ -9,20 +9,14 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
 
 Undervisningen har til formål at udvikle lærlingens evne til at indgå professionelt i et programmeringsteam. Der arbejdes med agile principper, Scrum, planlægning og estimering, visuel opgavestyring samt faglig feedback på kode og løsningsdesign.
 
 Lærlingen træner at omsætte krav til prioriterede arbejdsopgaver, følge fremdrift og justere arbejdsprocessen på baggrund af feedback og erfaringer. Design patterns inddrages som fælles fagligt sprog, når alternative løsninger analyseres og vurderes.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Læringsmål og didaktisk opbygning
 
-::: {.ai-indhold}
-**AI INDHOLD – INSPIRATION; FORMELLE LÆRINGSMÅL AFVENTER KILDEKONTROL**
 
 Lærlingen kan:
 
@@ -37,8 +31,6 @@ Lærlingen kan:
 
 Forløbet går fra fælles begreber og korte øvelser i estimering og feedback til et teambaseret udviklingsforløb med planlægning, sprintarbejde og retrospektiv evaluering. Målene er lokale inspirationsforslag og skal kontrolleres mod den gældende uddannelsesordning.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -100,24 +92,15 @@ Følgende anvendes som bedømmelseskriterier
 
 <!-- REDAKTION: Den oprindelige sætning sluttede ufuldstændigt med "ac". Forslaget nedenfor skal fagligt godkendes. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL KENDETEGN FOR KARAKTEREN 12**
 
 - Lærlingens praktiske færdigheder lever fuldt ud op til det forventede niveau. Enkelte uvæsentlige mangler accepteres, når lærlingen selv kan identificere og korrigere dem.
 - Lærlingen anvender agile begreber og værktøjer sikkert og kan begrunde valg i planlægning, estimering og prioritering.
 - Lærlingen bidrager aktivt og konstruktivt til teamets arbejde og omsætter faglig feedback til relevante forbedringer.
 
-**AI INDHOLD – SLUT**
-:::
 
 {{< var karakter-02-standard >}}
 
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL KENDETEGN FOR KARAKTEREN 02**
 
 - Lærlingen demonstrerer den minimalt acceptable forståelse af agile begreber og kan med støtte anvende centrale værktøjer til planlægning og opfølgning.
 - Lærlingen kan afgive et enkelt, overordnet estimat og deltage i teamets arbejdsproces, men præcision, begrundelser eller opfølgning har væsentlige mangler.
 - Lærlingen kan give eller modtage enkel faglig feedback og gennemføre de mest nødvendige justeringer.
-
-**AI INDHOLD – SLUT**
-:::

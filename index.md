@@ -10,7 +10,7 @@ Den oplyste ordningshenvisning **10.41** skal knyttes til en præcis officiel ki
 
 ## AI-indhold og faglig godkendelse
 
-**AI INDHOLD** markerer de nye forslag, der udfylder mangler i fagene: eksempelvis læringsmål, feedback, bedømmelsesgrundlag, kriterier, karakterkendetegn og procentfordeling. Nye erstatningsforslag til fejlbehæftet kildetekst er også markeret. Hver blok har en synlig slutmarkering og skal fagligt godkendes før anvendelse.
+**AI INDHOLD** markerer forslag, der fortsat afventer gennemgang: eksempelvis læringsmål, feedback, bedømmelsesgrundlag, kriterier, karakterkendetegn og procentfordeling. Hver markeret blok har en synlig slutmarkering. Tidligere markeringer og redaktionelle beslutninger kan følges i projektets revisionshistorik.
 
 Eksisterende beskrivelser står uden generelle AI-markeringer. Markeringerne hjælper redaktøren med at finde de nye forslag; de er ikke en fuldstændig forfatterhistorik eller en godkendelse af den øvrige tekst. Se [arbejdsgangen for AI-indhold](redaktion/AI-arbejdsgang.md).
 

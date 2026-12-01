@@ -9,22 +9,16 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Formålet med undervisningen er, at lærlingen kan koble en domænemodel til en database gennem ORM og vurdere, hvornår en relationel database, ORM eller en dokumentdatabase er mest hensigtsmæssig. Der arbejdes med modeldesign, mapping, generering af database og forespørgsler samt sammenligning af databasetyper og performance.
 
 Forløbet gennemføres som en større case, hvor lærlingen udvikler en domænemodel, implementerer dataadgang og dokumenterer tekniske valg og begrænsninger.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Læringsmål og didaktisk opbygning
 
 <!-- KILDEGRUNDLAG: IU's undervisningsvejledning fordeler databaseprogrammeringens målpind 18-22 til H3. Målpind 23-24 afventer placering og kildekontrol. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
 
 **Formelle læringsmål afventer kildekontrol.** Forslagene er lokale inspirationsmål og er ikke officielle mål i uddannelsesordningen.
 
@@ -40,8 +34,6 @@ Efter undervisningen forventes det, at lærlingen kan:
 
 Progressionen går fra domænemodellering og grundlæggende mapping over generering og forespørgsler til arbejde med en dokumentdatabase. Forløbet afsluttes med performance-målinger, sammenligning af databasetyper og dokumentation af den samlede løsning.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -58,8 +50,6 @@ Progressionen går fra domænemodellering og grundlæggende mapping over generer
 
 <!-- REDAKTION: Kilden indeholder ikke et særskilt bedømmelsesgrundlag for denne fagplacering. Indsæt eller kontrollér grundlaget. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 | Bedømmelseselement | Vægt |
 |---|---:|
@@ -68,8 +58,6 @@ Progressionen går fra domænemodellering og grundlæggende mapping over generer
 | Dokumentdatabase, sammenligning og performance | 25 % |
 | Samarbejde, dokumentation og faglig præsentation | 15 % |
 
-**AI INDHOLD – SLUT**
-:::
 
 ##### Bedømmelseskriterier
 
@@ -101,26 +89,17 @@ Følgende kriterier anvendes ved bedømmelsen:
 
 <!-- REDAKTION: Indsæt eller kontrollér de fagspecifikke kendetegn for karakteren 12. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til fagspecifikke kendetegn for 12**
 
 - Lærlingen udvikler en sammenhængende domænemodel og implementerer ORM-løsningen selvstændigt og sikkert.
 - Lærlingen sammenligner databasetyper og performance på et veldokumenteret fagligt grundlag.
 - Løsningen og dokumentationen opfylder målene med ingen eller få uvæsentlige mangler.
 
-**AI INDHOLD – SLUT**
-:::
 
 {{< var karakter-02-standard >}}
 
 <!-- REDAKTION: Indsæt eller kontrollér de fagspecifikke kendetegn for karakteren 02. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til fagspecifikke kendetegn for 02**
 
 - Lærlingen kan med støtte opbygge en enkel domænemodel og etablere grundlæggende ORM-baseret dataadgang.
 - Lærlingen kan i minimalt acceptabel grad forklare forskelle mellem relationel database, ORM og dokumentdatabase.
 - Løsningen og dokumentationen er tilstrækkelig, men indeholder væsentlige mangler.
-
-**AI INDHOLD – SLUT**
-:::
