@@ -2,7 +2,7 @@
 
 ## Skolefag og fagoversigt
 
-Data- og kommunikationsuddannelsen gennemføres som en vekseluddannelse med skiftevis undervisning på skole og oplæring i en virksomhed. Prototypen omfatter retningerne IT-supporter, datatekniker med speciale i infrastruktur og datatekniker med speciale i programmering.
+Data- og kommunikationsuddannelsen gennemføres som en vekseluddannelse med skiftevis undervisning på skole og oplæring i en virksomhed. Prototypen omfatter retningerne IT-supporter, datatekniker med speciale i infrastruktur og datatekniker med speciale i programmering. Specialet cybersikkerhed indgår ikke, da undervisningen i specialet endnu ikke er gennemført på skolen. Fag 17509 Cybersecurity Operations bevares som enkeltfag i infrastruktur og programmering.
 
 Fagnumrene i tabellen linker til de konkrete fagbeskrivelser i kapitel 5.
 

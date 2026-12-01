@@ -16,7 +16,12 @@ This project modernizes AARHUS TECH's local teaching plan for the Data and Commu
 
 Do not change the reference files. Do not invent formal learning objectives, official assessment forms, legal references, or subject placement. If a source value is missing or ambiguous, retain a `REDAKTION:` comment and a visible warning where it affects validity. User-authorized local assessment proposals are allowed under the provenance rules below; they are not official requirements.
 
-## User decisions — 11 September 2026
+## Scope decision — 1 December 2026
+
+- The local teaching plan covers IT-supporter and the infrastructure and programming specialisations. Do not write or publish a local teaching plan for the cybersecurity specialisation: the school has not yet run that teaching, so there is no local practice to document. Its separate subject allocation is retained only in `arkiv/cybersikkerhed-fagfordeling.md` as planning material, outside the Quarto book.
+- Keep subject 17509 Cybersecurity Operations in its existing DTI and DTP placements. It is an individual subject in those specialisations, not a local teaching plan for the cybersecurity specialisation.
+
+## Earlier user decisions — 11 September 2026
 
 - Intended use: school year 2026/27 and onwards, including existing cohorts. The user identifies their existing framework as `10.41`; its exact official title, effective date and relation to a regulation/education order remain unverified. Do not silently equate a school year with a new legal curriculum or replace existing subject numbers.
 - Preserve all existing H1–H6 placements and splits because they are tied to staffing/schedules. Alternative proposals belong ONLY in `redaktion/FORSLAG-fagopdeling.md` until separately approved.
@@ -178,4 +183,4 @@ Eight H1 local-goal sections state that formal objectives await source verificat
 
 The backlog is maintained in `00-redaktionel-prioriteringsliste.md`. H2–H6 still contain the instructor versions with many `REDAKTION:` gaps and must be handled in later passes. Nine assessment forms remain unknown. The two H6 projects still have no approved local examination documentation or official proposed examination weights.
 
-Run `python3 scripts/audit_content.py` for a read-only content/provenance check. The whole-project audit will continue to fail until H2–H6 are completed, but it should report no `FEJL: H1/...` lines. HTML rendering currently succeeds. Full visual PDF/DOCX QA remains pending. The school year and inclusion of existing cohorts are decided, but the `10.41` reference remains unresolved. Cybersecurity is already included in regulation 177/2025, not newly added by 182/2026.
+Run `python3 scripts/audit_content.py` for a read-only content/provenance check. The whole-project audit will continue to fail until H2–H6 are completed, but it should report no `FEJL: H1/...` lines. Full visual PDF/DOCX QA remains pending. The school year and inclusion of existing cohorts are decided, but the `10.41` reference remains unresolved. The cybersecurity specialisation is outside this LUP; subject 17509 remains in DTI and DTP.

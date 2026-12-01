@@ -2,6 +2,8 @@
 
 Dette er en modulær Quarto-prototype for AARHUS TECHs lokale undervisningsplan for data- og kommunikationsuddannelsen. Projektet indeholder 73 fagplaceringer fra H1 til H6.
 
+Arbejdsudgaven omfatter IT-supporter samt datatekniker med speciale i infrastruktur eller programmering. Cybersikkerhedsspecialet er udeladt, fordi undervisningen endnu ikke er gennemført lokalt. Fag 17509 Cybersecurity Operations bevares under infrastruktur og programmering.
+
 ## Indhold
 
 - samme overordnede kapitelstruktur og overskriftshierarki som LUP-skabelonen for personvognsmekaniker

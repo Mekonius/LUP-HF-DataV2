@@ -1,5 +1,7 @@
 # Datatekniker med speciale i cybersikkerhed
 
+**Arkiv – ikke del af den lokale undervisningsplan.** Denne fagfordeling er et planlægningsgrundlag. Skolen har endnu ikke gennemført undervisningen i specialet, og dokumentet beskriver derfor ikke lokal undervisning, evaluering eller bedømmelse. Det skal ikke udgives som LUP.
+
 ## Samlet forløbsoversigt
 
 | Faggruppe | Uger |

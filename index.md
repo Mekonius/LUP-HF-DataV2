@@ -22,6 +22,8 @@ Prototypen dækker fælles indhold og fagene for uddannelsesretningerne:
 - Datatekniker med speciale i infrastruktur
 - Datatekniker med speciale i programmering
 
+Specialet datatekniker med speciale i cybersikkerhed er ikke med i denne LUP. Skolen har endnu ikke gennemført undervisningen i specialet, så der foreligger ikke lokal undervisningspraksis at beskrive og godkende.
+
 Uddannelsen er en vekseluddannelse, hvor lærlingen skifter mellem skoleophold og oplæringsperioder. Den fulde LUP beskriver uddannelsens opbygning, undervisning, evaluering og bedømmelse samt de enkelte fag på hovedforløbene.
 
 ## Sådan bruges udgaven
