@@ -98,6 +98,3 @@ Der lægges vægt på, at lærlingen:
 - Lærlingen kan med støtte installere en grundlæggende deployment service og gennemføre en enkel udrulning.
 - Images, pakker eller task sequences fungerer på et minimalt acceptabelt niveau, men har væsentlige mangler.
 - Lærlingen kan udføre enkel test og dokumentere de mest nødvendige trin.
-
-
-:::

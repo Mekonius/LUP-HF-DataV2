@@ -55,6 +55,14 @@ Hvor de officielle prøvevilkår tillader det, kan underviseren før den endelig
 <!-- REDAKTION: Indsæt bedømmelsesgrundlaget. -->
 Følger det til en hver tid gældende prøvegrundlag.
 
+::: {.ai-indhold}
+**AI INDHOLD – REDAKTIONEL AFGRÆNSNING**
+
+Denne lokale beskrivelse er **ikke et officielt prøvegrundlag** og fastsætter ingen procentvægtning. Det gældende bedømmelsesgrundlag skal kontrolleres og indsættes ud fra de officielle prøvebestemmelser.
+
+**AI INDHOLD – SLUT**
+:::
+
 
 
 
@@ -72,9 +80,15 @@ Følger det til en hver tid gældende prøvegrundlag.
 
 
 
+::: {.ai-indhold}
+**AI INDHOLD – FORSLAG TIL KENDETEGN FOR KARAKTEREN 12**
+
 - Produkt, dokumentation og faglig forklaring udgør en overbevisende helhed, der opfylder de relevante krav med ingen eller få uvæsentlige mangler.
 - Lærlingen arbejder selvstændigt og systematisk og begrunder design, sikkerhed, test og teknologivalg på et højt fagligt niveau.
 - Eventuelle mindre fejl identificeres og vurderes kvalificeret af lærlingen.
+
+**AI INDHOLD – SLUT**
+:::
 
 
 
@@ -82,7 +96,8 @@ Følger det til en hver tid gældende prøvegrundlag.
 
 <!-- REDAKTION: Indsæt de fagspecifikke kendetegn for karakteren 02. -->
 
-:
+::: {.ai-indhold}
+**AI INDHOLD – FORSLAG TIL KENDETEGN FOR KARAKTEREN 02**
 
 - Produkt, dokumentation og faglig forklaring opfylder de mest grundlæggende relevante krav på et minimalt acceptabelt niveau.
 - Løsningen fungerer i et nødvendigt omfang, men kan have væsentlige tekniske, dokumentationsmæssige eller metodiske mangler.

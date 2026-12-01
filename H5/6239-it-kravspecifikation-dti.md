@@ -87,7 +87,8 @@ Der lægges vægt på, at lærlingen:
 
 <!-- REDAKTION: Indsæt eller kontrollér de fagspecifikke kendetegn for karakteren 12. -->
 
-:
+::: {.ai-indhold}
+**AI INDHOLD – FORSLAG TIL KENDETEGN FOR KARAKTEREN 12**
 
 - Kravspecifikationen er sammenhængende, præcis og anvendelig med ingen eller få uvæsentlige mangler.
 - Krav, prioritering, acceptkriterier og sporbarhed er fagligt begrundede og dækker relevante drifts- og sikkerhedsbehov.
