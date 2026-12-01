@@ -9,22 +9,16 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Formålet med undervisningen er, at lærlingen kan udvikle en moderne Single Page Application med komponenter, routing, services og asynkron kommunikation med en webservice. Der arbejdes med arkitektur, dataflow, fejlhåndtering, debugging og sikkerhed i klientdelen.
 
 Forløbet tager udgangspunkt i en samlet SPA-case. Der kan anvendes et udleveret API, så GUI-fagets mål kan bedømmes uafhængigt af status på lærlingens serversideprojekt.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Læringsmål og didaktisk opbygning
 
 <!-- KILDEGRUNDLAG: IU's undervisningsvejledning fordeler GUI-programmeringens målpind 11-17 til H3. Målpind 1 afventer placering og kildekontrol. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
 
 **Formelle læringsmål afventer kildekontrol.** Forslagene er lokale inspirationsmål og er ikke officielle mål i uddannelsesordningen.
 
@@ -40,8 +34,8 @@ Efter undervisningen forventes det, at lærlingen kan:
 
 Progressionen går fra SPA-arkitektur og projektstruktur over komponenter og services til routing og asynkron HTTP-kommunikation. Forløbet afsluttes med sikkerhed, fejlhåndtering, debugging og præsentation af den samlede klient.
 
-**AI INDHOLD – SLUT**
-:::
+
+Når faget indgår i det seks uger lange [H3-Scrum-projekt](03-indhold-i-undervisningen-generelt.md#h3-scrum), udvikler og afprøver lærlingen MVP'ens brugerflade og samspil med serverdelen. Ved genindkaldelse til dette fag kan lærlingen arbejde med en udleveret serverdel og fokusere på fagets egne mål.
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -58,8 +52,6 @@ Progressionen går fra SPA-arkitektur og projektstruktur over komponenter og ser
 
 <!-- REDAKTION: Kilden indeholder ikke et særskilt bedømmelsesgrundlag for denne fagplacering. Indsæt eller kontrollér grundlaget. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 | Bedømmelseselement | Vægt |
 |---|---:|
@@ -68,15 +60,11 @@ Progressionen går fra SPA-arkitektur og projektstruktur over komponenter og ser
 | Asynkron HTTP-kommunikation, sikkerhed og fejlhåndtering | 25 % |
 | Test, debugging, dokumentation og præsentation | 15 % |
 
-**AI INDHOLD – SLUT**
-:::
 
 ##### Bedømmelseskriterier
 
 <!-- KILDEBEVARELSE: Den tidligere tekst blandede databasekriterier ind i GUI-faget. Det synlige erstatningsforslag nedenfor skal fagligt godkendes. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Der lægges vægt på, at lærlingen:
 
@@ -87,8 +75,6 @@ Der lægges vægt på, at lærlingen:
 - anvender systematisk debugging og relevante testmetoder
 - dokumenterer dataflow, designvalg og kendte begrænsninger
 
-**AI INDHOLD – SLUT**
-:::
 
 ##### Væsentlige og uvæsentlige mangler
 
@@ -96,24 +82,15 @@ Der lægges vægt på, at lærlingen:
 
 <!-- REDAKTION: Indsæt eller kontrollér de fagspecifikke kendetegn for karakteren 12. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til fagspecifikke kendetegn for 12**
 
 - SPA-klienten er sammenhængende, veldesignet og fungerer stabilt med ingen eller få uvæsentlige mangler.
 - Lærlingen begrunder arkitektur, sikkerhed og dataflow præcist og anvender systematisk debugging.
 
-**AI INDHOLD – SLUT**
-:::
 
 {{< var karakter-02-standard >}}
 
 <!-- REDAKTION: Indsæt eller kontrollér de fagspecifikke kendetegn for karakteren 02. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til fagspecifikke kendetegn for 02**
 
 - Lærlingen kan med støtte udvikle en enkel SPA med komponenter, routing og grundlæggende HTTP-kommunikation.
 - Løsningen fungerer i minimalt acceptabel grad, men kan indeholde væsentlige mangler i struktur, sikkerhed, fejlhåndtering eller dokumentation.
-
-**AI INDHOLD – SLUT**
-:::

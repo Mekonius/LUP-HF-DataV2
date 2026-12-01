@@ -9,20 +9,14 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Formålet med undervisningen er, at lærlingen kan planlægge og udvikle et mere komplekst 3D-spil med multiplayerfunktionalitet og computerstyrede aktører. Der arbejdes med 3D-spilmekanik, netværksfunktioner, kunstig intelligens, flocking behaviour, test og optimering af brugeroplevelsen.
 
 Forløbet organiseres som en iterativ spilproduktion, hvor lærlingen dokumenterer arkitektur og designvalg og løbende afprøver spillets tekniske og oplevelsesmæssige kvalitet.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Læringsmål og didaktisk opbygning
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
 
 **Formelle læringsmål afventer kildekontrol.** Forslagene er lokale inspirationsmål og er ikke officielle mål i uddannelsesordningen.
 
@@ -40,8 +34,6 @@ Efter undervisningen forventes det, at lærlingen kan:
 
 Progressionen går fra spildesign og 3D-prototype over multiplayer og AI til flocking, integration og test. Forløbet afsluttes med optimering, dokumentation og præsentation af en samlet spiloplevelse.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -49,13 +41,9 @@ Progressionen går fra spildesign og 3D-prototype over multiplayer og AI til flo
 
 <!-- REDAKTION: Kilden indeholder ikke en særskilt feedbacktekst for denne fagplacering. Indsæt eller kontrollér den fagspecifikke feedback. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Underviseren giver feedback på spilplanen, 3D-implementeringen, multiplayerfunktionerne, AI og flocking, testresultater samt lærlingens prioritering af fejlrettelser og forbedringer.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Afsluttende bedømmelse (Standpunkts Karakter)
 
@@ -63,8 +51,6 @@ Underviseren giver feedback på spilplanen, 3D-implementeringen, multiplayerfunk
 
 <!-- REDAKTION: Kilden indeholder ikke et særskilt bedømmelsesgrundlag for denne fagplacering. Indsæt eller kontrollér grundlaget. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 | Bedømmelseselement | Vægt |
 |---|---:|
@@ -73,8 +59,6 @@ Underviseren giver feedback på spilplanen, 3D-implementeringen, multiplayerfunk
 | Kunstig intelligens og flocking behaviour | 30 % |
 | Test, dokumentation og præsentation | 15 % |
 
-**AI INDHOLD – SLUT**
-:::
 
 ##### Bedømmelseskriterier
 

@@ -9,20 +9,14 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
 
 Anden del har lokalt fokus på kryptografiske principper i serversideapplikationer. Lærlingen arbejder med at vælge og anvende hashing, symmetrisk og asymmetrisk kryptering samt med nøglehåndtering, sikker lagring, transport og dokumentation af sikkerhedsvalg i en eksisterende serversideløsning.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Læringsmål og didaktisk opbygning
 
 <!-- KILDEGRUNDLAG: IU-vejledningen angiver punkt 14-15 om kryptografi, men dens foreslåede placering overlapper H3. Den lokale H3/H5-opdeling skal derfor godkendes. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL LOKALE MÅL FOR 2 AF 2**
 
 Lærlingen kan:
 
@@ -35,8 +29,6 @@ Lærlingen kan:
 
 Forløbet tager udgangspunkt i serversideløsningen fra del 1. Først behandles formål og trusselsbillede, derefter teknikker og implementering, og til sidst test, dokumentation og begrundelse af valgene. Dette er en lokal opdeling og ikke en officiel fordeling af fagets mål.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Løbende evaluering og feedback i undervisningen
 

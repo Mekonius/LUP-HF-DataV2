@@ -5,24 +5,18 @@
 | Fagnummer | 20556 |
 | Hovedforløb | H3 |
 | Specialeretninger | DTP |
-| Afsluttende bedømmelse | Delkarakter |
+| Afsluttende bedømmelse | Standpunktskarakter |
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Formålet med undervisningen er, at lærlingen kan designe og begrunde en datamodel og en grundlæggende løsning til behandling af større og varierede datamængder. Der arbejdes med dataindsamling, lagring, datamodellering, batch- og streamingprocesser, dataflows, pipelines, analyse, visualisering, versionering og backup.
 
 Forløbet gennemføres som en case, hvor lærlingen udvikler og dokumenterer en sammenhængende dataløsning. Cloud kan anvendes, men er ikke et krav.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Læringsmål og didaktisk opbygning
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
 
 **Formelle læringsmål afventer kildekontrol.** Forslagene er lokale inspirationsmål og er ikke officielle mål i uddannelsesordningen.
 
@@ -40,8 +34,6 @@ Efter undervisningen forventes det, at lærlingen kan:
 
 Progressionen går fra krav og datakilder over modellering og platformvalg til dataflow, batch eller streaming og analyse. Forløbet afsluttes med visualisering, backupovervejelser, dokumentation og præsentation af en samlet løsning.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -53,14 +45,12 @@ Progressionen går fra krav og datakilder over modellering og platformvalg til d
   - Datamodellering og designvalg: Lærlingene opmuntres til at evaluere hinandens datamodellering og konceptuelle designvalg. Målet er at styrke evnen til at skabe effektive datamodeller og diskutere valg.
   - Databehandling og pipelines: Lærlingen modtager feedback på forståelse og anvendelse af dataflows, datapipelines samt batch- og streamingbehandling, herunder valg af arkitektur og implementering.
 
-#### Afsluttende bedømmelse (Delkarakter)
+#### Afsluttende bedømmelse (standpunktskarakter)
 
 ##### Bedømmelsesgrundlag
 
 <!-- REDAKTION: Kilden indeholder ikke et særskilt bedømmelsesgrundlag for denne fagplacering. Indsæt eller kontrollér grundlaget. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 | Bedømmelseselement | Vægt |
 |---|---:|
@@ -69,8 +59,6 @@ Progressionen går fra krav og datakilder over modellering og platformvalg til d
 | Dataflow, pipelines samt batch- eller streamingbehandling | 20 % |
 | Analyse, visualisering, dokumentation og backupstrategi | 20 % |
 
-**AI INDHOLD – SLUT**
-:::
 
 ##### Bedømmelseskriterier
 

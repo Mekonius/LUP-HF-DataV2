@@ -9,15 +9,11 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Formålet med første del er, at lærlingen kan undersøge tilbagevendende driftsproblemer og omsætte analysen til dokumenterede workarounds, kendte fejl og genbrugelig viden. Der arbejdes med sammenhængen mellem Service Desk, Incident Management, Problem Management og relevante problemløsningsteknikker.
 
 Forløbet gennemføres som en sammenhængende problemsag, der kan danne grundlag for Change Control, Release og Deployment i anden del på H4.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Læringsmål og didaktisk opbygning
 
@@ -37,15 +33,11 @@ De officielle læringsmål for det samlede fag er, at lærlingen kan:
 
 <!-- REDAKTION: Uddannelsesordningen opdeler ikke målene mellem H3 og H4. Den lokale fordeling mellem del 1 og del 2 skal derfor godkendes fagligt. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokal progression**
 
 Den lokale progression foreslås afgrænset til Service Desk, Incident Management, Problem Management og problemløsningsteknikker på H3. Lærlingen starter med at skelne incident fra problem, indsamler relevante data, anvender mindst to problemløsningsteknikker og dokumenterer årsag, workaround og kendt fejl. Resultatet afleveres som en problemsag og en vidensartikel, der kan anvendes i H4.
 
 Fordelingen er et lokalt forslag og ikke en officiel opdeling af fagets samlede mål.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -53,13 +45,9 @@ Fordelingen er et lokalt forslag og ikke en officiel opdeling af fagets samlede 
 
 <!-- REDAKTION: Kilden indeholder ikke en særskilt feedbacktekst for denne fagplacering. Indsæt eller kontrollér den fagspecifikke feedback. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Underviseren giver feedback på afgrænsning af incident og problem, kvaliteten af de indsamlede data, anvendelsen af problemløsningsteknikker samt dokumentationen af årsag, workaround, kendt fejl og vidensartikel.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Afsluttende bedømmelse (Afventer faglig kontrol)
 
@@ -67,8 +55,6 @@ Underviseren giver feedback på afgrænsning af incident og problem, kvaliteten 
 
 <!-- REDAKTION: Kilden indeholder ikke et særskilt bedømmelsesgrundlag for denne fagplacering. Indsæt eller kontrollér grundlaget. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 | Bedømmelseselement | Vægt |
 |---|---:|
@@ -79,15 +65,11 @@ Underviseren giver feedback på afgrænsning af incident og problem, kvaliteten 
 
 Bedømmelsesformen og delbedømmelsen af det samlede fag er fortsat uafklaret.
 
-**AI INDHOLD – SLUT**
-:::
 
 ##### Bedømmelseskriterier
 
 <!-- REDAKTION: Kilden indeholder ikke særskilte bedømmelseskriterier for denne fagplacering. Indsæt eller kontrollér kriterierne. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Der lægges vægt på, at lærlingen:
 
@@ -98,8 +80,6 @@ Der lægges vægt på, at lærlingen:
 - udarbejder en klar og afprøvbar vidensartikel
 - forklarer sammenhængen til Service Desk og den videre change-proces
 
-**AI INDHOLD – SLUT**
-:::
 
 ##### Væsentlige og uvæsentlige mangler
 
@@ -107,24 +87,15 @@ Der lægges vægt på, at lærlingen:
 
 <!-- REDAKTION: Indsæt eller kontrollér de fagspecifikke kendetegn for karakteren 12. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til fagspecifikke kendetegn for 12**
 
 - Problemsagen er systematisk analyseret og veldokumenteret med en præcis skelnen mellem incident og problem.
 - Problemløsningsteknikker, workaround og kendt fejl er fagligt velbegrundede og kan anvendes af andre med ingen eller få uvæsentlige mangler.
 
-**AI INDHOLD – SLUT**
-:::
 
 {{< var karakter-02-standard >}}
 
 <!-- REDAKTION: Indsæt eller kontrollér de fagspecifikke kendetegn for karakteren 02. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til fagspecifikke kendetegn for 02**
 
 - Lærlingen kan med støtte afgrænse en problemsag og anvende en grundlæggende problemløsningsteknik.
 - Dokumentationen af workaround, kendt fejl og viden er anvendelig i minimalt acceptabel grad, men kan indeholde væsentlige mangler.
-
-**AI INDHOLD – SLUT**
-:::

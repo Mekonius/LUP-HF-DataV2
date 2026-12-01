@@ -9,22 +9,16 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Formålet med undervisningen er, at lærlingen kan udvikle en serverside-webapplikation og et API, der udveksler data med en klient. Der arbejdes med arkitektur, framework, routing, validering, dataadgang, services, test, exception handling, brugeradministration, sikkerhed og deployment.
 
 Forløbet gennemføres som en afgrænset serverløsning, der kan anvendes af en browser, SPA eller mobil klient og dokumenteres med API-beskrivelse, test og driftsvejledning.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Læringsmål og didaktisk opbygning
 
 <!-- KILDEGRUNDLAG: Den lokale opdeling anvender målpind 2-13 på H3. IU-vejledningen viser et overlap med målpind 14-15 på H5, som fortsat skal kontrolleres. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
 
 **Formelle læringsmål afventer kildekontrol.** Forslagene er lokale inspirationsmål og er ikke officielle mål i uddannelsesordningen.
 
@@ -43,8 +37,8 @@ Efter undervisningen forventes det, at lærlingen kan:
 
 Progressionen går fra arkitektur og projektstruktur over routing, validering og dataadgang til services, test og exception handling. Forløbet afsluttes med sikkerhed, deployment, driftsovervejelser og dokumentation.
 
-**AI INDHOLD – SLUT**
-:::
+
+Når faget indgår i det seks uger lange [H3-Scrum-projekt](03-indhold-i-undervisningen-generelt.md#h3-scrum), udvikler lærlingen MVP'ens serverfunktioner og grænseflade til klient og data. Ved genindkaldelse til dette fag kan klient eller datagrundlag stilles til rådighed, så lærlingen kan arbejde med fagets egne mål uden hele gruppeprojektet.
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -63,8 +57,6 @@ Underviseren giver feedback på følgende:
 
 <!-- REDAKTION: Kilden indeholder ikke et særskilt bedømmelsesgrundlag for denne fagplacering. Indsæt eller kontrollér grundlaget. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 | Bedømmelseselement | Vægt |
 |---|---:|
@@ -73,8 +65,6 @@ Underviseren giver feedback på følgende:
 | Test, exception handling, sikkerhed og brugeradministration | 25 % |
 | Deployment og faglig præsentation | 10 % |
 
-**AI INDHOLD – SLUT**
-:::
 
 ##### Bedømmelseskriterier
 

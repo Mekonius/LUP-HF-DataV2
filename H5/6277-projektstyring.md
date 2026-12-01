@@ -9,18 +9,12 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
 
 Undervisningen har til formål at give lærlingen en praktisk og teoretisk forståelse af projektstyring på et niveau svarende til PRINCE2. Lærlingen arbejder med metodens roller, processer, ledelsesprodukter og styringsprincipper og anvender udvalgte dele i et konkret IT-projekt.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Læringsmål og didaktisk opbygning
 
-::: {.ai-indhold}
-**AI INDHOLD – INSPIRATION; FORMELLE LÆRINGSMÅL AFVENTER KILDEKONTROL**
 
 Lærlingen kan:
 
@@ -33,8 +27,6 @@ Lærlingen kan:
 
 Forløbet går fra metode, roller og begreber over planlægning og ledelsesprodukter til gennemførelse og evaluering af et mindre projekt. Målene er lokale inspirationsforslag og ikke officielle mål.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Løbende evaluering og feedback i undervisningen
 

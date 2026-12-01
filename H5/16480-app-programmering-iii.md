@@ -9,20 +9,14 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
 
 Undervisningen har til formål at gøre lærlingen i stand til selvstændigt at færdiggøre en mere avanceret app med ekstern datakommunikation. Der arbejdes med valg af platform og værktøj, web-API eller andre datakilder, integration med enhedens funktioner, parallelle opgaver, ressourceoptimering, sikkerhed, test og dokumentation.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Læringsmål og didaktisk opbygning
 
 <!-- KILDEGRUNDLAG: Forslaget er baseret på IU's undervisningsvejledning for fag 16480. Gældende uddannelsesordning skal fortsat kontrolleres. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – INSPIRATION; FORMELLE LÆRINGSMÅL AFVENTER KILDEKONTROL**
 
 Lærlingen kan:
 
@@ -38,8 +32,6 @@ Lærlingen kan:
 
 Forløbet samler App I–III i et selvstændigt projekt fra krav og teknologivalg over integration og optimering til sikkerhed, test, dokumentation og præsentation. Målene er lokale inspirationsforslag og ikke officielle mål.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Løbende evaluering og feedback i undervisningen
 

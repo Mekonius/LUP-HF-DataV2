@@ -9,20 +9,14 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Formålet med undervisningen er, at lærlingen kan planlægge, udvikle, afprøve og dokumentere et mindre digitalt spil. Der arbejdes med spilmekanik, prototyping, brugeroplevelse, game engine, datahåndtering og en iterativ udviklingsproces.
 
 Forløbet gennemføres som en praksisnær spilproduktion, hvor lærlingen omsætter et game-design-dokument til en fungerende prototype og forbedrer løsningen på baggrund af test og feedback.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Læringsmål og didaktisk opbygning
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
 
 **Formelle læringsmål afventer kildekontrol.** Forslagene er lokale inspirationsmål og er ikke officielle mål i uddannelsesordningen.
 
@@ -39,8 +33,6 @@ Efter undervisningen forventes det, at lærlingen kan:
 
 Progressionen går fra idé, krav og prototype over grundlæggende implementering i en game engine til datahåndtering, test og iteration. Forløbet afsluttes med dokumentation og præsentation af den færdige prototype.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -48,13 +40,9 @@ Progressionen går fra idé, krav og prototype over grundlæggende implementerin
 
 <!-- REDAKTION: Kilden indeholder ikke en særskilt feedbacktekst for denne fagplacering. Indsæt eller kontrollér den fagspecifikke feedback. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Underviseren giver feedback på game-design-dokumentet, prototypens spilmekanik, anvendelsen af game engine, datahåndtering, testresultater og lærlingens prioritering af næste iteration.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Afsluttende bedømmelse (Standpunkts karakter)
 
@@ -62,8 +50,6 @@ Underviseren giver feedback på game-design-dokumentet, prototypens spilmekanik,
 
 <!-- REDAKTION: Kilden indeholder ikke et særskilt bedømmelsesgrundlag for denne fagplacering. Indsæt eller kontrollér grundlaget. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 | Bedømmelseselement | Vægt |
 |---|---:|
@@ -72,8 +58,6 @@ Underviseren giver feedback på game-design-dokumentet, prototypens spilmekanik,
 | Teknisk implementering i game engine | 35 % |
 | Datahåndtering, dokumentation og præsentation | 15 % |
 
-**AI INDHOLD – SLUT**
-:::
 
 ##### Bedømmelseskriterier
 

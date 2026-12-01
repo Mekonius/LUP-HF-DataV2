@@ -9,20 +9,14 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
 
 Undervisningen har til formål at samle lærlingens kompetencer i systemudvikling, projektplanlægning, dokumentation og faglig præsentation. Lærlingen arbejder med en praksisnær case fra etablering og målformulering over tids- og ressourceplanlægning til udvikling, idriftsættelse, kvalitetssikring og evaluering af et avanceret IT-system.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Læringsmål og didaktisk opbygning
 
 <!-- KILDEGRUNDLAG: Forslaget er baseret på IU's undervisningsvejledning for fag 16879. Gældende uddannelsesordning skal fortsat kontrolleres. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – INSPIRATION; FORMELLE LÆRINGSMÅL AFVENTER KILDEKONTROL**
 
 Lærlingen kan:
 
@@ -37,8 +31,6 @@ Lærlingen kan:
 
 Forløbet gennemføres som et samlet projekt fra caseanalyse og metodevalg over planlægning og udvikling til test, rapportering og en afsluttende mini-præsentation. Målene er lokale inspirationsforslag og ikke officielle mål.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Løbende evaluering og feedback i undervisningen
 

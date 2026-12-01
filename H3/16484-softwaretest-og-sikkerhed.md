@@ -9,22 +9,16 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Formålet med undervisningen er, at lærlingen kan planlægge, automatisere og dokumentere test af software samt identificere og reducere almindelige sikkerhedsrisici i webbaserede løsninger. Der arbejdes med funktionelle og ikke-funktionelle tests, testautomatisering, performance, autentifikation, kryptering, kendte angreb og sikkerhedsværktøjer.
 
 Undervisningen knyttes til en konkret softwareløsning, så lærlingen opbygger en testplan, gennemfører tests og dokumenterer sikkerhedsmæssige fund og forbedringer.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Læringsmål og didaktisk opbygning
 
 <!-- KILDEGRUNDLAG: Forslaget er baseret på IU's undervisningsvejledning for fag 16484. Den gældende uddannelsesordning skal fortsat kontrolleres. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
 
 **Formelle læringsmål afventer kildekontrol.** Forslagene er lokale inspirationsmål og er ikke officielle mål i uddannelsesordningen.
 
@@ -43,8 +37,8 @@ Efter undervisningen forventes det, at lærlingen kan:
 
 Progressionen går fra krav, testplan og manuelle tests over automatisering og performance til autentifikation, kryptering og sårbarhedstest. Forløbet afsluttes med en samlet testrapport og dokumenterede sikkerhedsforbedringer.
 
-**AI INDHOLD – SLUT**
-:::
+
+Når faget indgår i det seks uger lange [H3-Scrum-projekt](03-indhold-i-undervisningen-generelt.md#h3-scrum), afprøver lærlingen MVP'en gennem planlagte tests og dokumenterer relevante sikkerhedsforbedringer. Ved genindkaldelse til dette fag kan test og sikkerhed gennemføres på en udleveret eller selvstændig, afgrænset løsning.
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -119,12 +113,7 @@ Følgende anvendes som bedømmelseskriterier:
 
 <!-- REDAKTION: Indsæt eller kontrollér de fagspecifikke kendetegn for karakteren 02. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til fagspecifikke kendetegn for 02**
 
 - Lærlingen kan med støtte udarbejde og gennemføre en enkel testplan.
 - Lærlingen kan i minimalt acceptabel grad anvende et testværktøj og identificere centrale sikkerhedsrisici.
 - Resultater og forbedringsforslag er tilstrækkeligt dokumenteret, men kan indeholde væsentlige mangler.
-
-**AI INDHOLD – SLUT**
-:::

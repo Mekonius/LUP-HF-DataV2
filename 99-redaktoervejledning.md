@@ -16,7 +16,7 @@ Indsæt derefter filen med en `include` under den relevante faggruppe i `05-laer
 
 ## AI-indhold og godkendelse
 
-Følg [arbejdsgangen for AI-indhold](redaktion/AI-arbejdsgang.md). Bevar de synlige `AI INDHOLD`- og slutmarkeringer ved redigering og eksport. Forslag til vægte og bedømmelse må først anvendes, når de er fagligt godkendt. Menneskelig godkendelse og tekstens AI-oprindelse registreres hver for sig.
+Følg [arbejdsgangen for AI-indhold](redaktion/AI-arbejdsgang.md). Bevar de synlige `AI INDHOLD`- og slutmarkeringer for nye forslag, der stadig afventer gennemgang. H3 og H5 er gennemgået af brugeren, og deres tidligere markeringer findes i Git-historikken. Forslag til vægte og bedømmelse må først anvendes, når de er fagligt godkendt. Menneskelig godkendelse og tekstens AI-oprindelse registreres hver for sig.
 
 Forslag til ændret fagopdeling findes separat i [FORSLAG-fagopdeling.md](redaktion/FORSLAG-fagopdeling.md); de flytter ikke fag i den gældende arbejdsudgave.
 

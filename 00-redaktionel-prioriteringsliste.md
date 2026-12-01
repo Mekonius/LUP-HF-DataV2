@@ -9,10 +9,12 @@ Status: 22. september 2026. Alle 73 fagplaceringer er gennemgået strukturelt. D
 ## Aftalte rammer
 
 - LUP'en skal bruges fra 2026/27 og frem, også for eksisterende hold.
+- Cybersikkerhedsspecialet er ikke med i LUP'en, fordi undervisningen endnu ikke er gennemført lokalt. Fag 17509 bevares under DTI og DTP.
+- Big Data-fagene 20556 på H3 og 20555 på H4 er selvstændige fag med hver sin standpunktskarakter.
 - Den oplyste ordningshenvisning er `10.41`; præcis officiel kilde og holdtilknytning afventer kontrol.
 - H1–H6, fagplaceringer og eksisterende opdelinger bevares af hensyn til planlægning og vagtplaner.
 - Når et fag findes på flere valgbare niveauer, anvendes det næsthøjeste tilgængelige niveau. Det svarer eksempelvis til niveau 3 ved valget 2/3/4.
-- AI må foreslå manglende bedømmelsesindhold og procentfordeling. Alle forslag skal have synlig **AI INDHOLD**-markering og faglig godkendelse før anvendelse.
+- AI må foreslå manglende bedømmelsesindhold og procentfordeling. Nye forslag, der endnu afventer gennemgang, skal have synlig **AI INDHOLD**-markering og faglig godkendelse før anvendelse. H3- og H5-markeringer er fjernet efter brugerens gennemgang; oprindelsen er bevaret i Git-historikken.
 - Der foreligger ikke lokale prøveoplæg til de to H6-projekter. Der er derfor alene skrevet prøveforberedende projektudkast uden nye officielle prøvekrav eller prøvevægte.
 
 ## Status i tal
@@ -38,7 +40,6 @@ AI-markeringerne er afgrænset til de nye forslag, der udfylder mangler, og nye 
 ## Prioritet 1 – ordningsgrundlag og prøver
 
 - [ ] Identificér den præcise officielle kilde til `10.41` og registrér, hvilken ordning hvert eksisterende og nyt hold følger.
-- [x] Verificér, at cybersikkerhed allerede indgår i bekendtgørelse nr. 177/2025 og fortsat indgår i nr. 182/2026. Links og overgangsforbehold er indsat i kapitlet Referencer og links.
 - [x] Migrér de forældede fag- og prøvenumre fra 2022-kilden til STILs gældende 2026-identifikatorer. Placeringer og lokale opdelinger er bevaret.
 - [ ] Kontrollér fortsat formelle mål og bedømmelsesformer mod den relevante version af uddannelsesordningen. Ved valgbare niveauer anvendes fremover det næsthøjeste tilgængelige niveau efter brugerens beslutning.
 - [ ] Indsæt verificerede formelle mål i de resterende 8 H1-fag. De officielle 2026-mål er indsat for 22248, 16856 på niveau 3, 16858 på niveau 3 og 16864; de lokale AI-forslag erstatter ikke officielle målpinde i de øvrige fag.

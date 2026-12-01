@@ -2,7 +2,7 @@
 
 ## Skolefag og fagoversigt
 
-Data- og kommunikationsuddannelsen gennemføres som en vekseluddannelse med skiftevis undervisning på skole og oplæring i en virksomhed. Prototypen omfatter retningerne IT-supporter, datatekniker med speciale i infrastruktur og datatekniker med speciale i programmering.
+Data- og kommunikationsuddannelsen gennemføres som en vekseluddannelse med skiftevis undervisning på skole og oplæring i en virksomhed. Prototypen omfatter retningerne IT-supporter, datatekniker med speciale i infrastruktur og datatekniker med speciale i programmering. Specialet cybersikkerhed indgår ikke, da undervisningen i specialet endnu ikke er gennemført på skolen. Fag 17509 Cybersecurity Operations bevares som enkeltfag i infrastruktur og programmering.
 
 Fagnumrene i tabellen linker til de konkrete fagbeskrivelser i kapitel 5.
 
@@ -48,7 +48,7 @@ Placeringerne og de eksisterende opdelinger er fastholdt af hensyn til skolens p
 | H3 | [16870](05-laeringsmaal-og-bedoemmelse.md#h3-16870-serverautomatisering-ii) | Serverautomatisering II | DTI | Standpunktskarakter |
 | H3 | [17509](05-laeringsmaal-og-bedoemmelse.md#h3-17509-cypersecurity-operations) | Cybersecurity Operations | DTI | Afventer faglig kontrol |
 | H3 | [20551](05-laeringsmaal-og-bedoemmelse.md#h3-20551-netvaerksteknologi-i) | Netværksteknologi I | DTI | Standpunktskarakter |
-| H3 | [20556](05-laeringsmaal-og-bedoemmelse.md#h3-20556-big-data-modeller-og-datamodellering) | Big data modeller og datamodellering | DTP | Delkarakter |
+| H3 | [20556](05-laeringsmaal-og-bedoemmelse.md#h3-20556-big-data-modeller-og-datamodellering) | Big data modeller og datamodellering | DTP | Standpunktskarakter |
 | H3 | [20737](05-laeringsmaal-og-bedoemmelse.md#h3-16863-praktisk-fejlfinding-its) | Praktisk fejlfinding | ITS | Standpunktskarakter |
 | H3 | [20737](05-laeringsmaal-og-bedoemmelse.md#h3-16863-praktisk-fejlfinding-dti) | Praktisk fejlfinding | DTI | Standpunktskarakter |
 | H3 | [22252](05-laeringsmaal-og-bedoemmelse.md#h3-22252-it-service-management-ii-1-af-2) | IT Service Management II (1 af 2) | DTI | Afventer faglig kontrol |
@@ -85,6 +85,8 @@ Placeringerne og de eksisterende opdelinger er fastholdt af hensyn til skolens p
 | H6 | [16878](05-laeringsmaal-og-bedoemmelse.md#h6-16878-udvikling-dti-dtp) | Udvikling (DTI, DTP) | DTI og DTP | Standpunktskarakter |
 
 Oversigten omfatter alle fagplaceringer i den 77-siders LUP-udskrift. Gentagne fagnumre står særskilt, når de optræder på forskellige hovedforløb eller specialeretninger.
+
+Big Data-fagene 20556 på H3 og 20555 på H4 er to selvstændige fag. Hvert fag afsluttes med sin egen standpunktskarakter.
 
 ## Opdelte fag
 

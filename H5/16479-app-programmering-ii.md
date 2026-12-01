@@ -9,20 +9,14 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
 
 Undervisningen har til formål at udbygge lærlingens appkompetencer med cross-platform-udvikling, mere komplekse brugerflader, lokale data, sensorer, touch, asynkrone kald og løst koblet arkitektur. Der arbejdes videre på en praksisnær app, som testes på relevante platforme.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Læringsmål og didaktisk opbygning
 
 <!-- KILDEGRUNDLAG: Forslaget er baseret på IU's undervisningsvejledning for fag 16479. Gældende uddannelsesordning skal fortsat kontrolleres. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – INSPIRATION; FORMELLE LÆRINGSMÅL AFVENTER KILDEKONTROL**
 
 Lærlingen kan:
 
@@ -39,8 +33,6 @@ Lærlingen kan:
 
 Forløbet bygger videre på App I og går fra cross-platform-struktur og data over sensorer og interaktion til arkitektur, asynkron kommunikation, sikkerhed og brugertest. Målene er lokale inspirationsforslag og ikke officielle mål.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Løbende evaluering og feedback i undervisningen
 

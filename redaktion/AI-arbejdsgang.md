@@ -50,6 +50,14 @@ En godkendelse kan registreres umiddelbart efter blokken som `Fagligt godkendt a
 - Nye vægte gælder kun det pågældende foreslåede bedømmelsesgrundlag. De må ikke læses som nye bestågrænser eller som en automatisk beregning af en officiel karakter.
 - H6 har ikke et dokumenteret prøvegrundlag i projektet. AI-udkast dér beskriver mulige lokale projektaktiviteter, ikke officielle svendeprøvekrav.
 
+## Gennemgang af H3 og H5 – 1. december 2026
+
+Brugeren har oplyst at have gennemgået fagfilerne på H3 og H5 og bedt om, at de synlige AI-markeringer fjernes. Der er fjernet markeringer omkring 56 tekstblokke på H3 og 28 på H5; fagteksten er bevaret. De tidligere markeringer findes i Git-revision `937afed` og i ændringshistorikken. Fjernelsen ændrer ikke tekstens oprindelse og dokumenterer ikke i sig selv kontrol mod den relevante uddannelsesordning. Nye AI-forslag efter denne gennemgang skal fortsat markeres efter arbejdsgangen ovenfor.
+
+Det særskilte H3-Scrum-udkast fra Git-revision `3a1ba3a` er efterfølgende samlet med denne gennemgåede version. Den fælles beskrivelse og henvisningerne i fem H3-fag er indsat uden tidligere AI-markeringer, så de ikke genindføres ved en senere sammenfletning.
+
+H6-beskrivelserne for DTI og DTP er harmoniseret efter brugerens beslutning om samme generelle projektkrav med specialespecifikke eksempler. De officielle prøvebestemmelser er fortsat markeret til kildekontrol.
+
 ## Eksisterende tekst
 
 Eksisterende formål, didaktik og bedømmelsestekst bevares uden brede, efterfølgende AI-markeringer. Det ændrer ikke teksten og er ikke en påstand om, at alle tidligere formuleringer er menneskeskrevne. Markeringerne bruges til at udpege de nye forslag til mangler, ikke til at klassificere hele LUP'ens historik.

@@ -17,9 +17,3 @@
 LUP'en er planlagt anvendt fra 2026/27 og frem, også til eksisterende hold. Det flytter ikke i sig selv en lærling til en ny uddannelsesordning. Startdato, eventuel overgang og den relevante ordningsversion skal registreres for det enkelte hold. Overgang efter 2026-bekendtgørelsen skal følge § 9, herunder skolens overgangsordning og aftale med en eventuel oplæringsvirksomhed. [Bekendtgørelse nr. 182/2026, § 9](https://www.retsinformation.dk/eli/lta/2026/182).
 
 **Afventer kildekontrol:** Skolens oplyste henvisning `10.41` er endnu ikke knyttet til en entydig officiel bekendtgørelse eller uddannelsesordning. Fagnumre og formelle mål normaliseres ikke på baggrund af denne henvisning alene.
-
-## Cybersikkerhed
-
-Specialet **datatekniker med speciale i cybersikkerhed** er omfattet af den fælles bekendtgørelse om data- og kommunikationsuddannelsen: det fremgår allerede af [nr. 177/2025, § 1, stk. 4](https://www.retsinformation.dk/eli/lta/2025/177), og af [nr. 182/2026, § 1, stk. 3](https://www.retsinformation.dk/eli/lta/2026/182). Den relevante version afhænger af lærlingens start og eventuelle overgang; specialet blev ikke først tilføjet i 2026.
-
-Denne arbejdsudgaves fagoversigt omfatter fortsat ITS, DTI og DTP. De eksisterende placeringer af **17509 Cybersecurity Operations** på H3 (DTI) og H5 (DTP) er enkeltfag i denne oversigt og udgør ikke en fuld LUP for specialet cybersikkerhed.

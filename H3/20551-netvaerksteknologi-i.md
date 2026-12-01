@@ -9,22 +9,16 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Formålet med undervisningen er, at lærlingen kan beskrive, konfigurere, optimere og sikre routing i et enterprise-netværk. Der arbejdes med IPv4 og IPv6, RIP, EIGRP, OSPF, path control, redistribution, BGP samt sikker administration af routere.
 
 Undervisningen gennemføres med konfigurationsøvelser, dokumentation og systematisk fejlsøgning på fysisk eller virtuelt netværksudstyr og afsluttes med en samlet enterprise-case.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Læringsmål og didaktisk opbygning
 
 <!-- KILDEGRUNDLAG: Forslaget følger emnefordelingen for Netværksteknologi I i IU's undervisningsvejledning. Lokalt fagnummer og gældende uddannelsesordning skal fortsat kontrolleres. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
 
 **Formelle læringsmål afventer kildekontrol.** Forslagene er lokale inspirationsmål og er ikke officielle mål i uddannelsesordningen.
 
@@ -43,8 +37,6 @@ Efter undervisningen forventes det, at lærlingen kan:
 
 Progressionen går fra enterprise-arkitektur og sammenligning af protokoller over intern routing og optimering til path control, redistribution og BGP. Forløbet afsluttes med sikker administration, systematisk fejlsøgning og dokumentation af en samlet case.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Løbende evaluering og feedback i undervisningen
 

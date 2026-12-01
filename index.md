@@ -10,7 +10,7 @@ Den oplyste ordningshenvisning **10.41** skal knyttes til en præcis officiel ki
 
 ## AI-indhold og faglig godkendelse
 
-**AI INDHOLD** markerer de nye forslag, der udfylder mangler i fagene: eksempelvis læringsmål, feedback, bedømmelsesgrundlag, kriterier, karakterkendetegn og procentfordeling. Nye erstatningsforslag til fejlbehæftet kildetekst er også markeret. Hver blok har en synlig slutmarkering og skal fagligt godkendes før anvendelse.
+**AI INDHOLD** markerer forslag, der fortsat afventer gennemgang: eksempelvis læringsmål, feedback, bedømmelsesgrundlag, kriterier, karakterkendetegn og procentfordeling. Hver markeret blok har en synlig slutmarkering. Tidligere markeringer og redaktionelle beslutninger kan følges i projektets revisionshistorik.
 
 Eksisterende beskrivelser står uden generelle AI-markeringer. Markeringerne hjælper redaktøren med at finde de nye forslag; de er ikke en fuldstændig forfatterhistorik eller en godkendelse af den øvrige tekst. Se [arbejdsgangen for AI-indhold](redaktion/AI-arbejdsgang.md).
 
@@ -21,6 +21,8 @@ Prototypen dækker fælles indhold og fagene for uddannelsesretningerne:
 - IT-supporter
 - Datatekniker med speciale i infrastruktur
 - Datatekniker med speciale i programmering
+
+Specialet datatekniker med speciale i cybersikkerhed er ikke med i denne LUP. Skolen har endnu ikke gennemført undervisningen i specialet, så der foreligger ikke lokal undervisningspraksis at beskrive og godkende.
 
 Uddannelsen er en vekseluddannelse, hvor lærlingen skifter mellem skoleophold og oplæringsperioder. Den fulde LUP beskriver uddannelsens opbygning, undervisning, evaluering og bedømmelse samt de enkelte fag på hovedforløbene.
 

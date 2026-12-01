@@ -9,20 +9,14 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
 
 Undervisningen har til formål at give lærlingen et grundlag for at udvikle en enkel app til en mobil platform. Der arbejdes med projektstruktur, appens livscyklus, brugerflader, events, navigation mellem visninger, dialoger, dokumentation og brugertest.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Læringsmål og didaktisk opbygning
 
 <!-- KILDEGRUNDLAG: Forslaget er baseret på IU's undervisningsvejledning for fag 16478. Gældende uddannelsesordning skal fortsat kontrolleres. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – INSPIRATION; FORMELLE LÆRINGSMÅL AFVENTER KILDEKONTROL**
 
 Lærlingen kan:
 
@@ -39,8 +33,6 @@ Lærlingen kan:
 
 Forløbet går fra projektstruktur og livscyklus over brugerflade og events til navigation, dataoverførsel, dokumentation og brugertest. Faget kan indgå som første del af et fortløbende App I–III-projekt. Målene er lokale inspirationsforslag og ikke officielle mål.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Løbende evaluering og feedback i undervisningen
 

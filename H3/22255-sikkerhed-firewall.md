@@ -9,15 +9,11 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Formålet med undervisningen er, at lærlingen kan analysere et netværks sikkerhedsbehov og installere, konfigurere, teste og dokumentere en sammenhængende firewall-løsning. Der arbejdes med firewalltyper, DMZ, Remote Access og Site-to-Site VPN, MFA, IDS/IPS, Next Generation Firewall samt relevante standarder og forordninger.
 
 Undervisningen gennemføres som en praksisnær sikkerhedscase, hvor lærlingen etablerer løsningen, tester trafik og adgang og dokumenterer arkitektur, regler, logs og risici.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Læringsmål og didaktisk opbygning
 
@@ -32,22 +28,16 @@ De officielle læringsmål for faget er, at lærlingen kan:
 - installere, konfigurere, vedligeholde og anvende en Next Generation Firewall
 - analysere sikkerhedsproblemer i et netværk og søge information om relevante standarder og forordninger, eksempelvis NIST
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokal progression**
 
 Progressionen går fra firewallprincipper og sikkerhedsbehov over installation, zoner og DMZ til regelbaseret trafikstyring. Herefter arbejdes der med VPN og MFA samt IDS/IPS og Next Generation Firewall. Forløbet afsluttes med test, loganalyse, risikovurdering og dokumentation med inddragelse af relevante standarder.
 
 Forslaget erstatter ikke de officielle mål og skal fagligt godkendes, fordi denne lokale placering tidligere byggede på indhold fra fag 6245.
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Løbende evaluering og feedback i undervisningen
 
 {{< var feedback-standard >}}
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Underviseren giver feedback på:
 
@@ -57,15 +47,11 @@ Underviseren giver feedback på:
 - dokumentation, logning og analyse af netværkssikkerhed
 - lærlingens næste skridt mod læringsmålene
 
-**AI INDHOLD – SLUT**
-:::
 
 #### Afsluttende bedømmelse (standpunktskarakter)
 
 ##### Bedømmelsesgrundlag
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Følgende foreslås som grundlag for den afsluttende karakter:
 
@@ -77,13 +63,9 @@ Følgende foreslås som grundlag for den afsluttende karakter:
 
 Præsentationen omfatter arkitektur, teknologivalg og sikkerhedsmæssige overvejelser. Portfolioen dokumenterer firewall, DMZ, VPN, MFA, IDS/IPS og relevante logs. I caseopgaven installerer, konfigurerer, tester og analyserer lærlingen den samlede firewall-løsning.
 
-**AI INDHOLD – SLUT**
-:::
 
 ##### Bedømmelseskriterier
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 Der lægges vægt på, at lærlingen:
 
@@ -94,15 +76,11 @@ Der lægges vægt på, at lærlingen:
 - kan teste og dokumentere løsningen systematisk
 - anvender relevante faglige termer i præsentation og dokumentation
 
-**AI INDHOLD – SLUT**
-:::
 
 ##### Væsentlige og uvæsentlige mangler
 
 {{< var karakter-12-standard >}}
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 - Lærlingens håndværksmæssige færdigheder lever fuldt ud op til forventet kvalitet. Enkeltstående uvæsentlige håndværksmæssige mangler accepteres
 
@@ -111,13 +89,9 @@ Der lægges vægt på, at lærlingen:
 - Lærlingen kan installere og konfigurere en firewall-løsning med DMZ og VPN.
 - Lærlingen kan anvende relevante sikkerhedsfunktioner, logge hændelser og dokumentere løsningen.
 
-**AI INDHOLD – SLUT**
-:::
 
 {{< var karakter-02-standard >}}
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
 
 - Lærlingens håndværksmæssige færdigheder lever i minimal grad op til forventet kvalitet.
 
@@ -125,6 +99,3 @@ Der lægges vægt på, at lærlingen:
 
 - Lærlingen kan i minimal acceptabel grad konfigurere en firewall-løsning og relevante sikkerhedsfunktioner.
 - Lærlingen kan i minimal acceptabel grad logge hændelser og dokumentere løsningen.
-
-**AI INDHOLD – SLUT**
-:::
