@@ -5,7 +5,7 @@
 | Fagnummer | 20556 |
 | Hovedforløb | H3 |
 | Specialeretninger | DTP |
-| Afsluttende bedømmelse | Delkarakter |
+| Afsluttende bedømmelse | Standpunktskarakter |
 
 #### Konkretisering af formål og indhold i undervisningen
 
@@ -53,7 +53,7 @@ Progressionen går fra krav og datakilder over modellering og platformvalg til d
   - Datamodellering og designvalg: Lærlingene opmuntres til at evaluere hinandens datamodellering og konceptuelle designvalg. Målet er at styrke evnen til at skabe effektive datamodeller og diskutere valg.
   - Databehandling og pipelines: Lærlingen modtager feedback på forståelse og anvendelse af dataflows, datapipelines samt batch- og streamingbehandling, herunder valg af arkitektur og implementering.
 
-#### Afsluttende bedømmelse (Delkarakter)
+#### Afsluttende bedømmelse (standpunktskarakter)
 
 ##### Bedømmelsesgrundlag
 

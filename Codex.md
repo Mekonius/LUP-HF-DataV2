@@ -20,6 +20,7 @@ Do not change the reference files. Do not invent formal learning objectives, off
 
 - The local teaching plan covers IT-supporter and the infrastructure and programming specialisations. Do not write or publish a local teaching plan for the cybersecurity specialisation: the school has not yet run that teaching, so there is no local practice to document. Its separate subject allocation is retained only in `arkiv/cybersikkerhed-fagfordeling.md` as planning material, outside the Quarto book.
 - Keep subject 17509 Cybersecurity Operations in its existing DTI and DTP placements. It is an individual subject in those specialisations, not a local teaching plan for the cybersecurity specialisation.
+- Treat Big Data subjects 20556 (H3) and 20555 (H4) as separate subjects, each with its own standpunktskarakter, according to the user's 1 December 2026 decision. Do not describe 20556 as a delkarakter for 20555.
 
 ## Earlier user decisions — 11 September 2026
 

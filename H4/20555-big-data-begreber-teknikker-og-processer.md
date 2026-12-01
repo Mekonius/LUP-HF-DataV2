@@ -5,7 +5,7 @@
 | Fagnummer | 20555 |
 | Hovedforløb | H4 |
 | Specialeretninger | DTP |
-| Afsluttende bedømmelse | standpunktskarakter |
+| Afsluttende bedømmelse | Standpunktskarakter |
 
 #### Konkretisering af formål og indhold i undervisningen
 

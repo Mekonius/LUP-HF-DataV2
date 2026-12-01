@@ -10,6 +10,7 @@ Status: 22. september 2026. Alle 73 fagplaceringer er gennemgået strukturelt. D
 
 - LUP'en skal bruges fra 2026/27 og frem, også for eksisterende hold.
 - Cybersikkerhedsspecialet er ikke med i LUP'en, fordi undervisningen endnu ikke er gennemført lokalt. Fag 17509 bevares under DTI og DTP.
+- Big Data-fagene 20556 på H3 og 20555 på H4 er selvstændige fag med hver sin standpunktskarakter.
 - Den oplyste ordningshenvisning er `10.41`; præcis officiel kilde og holdtilknytning afventer kontrol.
 - H1–H6, fagplaceringer og eksisterende opdelinger bevares af hensyn til planlægning og vagtplaner.
 - Når et fag findes på flere valgbare niveauer, anvendes det næsthøjeste tilgængelige niveau. Det svarer eksempelvis til niveau 3 ved valget 2/3/4.

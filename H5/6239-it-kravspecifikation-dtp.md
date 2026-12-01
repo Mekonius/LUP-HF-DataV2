@@ -48,7 +48,7 @@ Forløbet går fra interessent- og problemanalyse over modeller, formulering og 
 ::: {.ai-indhold}
 **AI INDHOLD – FORSLAG TIL FAGLIG GODKENDELSE**
 
-Underviseren giver feedback på interessent- og problemanalysen, kravsprog og entydighed, brugerbehov, prioritering, sikkerheds- og kvalitetskrav, acceptkriterier, sporbarhed og præsentation.
+Underviseren giver feedback på, hvordan lærlingen har afdækket brugernes og kundens behov og omsat dem til tydelige, prioriterede krav. Feedbacken omfatter også kravsprog og entydighed, sikkerheds- og kvalitetskrav, acceptkriterier, sporbarhed og præsentation.
 
 **AI INDHOLD – SLUT**
 :::

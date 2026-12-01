@@ -43,7 +43,7 @@ Forløbet går fra interessent- og behovsanalyse over formulering og prioriterin
 
 
 
-Underviseren giver feedback på interessentanalysen, kravsprog og entydighed, prioritering, krav til drift og sikkerhed, acceptkriterier, sporbarhed og præsentation af kravspecifikationen.
+Underviseren giver feedback på, hvordan lærlingen har afdækket brugernes og kundens behov og omsat dem til tydelige, prioriterede krav. Feedbacken omfatter også kravsprog og entydighed, krav til drift og sikkerhed, acceptkriterier, sporbarhed og præsentation af kravspecifikationen.
 
 
 
