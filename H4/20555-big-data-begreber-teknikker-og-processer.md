@@ -4,106 +4,70 @@
 |---|---|
 | Fagnummer | 20555 |
 | Hovedforløb | H4 |
+| Varighed på H4 | 1 uge |
 | Specialeretninger | DTP |
-| Afsluttende bedømmelse | standpunktskarakter |
+| Afsluttende bedømmelse | Standpunktskarakter |
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
-
-Undervisningen har til formål at give lærlingen kompetencer til at designe og implementere en dataflowbaseret løsning, der kan håndtere forskellige datatyper og filformater. Der arbejdes med dataindsamling, transport, pipelines, behandling, software- og cloudvalg, sikkerhed, anonymisering, governance, dataejerskab og dokumentation.
-
-**AI INDHOLD – SLUT**
-:::
+I fagets projekt følger lærlingen data fra drift til analyse og undersøger, hvor pålidelige dataene er, hvordan de beskyttes, og hvem der har ansvaret for at vedligeholde dem. Til det formål bygger lærlingen en mindre pipeline, der henter og behandler data fra flere kilder. Lærlingen bruger resultatet til at besvare et fagligt spørgsmål og forklarer, hvordan fejl og mangler i dataene påvirker svaret.
 
 #### Læringsmål og didaktisk opbygning
 
-::: {.ai-indhold}
-**AI INDHOLD – INSPIRATION; FORMELLE LÆRINGSMÅL AFVENTER KILDEKONTROL**
+<!-- Kilde: Uddannelsesordning 1205 Data v10 2026, programmeringsarket C126, rutineret niveau, mål 1–11. Lokal fagfordeling, række 32. -->
 
-Lærlingen kan:
+Efter undervisningen forventes det, at lærlingen kan
 
-- analysere et databehov og designe en sammenhængende big data-løsning,
-- forklare betydningen af relevante datatyper, filformater og datakvalitet,
-- vælge protokoller og transportteknologier ud fra krav til data og løsning,
-- beskrive og implementere dataflows og datapipelines deklarativt,
-- koble pipelinekonfiguration og dokumentation til versionsstyring,
-- vælge relevant software, lagring og eventuelle cloudtjenester,
-- implementere passende sikkerhed, kryptering eller anonymisering ved dataoverførsel,
-- forklare data governance, dataejerskab og relevante håndteringsstrategier,
-- teste, dokumentere og præsentere den samlede løsning.
+- beskrive, hvad der kendetegner Big Data, og forklare, hvordan en pipeline gør data fra driften klar til analyse
+- skelne mellem strukturerede, semistrukturerede og ustrukturerede data og arbejde med forskellige filformater
+- beskrive muligheder for at overføre data mellem systemer og forklare, hvordan en pipeline kan beskrives deklarativt og versionsstyres
+- sammenligne software og cloudtjenester til indsamling, lagring, behandling og analyse af data
+- beskrive, hvordan data kan beskyttes ved overførsel, hvad anonymisering betyder, og hvornår og i hvilket omfang GDPR og databeskyttelsesloven gælder for dataene
+- forklare, hvordan en organisation kan fordele ansvar for datakvalitet og fælles definitioner, fx gennem styring af stamdata (Master Data Management) eller dataejerskab i de enkelte fagområder
+- opbygge en mindre løsning, der opsamler data i forskellige filformater, behandler dem og præsenterer resultatet, og tage højde for relevante sikkerhedsproblemer i løsningen.
 
-Forløbet går fra datakilder, typer og formater over transport og pipelines til behandling, sikkerhed, governance, drift og samlet evaluering. Målene er lokale inspirationsforslag og ikke officielle mål.
-
-**AI INDHOLD – SLUT**
-:::
+Korte faglige oplæg og praktiske øvelser forbereder lærlingen på fagets projekt. Her undersøger lærlingen, hvordan valg af datakilder og behandling påvirker kvaliteten af resultatet.
 
 #### Løbende evaluering og feedback i undervisningen
 
 {{< var feedback-standard >}}
 
-- Formativ feedback
+Underviseren giver feedback på
 
-  - Design og implementering: Lærlingene designer og evaluerer hinandens big data-løsninger med fokus på opsamling, behandling, præsentation og sikkerhedsforanstaltninger.
-  - Sikkerhed og anonymisering: Lærlingene diskuterer og evaluerer kryptering, anonymisering og data governance i forbindelse med dataoverførsel og relevante regler.
+- hvordan lærlingen følger data fra kilde til resultat og kontrollerer, om datakilderne kan sammenholdes
+- hvordan lærlingen håndterer og dokumenterer fejl eller usikkerhed i data
+- lærlingens forklaring af valg om dataoverførsel, platform, sikkerhed og dataansvar.
 
 #### Afsluttende bedømmelse (standpunktskarakter)
 
 ##### Bedømmelsesgrundlag
 
-<!-- REDAKTION: Kilden indeholder ikke et særskilt bedømmelsesgrundlag for denne fagplacering. Indsæt eller kontrollér grundlaget. -->
+Standpunktskarakteren bygger på en individuel helhedsvurdering.
 
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL FAGLIG GODKENDELSE**
-
-| Bedømmelseselement | Vægtning |
+| Element | Vægt |
 |---|---:|
-| Analyse og design af dataløsningen | 20 % |
-| Implementering af dataopsamling, transport og behandling | 30 % |
-| Dataflows, pipelines, formater og teknologivalg | 20 % |
-| Sikkerhed, anonymisering og governance | 15 % |
-| Test, dokumentation og præsentation | 15 % |
-
-**AI INDHOLD – SLUT**
-:::
+| Løbende observationer og faglige samtaler om lærlingens praktiske arbejde med data og kvalitetskontrol | 30 % |
+| Individuel aflevering af egen dataløsning med pipeline, resultat og dokumentation af datakilder og behandling | 35 % |
+| Individuel demonstration af projektet og faglig samtale om datakvalitet, sikkerhed og dataansvar | 35 % |
 
 ##### Bedømmelseskriterier
 
-- Design og opbygning
+Der lægges vægt på, at lærlingen
 
-  - Lærlingen kan designe og implementere en funktionel big data-løsning, som håndterer forskellige datatyper og filformater og inddrager sikkerhed.
-
-- Datatyper og filformater
-
-  - Lærlingen kan forklare, hvordan datatyper og filformater påvirker opsamling, behandling og præsentation.
-
-- Protokoller og transportteknologier
-
-  - Lærlingen kan vælge en relevant teknologi ud fra opgavens krav.
-
-- Deklarativ beskrivelse af datapipelines
-
-  - Lærlingen kan beskrive og styre datapipelines deklarativt og integrere konfigurationen med versionsstyring.
-
-- Sikkerhed og anonymisering
-
-  - Lærlingen forstår krav ved dataoverførsel og kan implementere relevante sikkerheds- og anonymiseringstiltag.
-
-- Software og cloudløsninger
-
-  - Lærlingen kan vælge og anvende passende software og cloudløsninger ud fra opgavekrav og datatyper.
-
-- Data governance og håndteringsstrategier
-
-  - Lærlingen kan beskrive og implementere data governance og håndtere dataejerforhold.
+- forklarer, hvad der kendetegner kilderne og deres filformater, og hvordan data fra driften gøres klar til analyse
+- opbygger en fungerende dataløsning, følger data fra kilde til resultat og forklarer, hvad de fundne kvalitetsproblemer betyder for resultatet
+- forklarer valgmuligheder for transport og behandling samt sammenhængen mellem en deklarativ pipelinebeskrivelse og versionsstyring
+- sammenholder lokale løsninger og cloudtjenester med opgavens behov og forklarer, hvem der har ansvar for data og fælles definitioner
+- tager højde for sikkerheden i sin løsning og forklarer betydningen af adgang, beskyttelse under overførsel og anonymisering samt reglernes anvendelse på dataene.
 
 ##### Væsentlige og uvæsentlige mangler
 
 {{< var karakter-12-standard >}}
 
-- Lærlingen demonstrerer en omfattende forståelse af Big Data koncepter og teknologier. Deres løsning er solidt designet, sikkerhedsmæssigt forsvarlig og fuldt funktionsdygtig, med kun uvæsentlige mangler, som de selv kan identificere og rette.
+- Lærlingen viser en dataløsning, som kan køres igen, og følger selvstændigt et resultat tilbage til dets kilder. Lærlingen forklarer præcist, hvordan datakvalitet, behandling og sikkerhedsvalg påvirker anvendelsen.
+- En mindre upræcis fagbetegnelse kan være uvæsentlig, når forklaringen og databehandlingen er korrekte.
 
 {{< var karakter-02-standard >}}
 
-- Lærlingen opfylder minimalt kravene, men deres løsning har væsentlige mangler i enten design, sikkerhed eller funktionalitet. De formår dog at levere en løsning, som kan udføre de grundlæggende opgaver med tilstrækkelig kvalitet.
+- Lærlingen viser en mindre løsning, der opsamler, behandler og præsenterer data, og kan i hovedtræk forklare datakilderne, en relevant kontrol og et sikkerhedshensyn.
+- Der kan være væsentlige mangler i sammenligningen af teknologier eller i forklaringen af, hvordan dataansvaret kan organiseres.

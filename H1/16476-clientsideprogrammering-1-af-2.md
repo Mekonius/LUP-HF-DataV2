@@ -9,31 +9,21 @@
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
-
-Formålet med undervisningen er, at lærlingen opnår grundlæggende færdigheder i udvikling af interaktive brugergrænseflader til web. Lærlingen arbejder med samspillet mellem HTML, CSS og JavaScript og får erfaring med at udvikle, afprøve og dokumentere mindre clientside-løsninger.
+Formålet med undervisningen er, at lærlingen opnår grundlæggende færdigheder i udvikling af interaktive brugergrænseflader til webudvikling. 
+Lærlingen arbejder med samspillet mellem HTML, CSS og JavaScript og får erfaring med at udvikle, afprøve og dokumentere mindre clientside-løsninger.
 
 - **Struktur og præsentation**
   - Lærlingen arbejder med semantisk HTML og CSS til opbygning og præsentation af brugergrænseflader.
 
 - **Interaktivitet med JavaScript**
-  - Lærlingen anvender grundlæggende JavaScript, hændelser og DOM-manipulation til at skabe interaktive funktioner.
+  - Lærlingen anvender grundlæggende JavaScript, events og DOM-manipulation til at skabe interaktive funktioner.
 
 - **Kodekvalitet og samarbejde**
   - Lærlingen arbejder med læsbar kode, fælles kodestandarder, dokumentation og versionsstyring i samarbejde med andre.
 
 Undervisningen tager udgangspunkt i praksisnære opgaver, hvor lærlingen løbende udvikler mindre funktioner og samler dem i en clientside-applikation.
 
-**AI INDHOLD – SLUT**
-:::
-
 #### Læringsmål og didaktisk opbygning
-
-<!-- REDAKTION: De officielle læringsmål skal fortsat kontrolleres mod den gældende uddannelsesordning. -->
-
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
 
 **Formelle læringsmål afventer kildekontrol.**
 
@@ -41,7 +31,7 @@ Forslagene nedenfor er lokale læringsmål til undervisningens planlægning og e
 
 Efter undervisningen forventes det, at lærlingen kan:
 
-- opbygge en mindre webside med semantisk HTML
+- opbygge en mindre webside med HTML, CSS og JAvaScript
 - anvende CSS til layout og grundlæggende visuel præsentation
 - anvende variabler, betingelser, løkker og funktioner i JavaScript
 - registrere og behandle brugerhandlinger ved hjælp af events
@@ -69,8 +59,7 @@ Den didaktiske opbygning kan gennemføres således:
 5. **Dokumentation og præsentation**
    - Lærlingen dokumenterer kode og arbejdsproces og præsenterer den færdige løsning.
 
-**AI INDHOLD – SLUT**
-:::
+Underviser afdækker lærlingens forkundskaber inden for clientsideprogrammering med henblik på differentiering og evt. særlige behov med henblik på inkluderende undervisning. Hver dag begynder med en fælles gennemgang af de planlagte aktiviteter med henblik på at skabe en tydelig struktur for undervisningen. Undervisningsformerne inkluderer fælles gennemgang af teori og code-along, løsning af individuelle programmeringsopgaver og projektarbejde i mindre teams. Underviser er i løbende dialog med den enkelte lærling og justerer opgaverne efter dennes niveau.
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -78,7 +67,7 @@ Den didaktiske opbygning kan gennemføres således:
 
 Underviseren giver feedback på følgende:
 
-- Formativ feedback i gruppearbejdet, hvor eleverne opmuntres til at sammenligne og evaluere hinandens anvendelse af programmeringsprincipper.
+- Formativ feedback i gruppearbejdet, hvor lærlingene opmuntres til at sammenligne og evaluere hinandens anvendelse af programmeringsprincipper.
 
 - Målet er at styrke deres evne til at give og modtage konstruktiv feedback, så de kan identificere styrker og svagheder i deres kollegers kodning. Bruge denne indsigt til at forbedre eget arbejde og udvikle deres færdigheder inden for programmering som en samlet gruppe.
 
@@ -135,9 +124,9 @@ Følgende anvendes som bedømmelseskriterier
 
 {{< var karakter-12-standard >}}
 
-- Elevens/lærlingens praktiske færdigheder lever fuldt ud op til gældende kompetencemæssige standard. Enkeltstående uvæsentlige kompetencemæssige mangler accepteres, hvis eleven selv kan påpege fejlene
+- lærlingens/lærlingens praktiske færdigheder lever fuldt ud op til gældende kompetencemæssige standard. Enkeltstående uvæsentlige kompetencemæssige mangler accepteres, hvis lærlingen selv kan påpege fejlene
 
-- Eleven/lærlingen kan demonstrere udtømmende forståelse for modulets dybde og bredde samt kommunikere på et fagligt højt niveau
+- lærlingen/lærlingen kan demonstrere udtømmende forståelse for modulets dybde og bredde samt kommunikere på et fagligt højt niveau
 
 {{< var karakter-02-standard >}}
 

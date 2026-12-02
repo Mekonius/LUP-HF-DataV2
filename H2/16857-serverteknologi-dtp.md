@@ -1,107 +1,83 @@
-### 16857 Serverteknologi {#h2-16857-serverteknologi-dtp}
+### 16857 Serverteknologi (programmering) {#h2-16857-serverteknologi-dtp}
 
 | Felt | Oplysning |
 |---|---|
 | Fagnummer | 16857 |
 | Hovedforløb | H2 |
+| Varighed på H2 | 1,5 uger |
 | Specialeretninger | DTP |
-| Niveau | 3 |
-| Afsluttende bedømmelse | standpunktskarakter |
+| Afsluttende bedømmelse | Standpunktskarakter |
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
-
-Formålet med undervisningen er, at lærlingen kan planlægge, installere, konfigurere og dokumentere en samlet serverløsning. Lærlingen arbejder med netværkstjenester, fjernadgang, VPN, netværkssikkerhed, storage, rettigheder, administration, backup, overvågning, opdatering og systematisk fejlsøgning.
-
-DTP-placeringen kobler serverdrift til udviklingsmiljøer og applikationers behov, så lærlingen kan forklare og dokumentere de infrastrukturelle forudsætninger for en stabil og sikker løsning.
-
-**AI INDHOLD – SLUT**
-:::
+Lærlingene arbejder i mindre grupper om at planlægge, installere og konfigurere et fælles servermiljø. Hver lærling afvikler sin egen applikation i miljøet. Lærlingene afprøver og dokumenterer tjenesterne.
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- KILDE: STILs uddannelsesordning for uddannelse 1205, ikrafttrædelsesdato 01-08-2026, niveau 3. -->
+<!-- KILDE: Uddannelsesordning 1205 Data v10, gældende fra 01-08-2026, fælles hovedforløbsark, fag 16857 niveau 2, målpind 1–11. Lokal fagfordeling 2026, fanen Fagfordeling, AO14 = R. -->
 
-De officielle læringsmål for niveau 3 er, at lærlingen kan:
+Lærlingene sætter et fælles servermiljø op til deres applikationer. De følger forbindelsen fra klient til server, afprøver adgangen og bruger serverens værktøjer til at finde og rette driftsfejl.
 
-- designe, planlægge, installere, konfigurere og dokumentere en samlet avanceret serverløsning på baggrund af en caseopgave
-- installere og konfigurere et serversystem og anvende netværksservices og funktioner, herunder DHCP, DNS, firewall og routing
-- delegere zoner mellem flere DNS-servere
-- konfigurere serveroperativsystemet til fjernadgang og VPN
-- konfigurere netværkssikkerhed ved hjælp af blandt andet PKI, IPSec og Radius
-- arbejde med storage management, herunder disk quota og distribuerede filsystemer
-- konfigurere og administrere printning
-- administrere brugernes tilladelser i filsystemet
-- anvende operativsystemets værktøjer til administration, backup, overvågning, optimering og automatisk opdatering
-- foretage fejlsøgning og fejlretning på servere og services
-- redegøre for centrale begreber vedrørende cloudbaseret serverdrift
-- beskrive relevante sikkerhedsregler og standarder for IT-sikkerhed ved løsning af serveropgaver
+Efter undervisningen forventes det, at lærlingen har nået følgende mål.
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokal progression**
+**Netværkstjenester og sikker adgang**
 
-Progressionen går fra installation og grundlæggende netværkstjenester over brugere, rettigheder og storage til fjernadgang, VPN og sikkerhed. Herefter arbejdes der med administration, backup, overvågning og opdatering. Forløbet afsluttes med en samlet case, hvor serverløsningen understøtter en applikation, og hvor lærlingen dokumenterer og fejlretter løsningen.
+- Lærlingen kan installere og konfigurere et serversystem og bruge DHCP, DNS, firewall og routing i servermiljøet.
+- Lærlingen kan delegere en DNS-zone til en anden navneserver og kontrollere, at navneopslag i zonen virker.
+- Lærlingen kan konfigurere fjernadgang og VPN og bruge systemets sikkerhedsfunktioner til at beskytte netværksadgangen, fx PKI, IPsec eller RADIUS.
+- Lærlingen kan beskrive de sikkerhedsregler og standarder for it-sikkerhed, der er relevante for serveropgaven.
 
-**AI INDHOLD – SLUT**
-:::
+**Lager, filrettigheder og print**
+
+- Lærlingen kan administrere serverens lagerplads og styre brugernes rettigheder i filsystemet.
+- Lærlingen kan konfigurere udskrivning og styre rækkefølgen af printjob ved hjælp af printkø og prioritering.
+
+**Drift og fejlfinding**
+
+- Lærlingen kan bruge operativsystemets indbyggede værktøjer til at administrere og overvåge serveren, tage backup, optimere driften og konfigurere automatiske opdateringer.
+- Lærlingen kan finde og rette fejl på serveren og kontrollere, at de berørte tjenester fungerer igen.
+- Lærlingen kan forklare centrale begreber inden for cloudbaseret serverdrift.
 
 #### Løbende evaluering og feedback i undervisningen
 
 {{< var feedback-standard >}}
 
-Underviseren giver feedback på følgende:
+I den løbende dialog med den enkelte lærling giver underviseren feedback på
 
-- Løbende dialog omkring konkret brug af opsætning af MS Serverteknologiske-principper
-
-- Formativ feedback omkring konkret brug af MS Serverteknologiske -principper
-
-- Understøtter processen omkring Gruppearbejde
-
-- Formativ dialog omkring hvad eleven skal arbejde med for at nå undervisningsmålet
+- opsætning og afprøvning af serverens tjenester
+- hvordan lærlingen undersøger driftsfejl og kontrollerer sine rettelser
+- lærlingens begrundelse for valg om drift og sikkerhed.
 
 #### Afsluttende bedømmelse (standpunktskarakter)
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Gruppen afleverer én fælles serverløsning. Hver lærling får en individuel standpunktskarakter ud fra sit aktuelle niveau i forhold til fagets mål.
 
-| Bedømmelseselement | Vægt |
+| Element | Vægt |
 |---|---:|
-| Skriftlig aflevering | 40 % |
-| Forståelse for termer og begreber | 10 % |
-| Test | 40 % |
-| Løbende observationer | 10 % |
+| Den enkelte lærlings praktiske arbejde, vurderet gennem observationer og løbende faglige samtaler | 40 % |
+| Gruppens fælles serverløsning med kort teknisk dokumentation | 30 % |
+| Individuel fremlæggelse med demonstration af gruppens løsning og faglig samtale | 30 % |
 
 ##### Bedømmelseskriterier
 
-Følgende anvendes som bedømmelseskriterier
+Der lægges vægt på, at lærlingen
 
-- Kan i praksis opfylde fagets målpinde
-
-- Kan fejlfinde på MS Server Struktur
-
-- Anvende de tekniske termer og sprog
-
-- Demonstrere praktiske kompetencer
-
-- Relevant informationssøgning
+- får serverens netværkstjenester til at fungere sammen og kan vise, at DNS-delegering, fjernadgang og VPN virker
+- konfigurerer netværkssikkerhed og filrettigheder og begrunder sine valg ud fra relevante sikkerhedsregler og standarder
+- konfigurerer lagerplads efter opgavens behov og styrer udskrivning med printkø og prioritering
+- bruger operativsystemets værktøjer til vedligeholdelse, backup og overvågning og kontrollerer virkningen af sine fejlrettelser
+- forklarer centrale begreber om cloudbaseret serverdrift med relevante fagtermer.
 
 ##### Væsentlige og uvæsentlige mangler
 
 {{< var karakter-12-standard >}}
 
-- Lærlingen kan anvende korrekte faglige termer til dokumentation og kommunikation. Enkelte forkerte eller upræcise termer accepteres
-
-- Lærlingen kan udføre praktisk arbejde i form af konfiguration på MS-Server og MS-klient med uvæsentlige mangler
-
-- Lærlingen kan planlægge, udføre og systematisk fejlrette i arbejdsprocessen
+- Lærlingen kan selvstændigt konfigurere og afprøve en sammenhængende serverløsning, begrunde sikkerhedsvalgene og fejlfinde systematisk.
+- En mindre upræcis betegnelse i dokumentationen kan være uvæsentlig, når opsætning og forklaring er fagligt korrekte.
 
 {{< var karakter-02-standard >}}
 
-- Lærlingen anvender i ringe grad faglige termer til dokumentation og kommunikation
-
-- Lærlingen kan udføre praktisk arbejde i form af konfiguration på MS-Server og MS-klient på et fagligt minimalt accepteret niveau
-
-- Lærlingen kan med minimalt accepteret niveau planlægge, udføre og systematisk fejlrette i arbejdsprocessen
+- Lærlingen kan konfigurere centrale tjenester, håndtere brugerrettigheder og rette en enkel driftsfejl.
+- Der kan være væsentlige mangler i fejlsøgningens systematik eller i forklaringen af sammenhængen mellem tjenesterne.

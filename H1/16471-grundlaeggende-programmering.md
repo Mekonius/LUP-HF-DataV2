@@ -36,7 +36,7 @@ Efter undervisningen forventes det, at lærlingen kan:
 
 Den didaktiske progression går fra introduktion til diagrammering og versionsstyring, variabler og datatyper over operatorer, branching, loops og funktioner til et mindre teamprojekt. Forløbet afsluttes med test, fejlfinding, dokumentation og præsentation af løsningen.
 
-Underviser afdækker elevens forkundskaber inden for programmering med henblik på differentiering og evt. særlige behov med henblik på inkluderende undervisning. Hver dag begynder med en fælles gennemgang af de planlagte aktiviteter med henblik på at skabe en tydelig struktur for undervisningen. Undervisningsformerne inkluderer fælles gennemgang af teori og code-along, løsning af individuelle programmeringsopgaver og projektarbejde i mindre teams. Underviser er i løbende dialog med den enkelte elev og justerer opgaverne efter dennes niveau.
+Underviser afdækker lærlingens forkundskaber inden for programmering med henblik på differentiering og evt. særlige behov med henblik på inkluderende undervisning. Hver dag begynder med en fælles gennemgang af de planlagte aktiviteter med henblik på at skabe en tydelig struktur for undervisningen. Undervisningsformerne inkluderer fælles gennemgang af teori og code-along, løsning af individuelle programmeringsopgaver og projektarbejde i mindre teams. Underviser er i løbende dialog med den enkelte lærling og justerer opgaverne efter dennes niveau.
 
 #### Løbende evaluering og feedback i undervisningen
 

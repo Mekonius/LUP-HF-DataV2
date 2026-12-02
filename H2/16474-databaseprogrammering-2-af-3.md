@@ -1,130 +1,70 @@
-### 16474 Databaseprogrammering (2 af 3) {#h2-16474-databaseprogrammering-2-af-3}
+### 16474 Databaseprogrammering (del 2 af 3) {#h2-16474-databaseprogrammering-2-af-3}
 
 | Felt | Oplysning |
 |---|---|
 | Fagnummer | 16474 |
 | Hovedforløb | H2 |
+| Varighed på H2 | 1 uge |
 | Specialeretninger | DTP |
-| Afsluttende bedømmelse | delkarakter |
+| Afsluttende bedømmelse | Delkarakter |
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til faglig godkendelse**
-
-Formålet med undervisningen er, at lærlingen videreudvikler sit grundlæggende databasearbejde til avanceret databasedesign. Lærlingen arbejder med konsistens, referenceintegritet, rettighedsstyring, stored procedures, triggers, sikkerhed, indeksering, normalisering og måling af performance.
-
-Forløbet gennemføres som en sammenhængende case, hvor lærlingen designer, optimerer, dokumenterer og implementerer en større relationel database. Databasen skal kunne danne grundlag for et efterfølgende brugerinterface.
-
-**AI INDHOLD – SLUT**
-:::
+Lærlingene arbejder i mindre grupper om at designe, programmere og optimere en fælles relationel database. Hver lærling forbinder sin egen backend til databasen. Gruppen dokumenterer løsningen.
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- KILDEGRUNDLAG: IU's undervisningsvejledning fordeler databaseprogrammeringens målpind 10-17 til H2. Den gældende uddannelsesordning skal fortsat kontrolleres. -->
+<!-- KILDEGRUNDLAG: Uddannelsesordning 1205 Data v10 2026, arket for programmeringsspecialet, fag 16474, niveau 3, C52/C53. De lokale mål dækker målpind 10–17. Normalisering (17) bygger videre på del 1. Indeks og målinger (15–16) behandles samlet. Lokal fordeling jf. IU's undervisningsvejledning og skolens Fagfordeling, række 26, DTP. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – forslag til lokale læringsmål (inspiration)**
+I del 1 arbejdede lærlingene med at normalisere en mindre database. I del 2 normaliserer de projektets fælles database og undersøger, hvordan valget af indeks påvirker forespørgslernes ydeevne.
 
-**Formelle læringsmål afventer kildekontrol.** Forslagene er lokale inspirationsmål og er ikke officielle mål i uddannelsesordningen.
+Efter undervisningen i del 2 forventes det, at lærlingen kan
 
-Efter undervisningen forventes det, at lærlingen kan:
-
-- anvende avancerede SQL-kommandoer med parametre, kontrolstrukturer og rettighedsstyring
-- forklare og anvende konsistenskrav, referenceintegritet, relationer og constraints
-- oprette, redigere og slette stored procedures til administration og databehandling
-- oprette og administrere triggers, som understøtter databasens konsistens
-- træffe relevante forholdsregler mod SQL-injektion
-- oprette og administrere indeks med henblik på performance
-- gennemføre og dokumentere performance-målinger på en større database
-- normalisere en database og begrunde de valgte normalformer
-
-Den didaktiske progression går fra analyse af et eksisterende design over konsistens og avanceret SQL til automatisering med stored procedures og triggers. Forløbet afsluttes med sikkerhed, indeksering, normalisering, performance-måling og dokumentation af en samlet case.
-
-**AI INDHOLD – SLUT**
-:::
+- normalisere en relationel database og forklare, hvordan opdelingen i tabeller mindsker risikoen for dobbeltregistrering og fejl ved opdatering
+- forklare, hvorfor databasen har brug for constraints, og hvordan fremmednøgler sikrer referenceintegritet mellem tabeller
+- bruge parametre og kontrolstrukturer i SQL og oprette, ændre og slette stored procedures til administration og databehandling
+- oprette og vedligeholde triggers, der håndhæver databasens regler, når data ændres
+- styre adgangen til data med SQL-rettigheder og anvende en egnet metode til at forebygge SQL Injection
+- oprette og justere indeks og dokumentere deres virkning ved at måle ydeevnen på en stor database.
 
 #### Løbende evaluering og feedback i undervisningen
 
 {{< var feedback-standard >}}
 
-Underviseren giver feedback på følgende:
+I den løbende dialog med den enkelte lærling giver underviseren feedback på
 
-- Formativ feedback i gruppearbejdet, hvor eleverne opmuntres til at sammenligne og evaluere hinandens anvendelse af design patterns.
-
-- Målet er at styrke deres evne til at give og modtage konstruktiv feedback, så de kan identificere styrker og svagheder i deres kollegers kodning. Bruge denne indsigt til at forbedre eget arbejde og udvikle deres færdigheder inden for programmering som en samlet gruppe.
+- hvordan databasens design og integritetsregler sikrer sammenhængen mellem data
+- SQL-koden og de valg, lærlingen træffer om adgang og ydeevne.
 
 #### Afsluttende bedømmelse (delkarakter)
 
 ##### Bedømmelsesgrundlag
 
-Følgende ligger som grundlag for den afsluttende karakter
+Gruppen afleverer én fælles database. Hver lærling får en individuel delkarakter ud fra sit aktuelle niveau i forhold til målene for del 2. Også ved den afsluttende fremlæggelse kan lærlingen vise, hvilke mål der nu er nået.
 
-| Bedømmelseselement | Vægt |
+| Element | Vægt |
 |---|---:|
-| Evnen til at indgå i et hold, så andre også kan benytte den fælles database | 30 % |
-| Evnen til at skabe overblik over databasen via diagrammer | 20 % |
-| Forståelse for brug af databasetermer | 35 % |
-| Databasesikkerhed | 15 % |
-
-Uddybning af bedømmelseselementerne:
-
-- **Evnen til at indgå i et hold, så andre også kan benytte den fælles database**
-
-  - Lærlingen bedømmes ud fra deres samarbejdsevner og evne til at arbejde sammen med andre. Dette inkluderer at gøre brug af design patterns der er relevante i forhold til Databaseprogrammering.
-
-  - Lærlingens evne til at deltage i et team og arbejde med fælles kodestandarder vurderes. Dette inkluderer at skrive kode, der er let at forstå og vedligeholde for andre i gruppen.
-
-- **Evnen til at skabe overblik over databasen via diagrammer**
-
-  - Lærlingen skal demonstrere deres evne til at planlægge og strukturere deres database ved hjælp af et ER-diagram.
-
-- **Forståelse for brug af databasetermer**
-
-  - Lærlingen kan oprette en code-first-database ved hjælp af migrations og dertilhørende services.
-
-  - Lærlingen kan gøre brug af ORM.
-
-  - Eleven har kendskab til databasesikkerhed, og hvordan databasen designes efter de nuværende standarder.
-
-- **Databasesikkerhed**
-
-  - Lærlingen har en bred viden om potentielle sikkerhedsrisici i forbindelse med databaser og kan implementere relevante sikkerhedsforanstaltninger såsom kryptering af data og sikker adgangskontrol for at beskytte databasen mod uautoriseret adgang og potentielle angreb, herunder SQL-injektion.
+| Den enkelte lærlings praktiske arbejde, vurderet gennem observationer og løbende faglige samtaler | 40 % |
+| Gruppens fælles databaseløsning med SQL-kode og kort teknisk dokumentation | 30 % |
+| Individuel fremlæggelse med demonstration af gruppens løsning og faglig samtale | 30 % |
 
 ##### Bedømmelseskriterier
 
-Følgende anvendes som bedømmelseskriterier
+Der lægges vægt på, at lærlingen
 
-- Samarbejdsevner og Teamarbejde:
-
-- Lærlingen vurderes ud fra deres evne til at samarbejde og arbejde effektivt i et team, især med fokus på brugen af relevante designmønstre inden for databaseprogrammering. Der lægges vægt på lærlingens evne til at arbejde med fælles kodestandarder og producere kode, der er let at forstå og vedligeholde for andre i gruppen.
-
-- Databaseplanlægning og Diagrammer:
-
-- Lærlingen skal demonstrere deres evne til at skabe struktur og overblik over en database ved hjælp af ER-diagrammer. Der lægges vægt på lærlingens evne til at planlægge og designe en database, der er logisk og velstruktureret.
-
-- Forståelse af Databasetermer:
-
-- Lærlingen bedømmes ud fra deres viden om og evne til at anvende databasetermer. Dette inkluderer oprettelse af et ORM (Object-Relational Mapping), hvor lærlingen demonstrerer forståelse for, hvordan man mapper objekter til databasetabeller og omvendt, samt bruger relevante databasetermer korrekt.
-
-- Database sikkerhed:
-
-- Lærlingen har en bred viden om potentielle sikkerhedsrisici i forbindelse med databaser og kan implementere relevante sikkerhedsforanstaltninger såsom kryptering af data og sikker adgangskontrol for at beskytte databasen mod uautoriseret adgang og potentielle angreb, herunder SQL Injektion.
+- begrunder opdelingen i tabeller og forklarer, hvordan nøgler og constraints holder data konsistente
+- bruger parametre og kontrolstrukturer i SQL og viser, hvordan stored procedures og triggers løser opgaver i databasen
+- styrer brugernes adgang til data, beskytter løsningen mod SQL Injection og begrunder sit metodevalg
+- bruger målinger til at vurdere, hvilken virkning et indeks har på forespørgslerne, og begrunder sit valg.
 
 ##### Væsentlige og uvæsentlige mangler
 
 {{< var karakter-12-standard >}}
 
-- Elevens/lærlingens praktiske færdigheder lever fuldt ud op til gældende kompetencemæssige standard. Enkeltstående uvæsentlige kompetencemæssige mangler accepteres, hvis eleven selv kan påpege fejlene
-
-- Eleven/lærlingen kan demonstrere udtømmende forståelse for modulets dybde og bredde samt kommunikere på et fagligt højt niveau
-
-- Eleven/lærlingen kan selvstændigt og struktureret planlægge, udføre og systematisk fejlrette i arbejdsprocessen
+- Lærlingen kan begrunde databasens design, forklare samspillet mellem integritetsregler og SQL-kode og underbygge optimeringen med målinger.
+- En mindre upræcis fagbetegnelse kan være uvæsentlig, når den faglige forklaring er korrekt.
 
 {{< var karakter-02-standard >}}
 
-- Elevens praktiske færdigheder lever minimalt op til gældende kompetencemæssige standard. Væsentlige minimale kompetencemæssige mangler accepteres.
-
-- Eleven kan demonstrere minimal forståelse for modulets dybde og bredde samt kommunikere på et fagligt minimalt niveau
-
-- Eleven kan med minimalt accepteret niveau planlægge, udføre og systematisk fejlrette i arbejdsprocessen
+- Lærlingen kan forklare centrale valg i en fungerende database, anvende grundlæggende integritetsregler og sikre adgangen til data.
+- Der kan være væsentlige mangler i begrundelsen for normaliseringen eller i tolkningen af målingerne.

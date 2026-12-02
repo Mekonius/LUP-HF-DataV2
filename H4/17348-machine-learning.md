@@ -4,100 +4,61 @@
 |---|---|
 | Fagnummer | 17348 |
 | Hovedforløb | H4 |
+| Varighed på H4 | 2 uger (1,5 uge på EUV2) |
 | Specialeretninger | DTP |
-| Afsluttende bedømmelse | Delkarakter |
+| Afsluttende bedømmelse | Standpunktskarakter |
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
-
-Undervisningen har til formål at give lærlingen en praktisk forståelse af, hvordan data anvendes til at træne, teste og evaluere en maskinlæringsmodel. Der arbejdes med problemformulering, dataindsamling, datakvalitet, featurevalg, klassifikation, regression, trænings- og testdata, relevante målepunkter, frameworks og dokumentation af modellens begrænsninger.
-
-**AI INDHOLD – SLUT**
-:::
+Lærlingen bruger maskinlæring til at løse praktiske opgaver og vurderer, hvor godt en model virker på nye data.
 
 #### Læringsmål og didaktisk opbygning
 
-::: {.ai-indhold}
-**AI INDHOLD – INSPIRATION; FORMELLE LÆRINGSMÅL AFVENTER KILDEKONTROL**
+<!-- Kilde: Uddannelsesordning 1205 Data v10 2026, programmeringsarket C124, fag 17348, rutineret niveau, mål 1–7. Lokal placering og EUV2-afkortning: Fagfordeling AT42 og AT51. -->
 
-Lærlingen kan:
+Efter undervisningen forventes det, at lærlingen kan
 
-- forklare grundlæggende principper for superviseret og ikke-superviseret læring,
-- omsætte en praksisnær problemstilling til en maskinlæringsopgave,
-- indsamle, undersøge og forberede data til træning og test,
-- håndtere manglende værdier og vælge relevante features,
-- vælge og anvende en relevant klassifikations- eller regressionsmodel,
-- træne, teste og sammenligne modeller ved hjælp af relevante målepunkter,
-- anvende et maskinlæringsframework til implementering og evaluering,
-- dokumentere datagrundlag, metode, resultater, fejlkilder og begrænsninger.
+- forklare, hvordan en model lærer af data, og hvilke opgaver forskellige maskinlæringsmetoder egner sig til
+- indsamle og forberede data til en praktisk opgave
+- bruge et maskinlæringsframework til at løse opgaver med klassifikation og regression
+- træne en model og teste den på data, som den ikke er trænet på
+- bruge testresultaterne til at forklare modellens styrker og begrænsninger.
 
-Forløbet går fra problem og dataforståelse over forberedelse og baseline til modeltræning, test, forbedring og præsentation. Målene er lokale inspirationsforslag og ikke officielle mål.
-
-**AI INDHOLD – SLUT**
-:::
+Undervisningen veksler mellem faglige oplæg, demonstrationer og individuelle småopgaver. Lærlingen kan desuden fordybe sig i et frivilligt projekt.
 
 #### Løbende evaluering og feedback i undervisningen
 
 {{< var feedback-standard >}}
 
-- Formativ feedback
+Underviseren giver feedback på lærlingens valg af data og metode og på, hvordan lærlingen fortolker modellens resultater. Lærlingen bruger feedbacken til at forbedre sin løsning eller præcisere sin faglige forklaring.
 
-  - Anvendelse af maskinlæring i gruppearbejdet: Lærlingene samarbejder om praktiske opgaver, udveksler idéer og evaluerer valg af metode, dataforberedelse samt træning og test af modeller.
-  - Dataforberedelse og modellering: Lærlingene diskuterer og evaluerer dataindsamling, manglende værdier, relevante features og datasættets kvalitet.
-
-#### Afsluttende bedømmelse (Delkarakter)
+#### Afsluttende bedømmelse (standpunktskarakter)
 
 ##### Bedømmelsesgrundlag
 
-<!-- REDAKTION: Kilden indeholder ikke et særskilt bedømmelsesgrundlag for denne fagplacering. Indsæt eller kontrollér grundlaget. -->
+Standpunktskarakteren bygger på en individuel helhedsvurdering.
 
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL FAGLIG GODKENDELSE**
-
-| Bedømmelseselement | Vægtning |
+| Element | Vægt |
 |---|---:|
-| Problemformulering, dataindsamling og dataforberedelse | 25 % |
-| Valg og implementering af model | 35 % |
-| Træning, test og faglig evaluering | 25 % |
-| Dokumentation og præsentation | 15 % |
-
-**AI INDHOLD – SLUT**
-:::
+| Lærlingens løsninger på de obligatoriske småopgaver, underviserens observationer af arbejdet og de løbende faglige samtaler med lærlingen | 100 % |
 
 ##### Bedømmelseskriterier
 
-- Forståelse af maskinlæring og læringsprincipper
+Der lægges vægt på, at lærlingen
 
-  - Lærlingen kan forklare, hvordan modeller lærer, samt beskrive relevante læringsmetoder og deres anvendelse.
-
-- Anvendelse på praktiske opgaver
-
-  - Lærlingen kan anvende relevante modeller til konkrete opgaver, herunder klassifikation og regression.
-
-- Dataindsamling og forberedelse
-
-  - Lærlingen kan indsamle og forberede egnede data og forklare betydningen af kvalitet og relevans.
-
-- Valg af metode
-
-  - Lærlingen kan vælge og begrunde en hensigtsmæssig maskinlæringsmetode til opgaven.
-
-- Træning og test af modeller
-
-  - Lærlingen kan træne og teste modeller med relevante evalueringsmetoder og forbedringsstrategier.
-
-- Anvendelse af frameworks
-
-  - Lærlingen kan anvende et maskinlæringsframework korrekt til udvikling og evaluering.
+- forklarer, hvordan en model lærer af data, og begrunder valget af metode ud fra opgaven
+- indsamler relevante data og klargør dem til træning og test
+- bruger et framework til klassifikation og regression og tester modellerne på data, de ikke er trænet på
+- forklarer ud fra testresultaterne, hvor godt modellen løser opgaven, og hvilke begrænsninger den har.
 
 ##### Væsentlige og uvæsentlige mangler
 
 {{< var karakter-12-standard >}}
 
-- Lærlingen demonstrerer en dyb forståelse af maskinlæring og er i stand til selvstændigt at designe, implementere og evaluere modeller med kun uvæsentlige mangler, som de selv kan identificere og rette.
+- Lærlingen vælger selvstændigt data og metode til opgaver med klassifikation og regression og kan begrunde sine valg. Lærlingen bruger resultaterne fra testen til at vurdere, hvor modellen kan anvendes.
+- En enkelt upræcis fagterm kan være uvæsentlig, når lærlingen viser i sin løsning og forklaring, at begrebet er forstået.
 
 {{< var karakter-02-standard >}}
 
-- Lærlingen opfylder de grundlæggende krav, men deres arbejde har væsentlige mangler, især i forhold til modellernes præcision eller dataforberedelsen. De formår dog at gennemføre en løsning, der løser opgaven med tilstrækkelig kvalitet.
+- Lærlingen kan forberede data, bruge et framework til enkle opgaver med klassifikation og regression og i hovedtræk forklare, hvordan modellerne er trænet og testet.
+- Lærlingen kan forklare, hvad testen viser, selv om der er væsentlige mangler i begrundelsen for metodevalget eller i forklaringen af modellens begrænsninger.

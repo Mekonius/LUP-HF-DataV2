@@ -1,99 +1,68 @@
-### 16481 Linux mod server og embedded {#h4-16481-linux-mod-server-og-embedded}
+### 16481 Linux rettet mod server og embedded {#h4-16481-linux-mod-server-og-embedded}
 
 | Felt | Oplysning |
 |---|---|
 | Fagnummer | 16481 |
 | Hovedforløb | H4 |
+| Varighed på H4 | 1 uge |
 | Specialeretninger | DTP |
-| Afsluttende bedømmelse | standpunktskarakter |
+| Afsluttende bedømmelse | Standpunktskarakter |
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
-
-Undervisningen har til formål at give lærlingen et anvendeligt grundlag for udvikling og problemløsning på Linux-baserede server- og embedded-platforme. Der arbejdes med shell, distributioner, open source, filsystem, kernelens rolle, udviklingsværktøjer, programmeringsmodel, dokumentationssøgning og dokumentation af egne løsninger.
-
-**AI INDHOLD – SLUT**
-:::
+Lærlingen sætter en Linux-server op, udvikler et program og får det til at køre som en tjeneste. Arbejdet med Linux og programmering danner grundlag for faget IoT og Embeddede Linux systemer.
 
 #### Læringsmål og didaktisk opbygning
 
-<!-- KILDEGRUNDLAG: Forslaget er baseret på IU's undervisningsvejledning for fag 16481. Gældende uddannelsesordning skal fortsat kontrolleres. -->
+<!-- Kilde: Uddannelsesordning 1205 Data v10 2026, Datatekniker med speciale i pro, C147, niveau 2, mål 1–9. Skolens Fagfordeling, AO16/AT16. -->
 
-::: {.ai-indhold}
-**AI INDHOLD – INSPIRATION; FORMELLE LÆRINGSMÅL AFVENTER KILDEKONTROL**
+Undervisningen veksler mellem demonstrationer og individuelt arbejde med shell og udviklingsværktøjer. Lærlingen bruger værktøjerne på både server og embedded Linux.
 
-Lærlingen kan:
+Efter undervisningen forventes det, at lærlingen kan
 
-- anvende generel viden om Linux i opgaver rettet mod server- og embedded-systemer,
-- navigere i et shellmiljø og anvende almindelige Linux-kommandoer,
-- forklare centrale forskelle mellem distributioner og principper i open source-miljøet,
-- redegøre for Linux-systemets opbygning og kernelens grundlæggende rolle,
-- anvende et Linux-baseret programmeringsmiljø og relevante udviklingsværktøjer,
-- tilpasse programmeringsmodellen til forskellige Linux-varianter,
-- finde nødvendig information selvstændigt i Linux-dokumentation,
-- dokumentere egne løsninger i et relevant dokumentationssystem.
-
-Forløbet går fra shell, filsystem og dokumentation over systemopbygning og udviklingsværktøjer til en mindre løsning, der afprøves på en server- eller embedded-platform. Målene er lokale inspirationsforslag og ikke officielle mål.
-
-**AI INDHOLD – SLUT**
-:::
+- bruge almindelige shellkommandoer til at arbejde med filer, rettigheder og processer i Linux
+- forklare, hvad en Linux-distribution består af, hvilken rolle kernen spiller, og hvad open source betyder for den software, distributionen indeholder
+- sætte en Linux-server op til at køre egen kode og udvikle et program, der bruger Linux’ funktioner, fx til at arbejde med filer eller processer
+- bruge udviklingsværktøjerne til at bygge, køre og afprøve programmet på både en Linux-server og et embedded Linux-system og tilpasse brugen af værktøjerne til platformen
+- finde og bruge oplysninger i Linux-dokumentationen til at løse en konkret opgave
+- skrive en vejledning i Linux’ dokumentationssystem, så en anden bruger kan finde hjælp til at starte og bruge programmet.
 
 #### Løbende evaluering og feedback i undervisningen
 
 {{< var feedback-standard >}}
 
-- Formativ Feedback
-
-- Linux Shell Navigering i Gruppearbejde: Lærlingene opmuntres til at evaluere hinandens anvendelse af Linux shell-kommandoer i praktiske opgaver. Målet er at styrke deres evne til at give og modtage konstruktiv feedback, så de kan forbedre deres evne til at navigere og udføre opgaver i et Linux-miljø som en samlet gruppe.
-
-- Linux Kernen og Opbygning i Gruppearbejde: Lærlingene skal overveje og diskutere de grundlæggende elementer af Linux-kernen og systemopbygningen. De sammenligner og evaluerer hinandens forståelse og anvendelse af disse begreber i forskellige kontekster, som fx i Linux server- eller embedded-miljøer, for at styrke deres evne til at identificere og løse tekniske udfordringer.
+Underviseren giver feedback på lærlingens brug af shell, udviklingsværktøjer og dokumentation. Undervejs drøfter de, hvordan lærlingen kan kontrollere driften og finde årsagen til fejl.
 
 #### Afsluttende bedømmelse (standpunktskarakter)
 
 ##### Bedømmelsesgrundlag
 
-<!-- REDAKTION: Kilden indeholder ikke et særskilt bedømmelsesgrundlag for denne fagplacering. Indsæt eller kontrollér grundlaget. -->
+Standpunktskarakteren bygger på en individuel helhedsvurdering.
 
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL FAGLIG GODKENDELSE**
-
-| Bedømmelseselement | Vægtning |
+| Element | Vægt |
 |---|---:|
-| Praktiske shell- og administrationsopgaver | 25 % |
-| Udvikling og afprøvning af en Linux-baseret løsning | 40 % |
-| Forståelse af Linux, distributioner, kernel og open source | 20 % |
-| Dokumentation og faglig præsentation | 15 % |
-
-**AI INDHOLD – SLUT**
-:::
+| Løbende observationer og faglige samtaler om lærlingens arbejde med serveropsætning, programmering og afprøvning af programmet på både server og embedded Linux | 45 % |
+| Individuel aflevering af eget program og konfiguration med kort dokumentation af installation, brug og afprøvning | 25 % |
+| Individuel demonstration af tjenesten i drift og faglig samtale om opsætning og kode | 30 % |
 
 ##### Bedømmelseskriterier
 
-- Navigering og anvendelse af Linux-shell og værktøjer
+Der lægges vægt på, at lærlingen
 
-  - Lærlingen kan navigere effektivt i shellmiljøet og anvende relevante Linux-værktøjer.
-  - Lærlingen kan tilpasse sin viden til forskellige Linux-varianter, herunder server- og embedded Linux.
-
-- Forståelse af distributioner og open source-miljøet
-
-  - Lærlingen forstår centrale forskelle mellem Linux-distributioner og kan anvende forståelsen i praksis.
-
-- Kendskab til Linux-systemets opbygning og kernel
-
-  - Lærlingen forstår Linux-systemets opbygning og kernelens grundlæggende funktion og kan anvende denne viden i praksis.
-
-- Anvendelse af Linux-programmeringsmiljøet
-
-  - Lærlingen kan anvende programmeringsmiljø og relevante værktøjer til udvikling og vedligeholdelse af software.
+- vælger shellkommandoer og bruger Linux-dokumentationen til at løse praktiske opgaver
+- forklarer sammenhængen mellem kerne, distribution og programmer samt betydningen af open source
+- bygger og afprøver programmet på begge platforme og forklarer, hvordan egen kode bruger Linux’ funktioner, og hvilke tilpasninger platformene kræver
+- konfigurerer tjenesten på serveren og bruger Linux-værktøjer til at kontrollere, at programmet fungerer som forventet
+- dokumenterer installation og afprøvning og gør brugsvejledningen tilgængelig i Linux’ dokumentationssystem.
 
 ##### Væsentlige og uvæsentlige mangler
 
 {{< var karakter-12-standard >}}
 
-- Lærlingens færdigheder opfylder fuldt ud de kompetencemæssige standarder. Eventuelle mangler er minimale og kan identificeres af lærlingen selv. Lærlingen demonstrerer en omfattende forståelse af Linux-miljøets bredde og dybde samt evnen til at kommunikere teknisk information klart og præcist.
+- Lærlingen bruger selvstændigt Linux-værktøjer og dokumentation, viser, hvordan programmet fungerer, og forklarer, hvad der skal tilpasses mellem server og embedded Linux.
+- En mindre upræcis fagbetegnelse kan være uvæsentlig, når forklaringen er dækkende og dokumentationen kan bruges.
 
 {{< var karakter-02-standard >}}
 
-- Lærlingens færdigheder opfylder minimalt de gældende kompetencemæssige standarder. Der kan være væsentlige mangler, men lærlingen viser en grundlæggende forståelse af fagets hovedbegreber. Lærlingen kan planlægge, udføre og rette fejl i deres arbejde, men med væsentlige mangler, der dog ikke hindrer dem i at nå læringsmålene på et grundlæggende niveau.
+- Lærlingen kan bruge shell og Linux-dokumentation til centrale opgaver, bygge og afprøve et enkelt program og forklare, hvordan det startes. En anden bruger kan finde vejledningen i Linux’ dokumentationssystem og bruge den til at starte programmet.
+- Der kan være væsentlige mangler i forklaringen af systemets opbygning eller i tilpasningen til en anden Linux-platform.

@@ -29,21 +29,18 @@ Forslagene nedenfor er lokale læringsmål til undervisningens planlægning og e
 Efter undervisningen forventes det, at lærlingen kan:
 
 - forklare centrale begreber som tabel, attribut, nøgle, relation og kardinalitet i en relationel database
-- anvende SQL-kommandoer til forespørgsler rettet mod en enkelt eller flere tabeller
+- anvende SQL-kommandoer som SELECT, WHERE, JOIN og aggregater til forespørgsler mod en eller flere tabeller
+- anvende SQL-kommandoer som CREATE, DROP, INSERT og DELETE til at oprette, populere og slette en database
 - identificere entiteter, attributter, nøgler og relationer i en enkel problemstilling
-- udarbejde et ER-diagram med tabeller, relationer og kardinaliteter
-- omsætte et ER-diagram til en fungerende database
-<!-- - anvende grundlæggende normalisering til at reducere uhensigtsmæssig gentagelse af data -->
-- oprette og populere en mindre database
-- anvende en code-first-tilgang og gennemføre en grundlæggende migration
-- forklare sammenhængen mellem objekter i programkode og tabeller i databasen
-- anvende fælles kodestandarder og dokumentere databasedesignet
-<!-- - beskrive grundlæggende risici og sikkerhedsforanstaltninger ved databaseadgang -->
-<!-- - forklare formålet med backup og gendannelse af data -->
+- dokumentere en eksisterende database med et ER-diagram
+- anvende et ER-diagram til at konstruere en fungerende database
+- anvende fælles kodestandarder i team-samarbejde
+- skrive et simplelt konsolprogram til programmatisk oprettelse og administration af en relationel database
+- beskrive grundlæggende risici og sikkerhedsforanstaltninger ved databaseadgang
 
-Den didaktiske progression går fra begreber og datamodellering over ER-diagrammer og normalisering til oprettelse af en database og adgang fra kode. Forløbet afsluttes med dokumentation, sikkerhedsovervejelser og præsentation af en mindre samlet løsning.
+Den didaktiske progression går fra begreber og datamodellering over ER-diagrammer til oprettelse af en database og adgang fra kode. Forløbet afsluttes med dokumentation, sikkerhedsovervejelser og præsentation af en mindre samlet løsning.
 
-Underviser afdækker elevens forkundskaber inden for databaseprogrammering med henblik på differentiering og evt. særlige behov med henblik på inkluderende undervisning. Hver dag begynder med en fælles gennemgang af de planlagte aktiviteter med henblik på at skabe en tydelig struktur for undervisningen. Undervisningsformerne inkluderer fælles gennemgang af teori og code-along, løsning af individuelle opgaver og projektarbejde i mindre teams. Underviser er i løbende dialog med den enkelte elev og justerer opgaverne efter dennes niveau.
+Underviser afdækker lærlingens forkundskaber inden for databaseprogrammering med henblik på differentiering og evt. særlige behov med henblik på inkluderende undervisning. Hver dag begynder med en fælles gennemgang af de planlagte aktiviteter med henblik på at skabe en tydelig struktur for undervisningen. Undervisningsformerne inkluderer fælles gennemgang af teori og code-along, løsning af individuelle opgaver og projektarbejde i mindre teams. Underviser er i løbende dialog med den enkelte lærling og justerer opgaverne efter dennes niveau.
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -51,7 +48,7 @@ Underviser afdækker elevens forkundskaber inden for databaseprogrammering med h
 
 Underviseren giver feedback på følgende:
 
-- Formativ feedback i gruppearbejdet, hvor eleverne opmuntres til at sammenligne og evaluere hinandens anvendelse af design patterns.
+- Formativ feedback i gruppearbejdet, hvor lærlingene opmuntres til at sammenligne og evaluere hinandens anvendelse af design patterns.
 
 - Målet er at styrke deres evne til at give og modtage konstruktiv feedback, så de kan identificere styrker og svagheder i deres kollegers kodning. Bruge denne indsigt til at forbedre eget arbejde og udvikle deres færdigheder inden for programmering som en samlet gruppe.
 
@@ -103,14 +100,14 @@ Følgende anvendes som bedømmelseskriterier
 
 {{< var karakter-12-standard >}}
 
-- Elevens/lærlingens praktiske færdigheder lever fuldt ud op til gældende kompetencemæssige standard. Enkeltstående uvæsentlige kompetencemæssige mangler accepteres, hvis eleven selv kan påpege fejlene
+- lærlingens praktiske færdigheder lever fuldt ud op til gældende kompetencemæssige standard. Enkeltstående uvæsentlige kompetencemæssige mangler accepteres, hvis lærlingen selv kan påpege fejlene
 
-- Eleven/lærlingen kan demonstrere udtømmende forståelse for modulets dybde og bredde samt kommunikere på et fagligt højt niveau
+- lærlingen kan demonstrere udtømmende forståelse for modulets dybde og bredde samt kommunikere på et fagligt højt niveau
 
-- Eleven/lærlingen kan selvstændigt og struktureret planlægge, udføre og systematisk fejlrette i arbejdsprocessen
+- lærlingen kan selvstændigt og struktureret planlægge, udføre og systematisk fejlrette i arbejdsprocessen
 
 {{< var karakter-02-standard >}}
 
-- Elevens praktiske færdigheder lever minimalt op til gældende kompetencemæssige standard. Væsentlige minimale kompetencemæssige mangler accepteres.
+- lærlingens praktiske færdigheder lever minimalt op til gældende kompetencemæssige standard. Væsentlige minimale kompetencemæssige mangler accepteres.
 
-- Eleven kan demonstrere minimal forståelse for modulets dybde og bredde samt kommunikere på et fagligt minimalt niveau
+- lærlingen kan demonstrere minimal forståelse for modulets dybde og bredde samt kommunikere på et fagligt minimalt niveau

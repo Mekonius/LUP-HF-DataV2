@@ -29,7 +29,7 @@ Forslagene nedenfor er lokale læringsmål til undervisningens planlægning og e
 Efter undervisningen forventes det, at lærlingen kan:
 
 - forklare forskellen mellem en klasse og et objekt
-- oprette klasser med egenskaber, konstruktører og metoder
+- oprette klasser med egenskaber, constructors og metoder
 - instantiere og anvende objekter i et mindre program
 - anvende adgangsmodifikatorer og grundlæggende indkapsling
 - forklare formålet med de fire søjler i OOP: abstraktion, nedarvning, indkapsling og polymorfi
@@ -43,7 +43,7 @@ Efter undervisningen forventes det, at lærlingen kan:
 
 Den didaktiske progression går fra klasser, objekter og metoder over de fire søjler i objektorienteret programmering (indkapsling, nedarvning, abstraktion og polymorfi) til et mindre fælles projekt. Forløbet afsluttes med test, fejlfinding, dokumentation og præsentation.
 
-Underviser afdækker elevens forkundskaber inden for objektorienteret programmering med henblik på differentiering og evt. særlige behov med henblik på inkluderende undervisning. Hver dag begynder med en fælles gennemgang af de planlagte aktiviteter med henblik på at skabe en tydelig struktur for undervisningen. Undervisningsformerne inkluderer fælles gennemgang af teori og code-along, løsning af individuelle programmeringsopgaver og projektarbejde i mindre teams. Underviser er i løbende dialog med den enkelte elev og justerer opgaverne efter dennes niveau.
+Underviser afdækker lærlingens forkundskaber inden for objektorienteret programmering med henblik på differentiering og evt. særlige behov med henblik på inkluderende undervisning. Hver dag begynder med en fælles gennemgang af de planlagte aktiviteter med henblik på at skabe en tydelig struktur for undervisningen. Undervisningsformerne inkluderer fælles gennemgang af teori og code-along, løsning af individuelle programmeringsopgaver og projektarbejde i mindre teams. Underviser er i løbende dialog med den enkelte lærling og justerer opgaverne efter dennes niveau.
 
 #### Løbende evaluering og feedback i undervisningen
 
@@ -51,7 +51,7 @@ Underviser afdækker elevens forkundskaber inden for objektorienteret programmer
 
 Underviseren giver feedback på følgende:
 
-- Formativ feedback i gruppearbejdet, hvor eleverne opmuntres til at sammenligne og evaluere hinandens anvendelse af programmeringsprincipper.
+- Formativ feedback i gruppearbejdet, hvor lærlingene opmuntres til at sammenligne og evaluere hinandens anvendelse af programmeringsprincipper.
 
 - Målet er at styrke deres evne til at give og modtage konstruktiv feedback, så de kan identificere styrker og svagheder i deres kollegers kodning. Bruge denne indsigt til at forbedre eget arbejde og udvikle deres færdigheder inden for programmering som en samlet gruppe.
 
@@ -88,7 +88,7 @@ Følgende anvendes som bedømmelseskriterier
 
 {{< var karakter-12-standard >}}
 
-- Lærlingens praktiske færdigheder lever fuldt ud op til gældende kompetencemæssige standard. Enkeltstående uvæsentlige kompetencemæssige mangler accepteres, hvis eleven selv kan påpege fejlene
+- Lærlingens praktiske færdigheder lever fuldt ud op til gældende kompetencemæssige standard. Enkeltstående uvæsentlige kompetencemæssige mangler accepteres, hvis lærlingen selv kan påpege fejlene
 
 - Lærlingen kan demonstrere udtømmende forståelse for modulets dybde og bredde samt kommunikere på et fagligt højt niveau
 

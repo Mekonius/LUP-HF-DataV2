@@ -1,125 +1,79 @@
-### 17682 IoT og Embedded systemer {#h4-17682-iot-og-embedded-systemer}
+### 17682 IoT og Embeddede systemer {#h4-17682-iot-og-embedded-systemer}
 
 | Felt | Oplysning |
 |---|---|
 | Fagnummer | 17682 |
 | Hovedforløb | H4 |
+| Varighed på H4 | 3,8 uger |
 | Specialeretninger | DTP |
-| Afsluttende bedømmelse | Standpunkt Karakter |
+| Afsluttende bedømmelse | Standpunktskarakter |
 
 #### Konkretisering af formål og indhold i undervisningen
 
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL FAGLIG REDAKTION**
-
-Undervisningen har til formål at gøre lærlingen i stand til at designe og implementere en mindre IoT- eller IIoT-løsning. Der arbejdes med sensorer og aktuatorer, embedded-enheder, dataopsamling, kommunikation, datamodellering, lagring, behandling, visualisering, sikkerhed og dokumentation af den samlede løsning.
-
-**AI INDHOLD – SLUT**
-:::
+I gruppens eget IoT-projekt bygger lærlingene en fysisk prototype, der indsamler og reagerer på sensordata. De vælger komponenter, programmerer en embedded enhed og undersøger, hvor pålidelige målingerne er, og hvordan løsningen kan indgå i et andet system.
 
 #### Læringsmål og didaktisk opbygning
 
-::: {.ai-indhold}
-**AI INDHOLD – INSPIRATION; FORMELLE LÆRINGSMÅL AFVENTER KILDEKONTROL**
+<!-- Kilde: Uddannelsesordning 1205 Data v10 2026, programmeringsarket C77–C78, avanceret niveau, mål 1–24. Lokal placering og varighed: Fagfordeling, række 30. -->
 
-Lærlingen kan:
+Efter undervisningen forventes det, at lærlingen har nået følgende mål.
 
-- forklare formålet med IoT og IIoT og centrale forskelle mellem anvendelsesområderne,
-- analysere krav og designe en sammenhængende IoT-løsning,
-- tilslutte og programmere relevante sensorer eller aktuatorer,
-- opsamle, transportere, lagre og behandle data fra embedded-enheder,
-- vælge en relevant datamodel og central eller decentral dataplatform,
-- forklare og anvende dataflows, pipelines samt batch- eller streamingbehandling,
-- visualisere relevante data og dokumentere løsningens arkitektur,
-- identificere og reducere centrale sikkerhedsrisici.
+**Anvendelse og design**
 
-Forløbet går fra krav, hardware og enkel dataopsamling over kommunikation og dataplatform til behandling, visualisering, sikkerhed, test og dokumentation. Målene er lokale inspirationsforslag og ikke officielle mål.
+- Lærlingen kan forklare formålet med IoT og industriel IoT (IIoT) og sammenligne deres anvendelser med eksempler fra praksis. Lærlingen kan beskrive, hvad der kendetegner en IoT-enhed, og hvordan sensorer, netværkskommunikation og databehandling indgår i løsningen.
+- Lærlingen kan vurdere forskellige løsninger på en case og forklare, hvordan en løsning kan integreres med et eksisterende system, fx i en produktion.
+- Lærlingen kan bruge en designvejledning og relevante industristandarder til at vælge sensorer, interfaces og kommunikationsprotokol og forklare, hvordan komponenterne arbejder sammen.
 
-**AI INDHOLD – SLUT**
-:::
+**Måling og programmering**
+
+- Lærlingen kan opbygge en prototype med en embedded enhed, beskrive mulighederne for programmeringssprog og udviklingsværktøjer og bruge værktøjerne til at programmere enheden og kommunikere med den.
+- Lærlingen kan bruge programbiblioteker til at læse input og styre output og bruge beregninger, betingelser, løkker og arrays til at behandle måledata på enheden.
+- Lærlingen kan vurdere kvaliteten af analoge og digitale sensorsignaler, sammenholde målinger med referenceværdier og programmere enheden til at reagere på resultatet, før data sendes videre.
+
+**Afprøvning, sikkerhed og dokumentation**
+
+- Lærlingen kan bruge måleudstyr og data fra enheden til at lokalisere fejl i analoge, digitale, serielle og trådløse signaler og udføre grundlæggende fejlfinding på kablede og trådløse netværksforbindelser.
+- Lærlingen kan analysere sikkerhedsrisici og gennemføre relevante forebyggende tiltag i sin løsning.
+- Lærlingen kan afprøve og fejlrette programmet og dokumentere prototypen, så en anden kan bygge den og efterprøve dens funktion.
+
+Individuelle opgaver med sensorer og programmering forbereder lærlingen på gruppeprojektet. Gruppen afgrænser sin egen case, fastlægger kravene og afprøver prototypen i forhold til dem. Gruppen versionsstyrer koden undervejs og beskriver krav, designvalg og resultater af afprøvningen i procesrapporten.
 
 #### Løbende evaluering og feedback i undervisningen
 
 {{< var feedback-standard >}}
 
-- Formativ feedback
+Underviseren giver feedback på lærlingens arbejde med målinger og fejlfinding og drøfter gruppens krav og designvalg med lærlingene, mens de bygger og afprøver prototypen.
 
-  - IoT- og embedded-løsninger: Lærlingene modtager feedback på design og implementering af en casebaseret IoT-løsning, herunder funktionalitet, kvalitet og opfyldelse af krav.
-  - Datamodellering og designvalg: Lærlingene evaluerer hinandens datamodeller og konceptuelle valg.
-  - Databehandling og pipelines: Lærlingene modtager feedback på dataflows, datapipelines samt batch- og streamingbehandling, herunder arkitektur og implementering.
-
-#### Afsluttende bedømmelse (Standpunkt Karakter)
+#### Afsluttende bedømmelse (standpunktskarakter)
 
 ##### Bedømmelsesgrundlag
 
-<!-- REDAKTION: Kilden indeholder ikke et særskilt bedømmelsesgrundlag for denne fagplacering. Indsæt eller kontrollér grundlaget. -->
+Gruppens egen IoT-case er det centrale bedømmelsesgrundlag. Hver lærling forklarer sit bidrag, så underviseren kan vurdere den enkeltes arbejde med det fælles produkt. Ved gruppens fremlæggelse vurderer underviseren, hvordan lærlingen demonstrerer prototypen og begrunder de faglige valg.
 
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL FAGLIG GODKENDELSE**
-
-| Bedømmelseselement | Vægtning |
+| Element | Vægt |
 |---|---:|
-| Analyse, arkitektur og design | 25 % |
-| Praktisk implementering af IoT-løsningen | 35 % |
-| Dataflow, datamodel, behandling og visualisering | 25 % |
-| Sikkerhed, test, dokumentation og præsentation | 15 % |
-
-**AI INDHOLD – SLUT**
-:::
+| Løbende observationer og faglige samtaler om lærlingens praktiske arbejde i de indledende individuelle opgaver | 20 % |
+| Gruppens aflevering af fysisk prototype, versionsstyret kode med bygge- og brugsvejledning samt procesrapport | 50 % |
+| Den enkelte lærlings demonstration og faglige forklaring under gruppens fremlæggelse af projektet | 30 % |
 
 ##### Bedømmelseskriterier
 
-Følgende kriterier anvendes ved bedømmelsen:
+Der lægges vægt på, at lærlingen
 
-- Design og implementering
-
-  - Lærlingen kan designe og implementere en IoT-løsning, der lever op til opgavens krav.
-  - Løsningen kan håndtere dataopsamling, lagring, behandling og præsentation.
-
-- Forståelse af IoT og IIoT
-
-  - Lærlingen kan forklare formål, forskelle og sammenhænge mellem IoT og IIoT.
-
-- Datamodellering og dataplatforme
-
-  - Lærlingen kan anvende datamodellering og forklare konceptuelle designvalg.
-  - Lærlingen har viden om centrale og decentrale dataplatforme og deres anvendelse.
-
-- Arkitekturer og databehandling
-
-  - Lærlingen kender relevante dataarkitekturer og forskellene mellem dem.
-  - Lærlingen forstår batch- og streamingbehandling samt dataflows og datapipelines.
-
-- Lagring og backupstrategier
-
-  - Lærlingen har kendskab til versionering, backupstrategier og dataopbevaring.
+- begrunder valg af sensorer, interfaces og kommunikation ud fra krav, relevante standarder og løsningens anvendelse i IoT eller IIoT
+- viser, hvordan programmet behandler sensorværdier lokalt, reagerer på dem og sender data videre, og forklarer mulighederne for integration med andre systemer
+- underbygger vurderingen af målingernes kvalitet og viser, hvordan signaler, forbindelser og program undersøges ved fejl
+- forbinder relevante sikkerhedsrisici med forebyggende tiltag i løsningen
+- kan demonstrere prototypen i forhold til kravene og dokumentere, hvordan den er opbygget og afprøvet.
 
 ##### Væsentlige og uvæsentlige mangler
 
 {{< var karakter-12-standard >}}
 
-<!-- REDAKTION: Indsæt eller kontrollér de fagspecifikke kendetegn for karakteren 12. -->
-
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL KENDETEGN FOR KARAKTEREN 12**
-
-- Lærlingen designer og implementerer en sammenhængende IoT-løsning, der opfylder kravene med ingen eller få uvæsentlige mangler.
-- Dataopsamling, transport, behandling og visualisering fungerer stabilt og er fagligt begrundet.
-- Lærlingen identificerer relevante sikkerhedsrisici og dokumenterer løsning, test og valg klart.
-
-**AI INDHOLD – SLUT**
-:::
+- Lærlingen begrunder sit design og forklarer, hvordan prototypen behandler og reagerer på sensordata. Lærlingen bruger måleresultater til at vurdere datakvaliteten og lokalisere fejl.
+- En mindre upræcis detalje i dokumentationen kan være uvæsentlig, når en anden kan gentage afprøvningen og kontrollere, at prototypen virker.
 
 {{< var karakter-02-standard >}}
 
-<!-- REDAKTION: Indsæt eller kontrollér de fagspecifikke kendetegn for karakteren 02. -->
-
-::: {.ai-indhold}
-**AI INDHOLD – FORSLAG TIL KENDETEGN FOR KARAKTEREN 02**
-
-- Lærlingen kan med støtte etablere en grundlæggende forbindelse mellem en embedded-enhed og en dataløsning.
-- Løsningen kan opsamle og præsentere data på et minimalt acceptabelt niveau, men har væsentlige mangler.
-- Lærlingen kan i enkel form forklare og dokumentere centrale design- og sikkerhedsvalg.
-
-**AI INDHOLD – SLUT**
-:::
+- Lærlingen kan opbygge en enkel, fungerende prototype, vise, hvordan enheden læser og behandler en sensorværdi, og i hovedtræk forklare kommunikationen og en relevant sikkerhedsforanstaltning.
+- Der kan være væsentlige mangler i begrundelsen for komponentvalget, i vurderingen af målingernes kvalitet eller i fejlfindingens systematik.

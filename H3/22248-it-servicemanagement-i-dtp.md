@@ -3,7 +3,7 @@
 | Felt | Oplysning |
 |---|---|
 | Fagnummer | 22248 |
-| Hovedforløb | H4 |
+| Hovedforløb | H3 |
 | Specialeretninger | DTP |
 | Afsluttende bedømmelse | standpunktskarakter |
 
